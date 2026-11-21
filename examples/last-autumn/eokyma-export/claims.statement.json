@@ -1,0 +1,2412 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "fbEaVeqkaWg-edition-1.mp4",
+      "digest": {
+        "sha256": "50e98b79a7e85afe3e66f012524b6ad3fb397a633cb2af815f1f09503a42245a"
+      }
+    }
+  ],
+  "predicateType": "https://eokyma.com/attestations/claims/v0.1",
+  "predicate": {
+    "edition": {
+      "publisher": "Eostrata",
+      "title": "The Last Autumn Before the War: Did Thucydides Say War Was Inevitable?",
+      "url": "https://eokyma.com/watch/fbEaVeqkaWg/versions/1",
+      "editionNumber": 1,
+      "releaseHash": "038db4363c5b789c3b5ea9dcbdb04abfe3072d3fe7c1859b17505425ff6b6437",
+      "publishedAt": "2026-11-21T15:02:26.073Z"
+    },
+    "method": {
+      "uri": "https://eokyma.com/evidence",
+      "summary": "Each edition pins the exact claim and source revisions it presents; the creator's stance on each claim is recorded per edition."
+    },
+    "summary": {
+      "asserted": 116,
+      "qualified": 3
+    },
+    "claims": [
+      {
+        "id": "00275826-54c1-4170-9298-e38881aa55b4",
+        "assertion": "Thucydides wrote that he considered the truest cause of the war — though the least spoken of — to be the Athenians' growing great and causing fear in Sparta, which forced the Spartans into war.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "7c60d276-b590-4b99-99a3-85323e8e92af",
+            "citation": "Thuc. 1.23.6; Hobbes (1629), The History of the Grecian War, in English Works VIII (1843), Perseus TEI tlg0003.tlg001.perseus-eng4; Henry Dale, The History of the Peloponnesian War (Bohn, London 1851), Perseus/First1K TEI 1st1K-eng2; Richard Crawley, as printed in Everyman’s Library (Dent, London 1910; Perseus TEI perseus-eng6 follows this text; page: archive.org pelocrawleyr00thucuoft p. 16); C. F. Smith, Thucydides I (Loeb, 1919), First1K TEI 1st1K-eng1",
+            "title": "Thuc. 1.23.6; Hobbes (1629), The History of the Grecian War, in English Works VIII (1843), Perseus TEI tlg0003.tlg001.perseus-eng4; Henry Dale, The History of the Peloponnesian War (Bohn, London 1851), Perseus/First1K TEI 1st1K-eng2; Richard Crawley, as printed in Everyman’s Library (Dent, London 1910; Perseus TEI perseus-eng6 follows this text; page: archive.org pelocrawleyr00thucuoft p. 16); C. F. Smith, Thucydides I (Loeb, 1919), First1K TEI 1st1K-eng1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "01c34a5c-194f-45a1-ac69-6b1a9827d67d",
+        "assertion": "In the interval the Spartans sent embassies to Athens with complaints, to give themselves the greatest possible pretext for war if Athens would not listen.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "730d71a6-5a32-4706-8ab5-e461f24ca738",
+            "citation": "Thuc. 1.126.1; Thuc. 1.139.3",
+            "title": "Thuc. 1.126.1; Thuc. 1.139.3",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "06a2aaa8-f9a7-477b-ab99-7d99844c2dc8",
+        "assertion": "Before the Piraeus, Athens' harbour was the open bay of Phaleron: the Persians rode at anchor off it after Marathon (490), and Pausanias says Menestheus sailed for Troy from there.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "d76e0689-c768-460d-b6a5-6428937ae85c",
+            "citation": "Hdt. 6.116.1; Paus. 1.1.2; Diod. 11.41.2",
+            "title": "Hdt. 6.116.1; Paus. 1.1.2; Diod. 11.41.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "0aa943a5-6570-42c7-95df-d52b9d7ebdd8",
+        "assertion": "After the Persian war the Spartans, urged by allies who feared Athens' new navy, asked Athens not to rebuild its walls — Thucydides' first picture of the fear in 1.23.6.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "7385a3b1-68ca-49d1-b4aa-c9ee3b14c09f",
+            "citation": "Thuc. 1.90.1",
+            "title": "Thuc. 1.90.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "0fd69b01-4ae1-4609-90c3-6cdcb7eb6302",
+        "assertion": "After Salamis (480) a west wind carried many of the Persian wrecks to the shore of Attica called Kolias, fulfilling an oracle that 'the women of Kolias will roast with oars'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "ea238c45-b61e-4aca-958d-7ae66779806b",
+            "citation": "Hdt. 8.96.2; Paus. 1.1.5",
+            "title": "Hdt. 8.96.2; Paus. 1.1.5",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "120cc75d-d3ce-429e-961f-3fdc4032d595",
+        "assertion": "Allison's own texts stress choice: 'War, however, is not inevitable. Four of the 16 cases in our review did not end in bloodshed' (2015); 'To recognise powerful structural factors is not to argue that leaders are prisoners of the iron laws of history' (2012).",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "1007bea0-3aec-46ec-ba8e-44e427b86f2c",
+            "citation": "G. Allison, Financial Times, 21 Aug 2012; G. Allison, The Atlantic, 24 Sep 2015",
+            "title": "G. Allison, Financial Times, 21 Aug 2012; G. Allison, The Atlantic, 24 Sep 2015",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "15e1d839-4714-446f-afef-7f86339d0aa2",
+        "assertion": "A classicist and an IR scholar, Daniel Tompkins and Richard Ned Lebow (2016), argued the Trap rests on 'a dubious 19th century translation': Thucydides 'never said war was \"inevitable\"', and ἀναγκάσαι points to 'an active willed choice for war'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "fdfe4bee-677b-4735-a38f-9dac87830a8b",
+            "citation": "R. N. Lebow & D. P. Tompkins, \"The Thucydides Claptrap\", Washington Monthly, 28 Jun 2016",
+            "title": "R. N. Lebow & D. P. Tompkins, \"The Thucydides Claptrap\", Washington Monthly, 28 Jun 2016",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "18a8976e-e750-4d6e-b792-b5c9ed7e68a2",
+        "assertion": "At a later congress the Peloponnesian allies voted for war, city by city, great and small alike; Thucydides says less than a year then passed before Attica was invaded.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "0a5f9fc6-1d3b-4011-b315-e4c3094bcdce",
+            "citation": "Thuc. 1.125.1; Thuc. 1.125.2; Thuc. 2.19.1",
+            "title": "Thuc. 1.125.1; Thuc. 1.125.2; Thuc. 2.19.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "1c1a4609-d72c-485a-9105-b3a64f07afd2",
+        "assertion": "Pericles counted 300 seaworthy triremes at the start of the war.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "5f9c8c24-d832-460c-88a4-a3d9cee13f7d",
+            "citation": "Thuc. 2.13.8",
+            "title": "Thuc. 2.13.8",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "1dfa2542-9c55-4a8e-9dea-d66131e205de",
+        "assertion": "When Aegina gave earth and water to Darius (491), the Athenians 'gladly seized the pretext' and denounced the Aeginetans at Sparta as betrayers of Greece.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "786fc4b6-78da-4efc-bdea-a863f7b7e808",
+            "citation": "Hdt. 6.49.2",
+            "title": "Hdt. 6.49.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "1f3e6495-9d33-47e7-850b-791b88ae6004",
+        "assertion": "Herodotus traces an 'old enmity' between Aegina and Athens: an unheralded war, raids on Attica's coast, and the Aeginetans' capture of the Athenian sacred ship at the five-yearly festival at Sounion.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "4e687e1b-e947-4426-9d69-acb39ba40ac6",
+            "citation": "Hdt. 5.81.2; Hdt. 6.87.1",
+            "title": "Hdt. 5.81.2; Hdt. 6.87.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "217c7f5c-9d92-4484-b8eb-5a04b856fa08",
+        "assertion": "Diodorus, following Ephorus, says Pericles had spent much of the Delian funds privately, could not render an account, and — on his young ward Alcibiades' advice to look for a way 'not to render it' — plunged Athens into a great war.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "7c454441-c85e-465c-8bd7-a47f17fc9c0b",
+            "citation": "Diod. 12.38.2; Diod. 12.38.3; Diod. 12.41.1",
+            "title": "Diod. 12.38.2; Diod. 12.38.3; Diod. 12.41.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "22a56055-d8f3-430b-8173-7f30bf0b85db",
+        "assertion": "In the Acharnians (425 BC) Aristophanes' hero gives a comic genealogy of the war: drunken young Athenians steal a Megarian prostitute, the Megarians steal two of Aspasia's in return, and Pericles 'the Olympian' thunders out a decree barring Megarians from land, market, sea and sky.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "e19e2e05-da28-40b9-b4ed-db3323b74587",
+            "citation": "Ar. Ach. 524–529; Ar. Ach. 530–534; Ar. Ach. 535–539",
+            "title": "Ar. Ach. 524–529; Ar. Ach. 530–534; Ar. Ach. 535–539",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "235fec3d-54c4-4f17-9d01-17486825ab31",
+        "assertion": "The Athenians held two assemblies on Corcyra: in the first they leaned to the Corinthians' arguments; in the second they changed their minds and made not a full alliance but a defensive one (ἐπιμαχία), so as not to break the treaty with the Peloponnesians.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "96843ac0-1962-4508-bd3e-50d3280a44ca",
+            "citation": "Thuc. 1.44.1",
+            "title": "Thuc. 1.44.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "24fc399d-985c-44f1-a558-f94540555ac3",
+        "assertion": "Through all these grievances the two sides still mixed and visited each other without heralds, though not without suspicion — the formal war began only when that stopped.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "7691f6f5-e7fc-4e6e-a70f-830fd8d51bb0",
+            "citation": "Thuc. 1.146.1; Thuc. 2.1.1",
+            "title": "Thuc. 1.146.1; Thuc. 2.1.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "27827a38-8be7-4a80-94fe-0292ec42f428",
+        "assertion": "The temple on the headland at Sounion was Poseidon's, rebuilt about 444–440 BC on an unfinished late-Archaic temple destroyed by the Persians; an inscription found beside it in 1900 named 'the sanctuary of Poseidon'. Athena's smaller sanctuary stood on a low hill about 400 m to the north-east. Pausanias names only a temple of 'Athena of Sounion on the summit of the headland' and does not mention Poseidon at Sounion; whether he mistook the temple or meant Athena's hill is still argued.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "abdeabdf-3dc0-4171-bf6a-60225a586db8",
+            "citation": "Paus. 1.1.1; Hellenic Ministry of Culture, Odysseus: Sounion, description (E. Andrikou); Hellenic Ministry of Culture, Odysseus: Sounion, history; V. Staïs, Archaiologike Ephemeris 1900, cols. 125–126 (archive.org ephemerisarchaio1900arch, OCR lightly cleaned); G. Nagy, \"Pausanias at Sounion: why no mention of Poseidon?\", Classical Inquiries, 12 Jun 2020; Attic Inscriptions Online, IG I³ 8 \"Harbour fees and the cult of Poseidon at Sounion\" (c. 460–450 BC)",
+            "title": "Paus. 1.1.1; Hellenic Ministry of Culture, Odysseus: Sounion, description (E. Andrikou); Hellenic Ministry of Culture, Odysseus: Sounion, history; V. Staïs, Archaiologike Ephemeris 1900, cols. 125–126 (archive.org ephemerisarchaio1900arch, OCR lightly cleaned); G. Nagy, \"Pausanias at Sounion: why no mention of Poseidon?\", Classical Inquiries, 12 Jun 2020; Attic Inscriptions Online, IG I³ 8 \"Harbour fees and the cult of Poseidon at Sounion\" (c. 460–450 BC)",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "289f8e68-38a2-4d6a-a072-c70890e87394",
+        "assertion": "Thucydides reports only that, his relatives say, Themistocles' bones were brought home at his command and buried secretly somewhere in Attica; a later topographer placed his tomb at the mouth of the great harbour 'by conjecture rather than knowledge'; by Pausanias' day the tomb by the largest harbour was simply pointed out.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "9d802a74-c53c-4dea-8f70-4e9bf4f20f99",
+            "citation": "Thuc. 1.138.6; Plut. Them. 32.4; Plut. Them. 32.5; Paus. 1.1.2",
+            "title": "Thuc. 1.138.6; Plut. Them. 32.4; Plut. Them. 32.5; Paus. 1.1.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "28a0112b-05ec-43ff-82c9-610268e4b00b",
+        "assertion": "The name 'Athena Promachos' for the great bronze statue does not occur in the two classical texts that describe it here: Demosthenes calls it 'the great bronze Athena', Pausanias 'a bronze statue of Athena' from Marathon.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "eec76d08-9b60-427a-9973-210bf0011aef",
+            "citation": "String search, Perseus TEI of Pausanias (tlg0525.tlg001) and Demosthenes 19 (tlg0014.tlg019)",
+            "title": "String search, Perseus TEI of Pausanias (tlg0525.tlg001) and Demosthenes 19 (tlg0014.tlg019)",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "2d7d12e3-42cf-44ef-ab15-02a67263fa44",
+        "assertion": "Allison and his project say, in their own words, that the thesis does not claim war is inevitable: the Harvard Kennedy School book page stresses 'that war is not inevitable'; at the Nixon Library (17 Nov 2017) he said Thucydides 'doesn't mean inevitable 100%. He means very likely'; and the project's 'Seven Straw Men' page lists 'Inevitability' first among critics' straw men.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "7aa7dc64-fdbf-456c-8a44-fa60b8d4aba6",
+            "citation": "HKS publication page, Destined for War; Nixon Foundation, transcript of \"Waking Up to the China Challenge: Are the U.S. and China Destined for War?\" (event 17 Nov 2017; posted 20 Nov 2017); Belfer Thucydides's Trap Project, \"Seven Straw Men\" (2017; Wayback 22 Jun 2017)",
+            "title": "HKS publication page, Destined for War; Nixon Foundation, transcript of \"Waking Up to the China Challenge: Are the U.S. and China Destined for War?\" (event 17 Nov 2017; posted 20 Nov 2017); Belfer Thucydides's Trap Project, \"Seven Straw Men\" (2017; Wayback 22 Jun 2017)",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "2ee5f0b0-75c3-4f4a-83f2-19ca9e004441",
+        "assertion": "Admiral Harry Harris told the House Armed Services Committee (14 February 2018): 'I don't ascribe, in all respects, in all cases, to this idea of the Thucydides trap, where rising power and a declining power are inevitably doomed to go to war.'",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "cf8d725d-b9ae-47b5-a06e-f3bf9141f2f3",
+            "citation": "Adm. Harry B. Harris Jr., House Armed Services Committee, 14 Feb 2018 — source 1:05:41.1–1:06:12.3; official hearing record (GPO govinfo) CHRG-115hhrg28993",
+            "title": "Adm. Harry B. Harris Jr., House Armed Services Committee, 14 Feb 2018 — source 1:05:41.1–1:06:12.3; official hearing record (GPO govinfo) CHRG-115hhrg28993",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "2f666bf1-745f-4c78-b3c9-164b9a4bcf1a",
+        "assertion": "Themistocles persuaded the Athenians to finish fortifying the Piraeus, with its three natural harbours, believing that a seafaring people would gain power; the wall was so thick that two wagons passing each other brought up the stones, and its thickness was still visible in Thucydides' day.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "d2b8abcd-0a7c-4abb-8e97-5d997a5c3169",
+            "citation": "Thuc. 1.93.3; Thuc. 1.93.5; Thuc. 1.93.7",
+            "title": "Thuc. 1.93.3; Thuc. 1.93.5; Thuc. 1.93.7",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "2f68c60d-454a-43f1-9125-e465eec3480a",
+        "assertion": "Pericles is remembered for telling the Athenians to remove Aegina, 'the eyesore of the Piraeus'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "7baeac9d-a69f-475c-908f-e38ef4d9d1bb",
+            "citation": "Arist. Rh. 3.10.7 (1411a15–16); Plut. Per. 8.5",
+            "title": "Arist. Rh. 3.10.7 (1411a15–16); Plut. Per. 8.5",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "30373517-b2d0-4d9e-80de-50dafbd22d4f",
+        "assertion": "Thucydides says the Spartans were 'not quick to go to wars unless they were compelled' and let Athenian power grow for fifty years, until it 'was clearly rising' and touching their alliance; then they decided to destroy it 'if they could'. The verb is the same as in 1.23.6: ἀναγκάζω, 'compel'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "0f576f9a-b92a-4549-b583-aae5e14edd94",
+            "citation": "Thuc. 1.118.2; Thuc. 1.23.6",
+            "title": "Thuc. 1.118.2; Thuc. 1.23.6",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "30788959-4221-4c64-9be5-0e6d67ea3ecc",
+        "assertion": "Pausanias records a sanctuary of Demeter Thesmophoros and the Maid at Halimous, a coastal deme the ship passes after Phaleron.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "27991b54-5a5a-4082-9bfa-57d30ad4f81e",
+            "citation": "Paus. 1.31.1",
+            "title": "Paus. 1.31.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "31d72276-7d88-4bbe-ac49-bfc6f3fd847c",
+        "assertion": "Thucydides was printed first in Latin — Lorenzo Valla's translation, Treviso, Johannes Rubeus, c. 1483 (date queried by the catalogues) — and only later in Greek, by Aldus Manutius at Venice in May 1502.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "18bc411c-26f2-4bd1-85aa-2aa57bf9ff74",
+            "citation": "ISTC it00359000; GW M46964; USTC 859004; Aldine colophon (BSB Res/2 A.gr.b. 1085)",
+            "title": "ISTC it00359000; GW M46964; USTC 859004; Aldine colophon (BSB Res/2 A.gr.b. 1085)",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "32ad37f1-6f76-485a-971a-ab5dd6acb4c6",
+        "assertion": "In the summer of 431 — after our voyage — Athens expelled the Aeginetans, men, women and children, blaming them as chief causes of the war, and sent Athenian settlers.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "443ff8e6-1829-44f3-99f7-1fa569ea49e3",
+            "citation": "Thuc. 2.27.1",
+            "title": "Thuc. 2.27.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "346f5a95-07b5-4dc3-8069-d4aa0c0bc95a",
+        "assertion": "In a letter to the Guardian (19 May 2026) the Oxford classicist Tim Rood pointed out that the wording Allison quotes 'was introduced into Crawley's edition in a revision by his nephew Richard Feetham in 1903', amid fears of an Anglo-German war, and that Thucydides was speaking of 'a subjective impression of necessity'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "e83919d9-06db-44bb-87bd-c4837127794a",
+            "citation": "T. Rood (St Hugh's College, Oxford), letter, The Guardian, 19 May 2026; same",
+            "title": "T. Rood (St Hugh's College, Oxford), letter, The Guardian, 19 May 2026; same",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "3509edb1-223f-4188-8bf6-e49496b47b94",
+        "assertion": "Filmed on 21 January 1947 (Army Signal Corps), the day he became Secretary of State, Marshall told the cameras he assumed the duties 'with a feeling of great responsibility' and wished to continue the foreign policy 'so splendidly exemplified by my predecessor, Mr. Byrnes, my old friend'. This is January 1947 in Washington, not the Princeton speech of 22 February.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "d3489bc7-0634-4152-a4c3-5e95bf09c919",
+            "citation": "George C. Marshall, remarks on being sworn in as Secretary of State, 21 Jan 1947 — Army Signal Corps film NARA 111-ADC-10127, source 0:00:39.0–0:01:13.0",
+            "title": "George C. Marshall, remarks on being sworn in as Secretary of State, 21 Jan 1947 — Army Signal Corps film NARA 111-ADC-10127, source 0:00:39.0–0:01:13.0",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "351fae8a-9ff0-4944-9b0b-c6fb12976d39",
+        "assertion": "In 424 BC Aristophanes' chorus calls on Poseidon as 'worshipped at Sounion', lord of dolphins — and 'dearest to Phormio', the admiral who walled off Potidaea in 432.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "c3681add-6161-4e8d-90a0-ef21430154bd",
+            "citation": "Ar. Knights 558–562",
+            "title": "Ar. Knights 558–562",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "37886761-109f-43d1-b0e1-7849b4a2d3e9",
+        "assertion": "Thucydides says he wrote out the open grievances and disputes first, so that no one would ever have to ask how so great a war arose among the Greeks.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "01f32bba-1abf-49eb-896a-aa53438c856e",
+            "citation": "Thuc. 1.23.5",
+            "title": "Thuc. 1.23.5",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "3a4666bb-c5a3-45fc-9480-0dbf85ecdeb7",
+        "assertion": "The gold on Phidias' statue of Athena in the Parthenon was made removable, so it could be weighed — Thucydides has Pericles count it as a reserve, Plutarch says it saved Phidias from the charge of theft.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "66b3d78d-04bd-4263-95b7-76c5840824f9",
+            "citation": "Plut. Per. 31.3; Thuc. 2.13.5",
+            "title": "Plut. Per. 31.3; Thuc. 2.13.5",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "3bead585-4857-4770-9153-99d891799ab9",
+        "assertion": "Aldus' dedicatory letter in the Greek first edition of Thucydides is dated at Venice 'the day before the Ides of May, 1502' (14 May 1502) and speaks of Thucydides 'recently printed by our care'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "cd93b385-370b-4557-b4d9-287a8c6e5f3a",
+            "citation": "Aldine editio princeps (Venice 1502), Aldus' dedicatory letter to Daniele Renier, last line (Biblioteca Nazionale Centrale di Roma copy; Internet Archive bub_gb_3JJBI5DmaygC, leaf n244, Public Domain Mark)",
+            "title": "Aldine editio princeps (Venice 1502), Aldus' dedicatory letter to Daniele Renier, last line (Biblioteca Nazionale Centrale di Roma copy; Internet Archive bub_gb_3JJBI5DmaygC, leaf n244, Public Domain Mark)",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "3d758079-3fd1-44ad-b254-b79b5f3e8b66",
+        "assertion": "In 433 Athens made a defensive alliance with Corcyra against Corinth, believing war with the Peloponnesians would come anyway and unwilling to let Corinth take Corcyra's navy.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "353a0fc5-a962-4680-a5ea-3336261a5764",
+            "citation": "Thuc. 1.44.1; Thuc. 1.44.2",
+            "title": "Thuc. 1.44.1; Thuc. 1.44.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "3de571fd-a797-4fb0-b7f4-bb636ac0c4c4",
+        "assertion": "Plutarch's list of the grievances (Corinth, Megara barred from markets and harbours, Aegina's secret complaints, Potidaea's siege) follows Thucydides 1.67 closely in content and order.",
+        "status": "qualified",
+        "sources": [
+          {
+            "id": "3c1bf03e-4d87-4a63-831a-12d483caf136",
+            "citation": "Plut. Per. 29.4; Thuc. 1.67.2",
+            "title": "Plut. Per. 29.4; Thuc. 1.67.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status sourced."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "3eec74d2-439f-4ff7-a945-f57bb71d022f",
+        "assertion": "At the US Army War College strategy conference in April 2017, Allison quoted Thucydides as saying 'the rise of Athens and the fear that this instilled in Sparta … made war inevitable', then said: 'When he said inevitable, I think if you read it carefully, that was exaggeration, hyperbole. [It/He] just means very likely … So inevitable would be an exaggeration, but odds against us would not be.'",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "d1c3c5f0-fef6-4656-8753-9bc3502e78f4",
+            "citation": "G. Allison, 28th Annual USAWC Strategy Conference, International Perspectives panel (US Army War College / Strategic Studies Institute), April 2017 — video, source 14:04.1–14:19.9; same, source 14:42.3–14:50.9; same, source 15:19.9–15:26.7",
+            "title": "G. Allison, 28th Annual USAWC Strategy Conference, International Perspectives panel (US Army War College / Strategic Studies Institute), April 2017 — video, source 14:04.1–14:19.9; same, source 14:42.3–14:50.9; same, source 15:19.9–15:26.7",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "4051795b-81a6-48fd-b8c9-eea17169069a",
+        "assertion": "Thucydides survives in medieval manuscripts from about the 10th century (e.g. Laurentianus Plut. 69.2, Vaticanus gr. 126, Palatinus gr. 252) and in ancient papyri fragments (e.g. P.Oxy. 16, 1st c. AD); it was first printed by Aldus in Venice in May 1502. 1.23.6 can be shown on folio 14r of Heidelberg Pal. gr. 252, which is marked public domain.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "772a2ea8-9597-4e98-bf9f-b334c1f0a5e1",
+            "citation": "Heidelberg, Cod. Pal. graec. 252, f. 14r (Public Domain Mark); Aldine editio princeps, title page with Aldus’ anchor (Biblioteca Nazionale Centrale di Roma copy; Internet Archive, Public Domain Mark); Aldine editio princeps, colophon (BSB Res/2 A.gr.b. 1085) — NoC-NC licence, non-commercial only",
+            "title": "Heidelberg, Cod. Pal. graec. 252, f. 14r (Public Domain Mark); Aldine editio princeps, title page with Aldus’ anchor (Biblioteca Nazionale Centrale di Roma copy; Internet Archive, Public Domain Mark); Aldine editio princeps, colophon (BSB Res/2 A.gr.b. 1085) — NoC-NC licence, non-commercial only",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "413bb18c-3f7a-47ed-b8f5-3f43bffb18be",
+        "assertion": "The classicist Daniel Sutton (Classical Antiquity, 2025) argues that Thucydides deliberately leaves open whether the speeches of Book One only described the road to war or helped cause it — 'the two sides might have been talked into believing their conflict was inevitable' — and concludes that the 'Thucydides Trap' 'is not Thucydides' insight, but rather his fear'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "e61b991e-33df-4b51-8261-e19be94a48dd",
+            "citation": "D. Sutton, \"Thucydides’ Ambiguous Trap\", Classical Antiquity 44.2 (2025) 352–385, DOI 10.1525/ca.2025.44.2.352 — accepted manuscript p. 17; same, AAM pp. 27–28; same, AAM p. 2",
+            "title": "D. Sutton, \"Thucydides’ Ambiguous Trap\", Classical Antiquity 44.2 (2025) 352–385, DOI 10.1525/ca.2025.44.2.352 — accepted manuscript p. 17; same, AAM pp. 27–28; same, AAM p. 2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "465a38af-5461-4119-bda0-f8f3812fd91d",
+        "assertion": "Thucydides dates the start of the fighting to the Theban night attack on Plataea at the beginning of spring 431 BC: the fifteenth year of the Thirty Years' Peace, with two months left in Pythodorus' archonship, in the sixth month after the battle at Potidaea.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "da15b3ce-0594-4519-b75e-f68ffdcbeca3",
+            "citation": "Thuc. 2.2.1; Thuc. 2.1.1",
+            "title": "Thuc. 2.2.1; Thuc. 2.1.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "4a4ce064-2ae5-4ee1-925d-78e3511bafbc",
+        "assertion": "Fleeing from Phaleron after Salamis, the Persian fleet mistook the thin headlands at Zoster for enemy ships and fled a long way before realising.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "6d2b6ab2-d703-48c6-a6f3-063197a12734",
+            "citation": "Hdt. 8.107.2; Paus. 1.31.1",
+            "title": "Hdt. 8.107.2; Paus. 1.31.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "4b0b53b0-cc68-4036-a462-121d85246dbb",
+        "assertion": "The main harbour of the Piraeus, where our ship lies before dawn, was called Kantharos (the same word as a beetle, a drinking cup and a boat); Aristophanes puns on the name in 421 BC.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "dd8a79e4-e243-460b-9a2c-0ad09320be9f",
+            "citation": "Ar. Peace 145",
+            "title": "Ar. Peace 145",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "4d4ee928-8540-484f-b9b4-dc5aa37cb953",
+        "assertion": "The Belfer project's case file lists 16 cases since 1500 of a rising power threatening to displace a ruling one, 12 ending in war; cases were drawn from standard survey histories and cross-checked, and the page itself notes there are no agreed metrics of national power.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "586c3e08-e07e-45db-b298-473e49d456e9",
+            "citation": "Belfer Center, Thucydides's Trap methodology page; same",
+            "title": "Belfer Center, Thucydides's Trap methodology page; same",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "4e91ada7-fa3f-4766-a9c4-a20c08e706c1",
+        "assertion": "In the Peace (421 BC) Hermes tells the farmers that the war began with Phidias' misfortune: Pericles, afraid of sharing it, set the city ablaze with 'the little spark of the Megarian decree'; the chorus admits it had never heard this before.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "be930a63-0925-4b7b-bf9f-9d959c1e3b81",
+            "citation": "Ar. Peace 603–611; Ar. Peace 615–618",
+            "title": "Ar. Peace 603–611; Ar. Peace 615–618",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "54a62448-e063-4625-bb2e-0fe43acd8f65",
+        "assertion": "Sounion was fortified only in winter 413/12, so that Athens' grain ships could round it safely — nineteen years after our voyage.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "605c5461-2bb1-42be-a771-a9340bc606b4",
+            "citation": "Thuc. 8.4.1",
+            "title": "Thuc. 8.4.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "5834aa2a-3234-4c28-b3bc-bbea41661e8e",
+        "assertion": "Xi has used the phrase in official texts before: 'There is no such thing as the so-called Thucydides trap' (Seattle, 2015); 'not inevitable' (to a US Senate delegation, Oct 2023, Xinhua); 'not a historical inevitability' (with Biden, Lima, Nov 2024).",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "92ce4d78-53cf-4123-a18f-accf788a2df8",
+            "citation": "Xinhua via english.www.gov.cn, \"Xi meets U.S. congressional delegation\", 9 Oct 2023; MFA, \"President Xi Jinping Meets with U.S. President Joe Biden in Lima\", 16 Nov 2024",
+            "title": "Xinhua via english.www.gov.cn, \"Xi meets U.S. congressional delegation\", 9 Oct 2023; MFA, \"President Xi Jinping Meets with U.S. President Joe Biden in Lima\", 16 Nov 2024",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "585ca446-9040-49de-ad53-198ed412c204",
+        "assertion": "Athens defeated Aegina at sea, besieged it, and in about 457 forced it to pull down its walls, surrender its ships and pay tribute.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "1a1ab4d2-3583-4a56-96a0-934f73136209",
+            "citation": "Thuc. 1.105.2; Thuc. 1.108.4",
+            "title": "Thuc. 1.105.2; Thuc. 1.108.4",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "59e011ea-173a-458c-997c-3491a9b9aae7",
+        "assertion": "The attack on Plataea happened at the end of a month, on a dark, rainy night.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "718aa9b0-46bb-4370-b5be-e4cf147de324",
+            "citation": "Thuc. 2.4.2",
+            "title": "Thuc. 2.4.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "59fdfce1-145f-4ac9-a943-a82dc5998eed",
+        "assertion": "Opening talks with Donald Trump in Beijing on 14 May 2026, Xi Jinping asked: 'Can China and the United States overcome the Thucydides Trap and create a new paradigm of major-country relations?'",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "7e44eec6-3d1d-4ae5-8dcd-03930341f207",
+            "citation": "MFA (PRC), readout of Xi–Trump talks, Beijing, 14 May 2026 — official English rendering; MFA (PRC), Chinese readout, 14 May 2026; CNA, \"Xi’s ’Thucydides’ Trap’ warning during summit with Trump revives debate over US-China rivalry\", 15 May 2026; CBS News video page, 14 May 2026",
+            "title": "MFA (PRC), readout of Xi–Trump talks, Beijing, 14 May 2026 — official English rendering; MFA (PRC), Chinese readout, 14 May 2026; CNA, \"Xi’s ’Thucydides’ Trap’ warning during summit with Trump revives debate over US-China rivalry\", 15 May 2026; CBS News video page, 14 May 2026",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "5fbda076-2d8d-40cf-88d3-76bf98c8fb92",
+        "assertion": "At Sparta in 432 the Corinthians describe the Athenians as innovators, quick to plan and act, daring beyond their power — 'born neither to have peace themselves nor to let other men have it' — and blame Spartan delay.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "75184003-10c3-4826-a4b5-6aeb9066798e",
+            "citation": "Thuc. 1.70.2; Thuc. 1.70.3; Thuc. 1.70.9; Thuc. 1.71.1",
+            "title": "Thuc. 1.70.2; Thuc. 1.70.3; Thuc. 1.70.9; Thuc. 1.71.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "6159587e-7131-47d5-93ea-5371bd29d5b9",
+        "assertion": "Allison's own project defines the Thucydides Trap in one sentence: 'When a rising power threatens to displace a ruling one, the most likely outcome is war.'",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "487fe457-050f-4274-8f0b-66ffbdb8419d",
+            "citation": "Belfer Center, Harvard Kennedy School, Thucydides's Trap project page (from G. Allison, Destined for War, 2017); same page, second wording",
+            "title": "Belfer Center, Harvard Kennedy School, Thucydides's Trap project page (from G. Allison, Destined for War, 2017); same page, second wording",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "65b187d4-a5b1-440b-9932-9fac6d41c006",
+        "assertion": "Two days after Allison's testimony, Senator Angus King asked Admiral Samuel Locklear (16 April 2015): 'Do you see military conflict with China in any way inevitable? But, given the Thucydides trap, how can we avoid it?' Locklear: 'Well, I don't think that conflict is inevitable.'",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "72e3f754-5e66-4841-b09a-4c9857e964a6",
+            "citation": "Sen. Angus King and Adm. Samuel Locklear, Senate Armed Services Committee, 16 Apr 2015 — source 1:13:23.8–1:13:43.8; official hearing record (GPO govinfo) CHRG-114shrg23397",
+            "title": "Sen. Angus King and Adm. Samuel Locklear, Senate Armed Services Committee, 16 Apr 2015 — source 1:13:23.8–1:13:43.8; official hearing record (GPO govinfo) CHRG-114shrg23397",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "693413d5-b038-4225-8e66-764534025579",
+        "assertion": "Thucydides never mentions Aspasia, Phidias, Anaxagoras or the stolen women: none of these names occurs in the Greek text of his History. His account of the Megarian decree is the Spartan demand and Pericles' refusal (1.139–140).",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "67045ee7-c273-412c-926e-7ecf10bf5619",
+            "citation": "String search, Perseus canonical-greekLit tlg0003.tlg001.perseus-grc2.xml",
+            "title": "String search, Perseus canonical-greekLit tlg0003.tlg001.perseus-grc2.xml",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "6d464b8e-97d4-48ab-aeef-e7cb7fcb8fc0",
+        "assertion": "Meton's 19-year cycle (from 432 BC) used the Athenian month-names but, the Oxford Classical Dictionary notes, 'was intended not as a reform of that, but to provide a fixed basis for dating astronomical observations'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "5ad0b114-7f45-48d2-9377-2cdf7b7c90a0",
+            "citation": "G. J. Toomer & A. Jones, \"Meton\", Oxford Classical Dictionary (online, 7 Mar 2016)",
+            "title": "G. J. Toomer & A. Jones, \"Meton\", Oxford Classical Dictionary (online, 7 Mar 2016)",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "70932f7b-fb51-4f9a-a170-e5925cb15896",
+        "assertion": "Diogenes Laertius begins: 'Of his trial different accounts are given' — Sotion says Cleon prosecuted Anaxagoras and Pericles defended him; Satyrus says Thucydides son of Melesias prosecuted, for impiety and Medism.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "4636877e-53c6-4a99-9288-4e2422d4de5f",
+            "citation": "D.L. 2.12; R. D. Hicks (trans.), Diogenes Laertius I (Loeb 1925), Perseus TEI",
+            "title": "D.L. 2.12; R. D. Hicks (trans.), Diogenes Laertius I (Loeb 1925), Perseus TEI",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "70d77d48-f569-4573-ab66-7632bc2d4364",
+        "assertion": "At the White House arrival ceremony on 25 September 2015 Xi spoke in Chinese about old American friends — not about the Thucydides Trap: '从这些老朋友身上，从很多美国朋友身上，我真切感受到了中美两国人民心灵相通的真挚感情，这让我对中美关系的未来抱有充分的信心。'",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "9963e404-4209-48e4-b735-e5aca775b1c3",
+            "citation": "Xi Jinping, remarks at the White House arrival ceremony, 25 Sep 2015 — Obama White House video, source 0:30:16.3–0:30:27",
+            "title": "Xi Jinping, remarks at the White House arrival ceremony, 25 Sep 2015 — Obama White House video, source 0:30:16.3–0:30:27",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "717f29b9-07d8-4357-9c03-4f44c10b3e37",
+        "assertion": "Herodotus: when Laurion's mines brought a windfall into the Athenian treasury and each citizen was to get ten drachmas, Themistocles persuaded the Athenians to build two hundred ships instead, for the war against Aegina — the war that, by forcing Athens to the sea, saved Greece.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "1b211b7d-859a-40c7-98d1-3f1112fb09db",
+            "citation": "Hdt. 7.144.1; Hdt. 7.144.2",
+            "title": "Hdt. 7.144.1; Hdt. 7.144.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "7714b19e-26cf-451a-9739-c169a0204f22",
+        "assertion": "In Thucydides' version of Pericles' speech (winter 432/1), Pericles tells the Athenians: 'you must know that war is a necessity' (ἀνάγκη πολεμεῖν) — and that the more willingly they accept it, the less hard the enemy will press.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "26d09bf3-0fcd-43e8-95ef-61866eaa73c9",
+            "citation": "Thuc. 1.144.3",
+            "title": "Thuc. 1.144.3",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "7856fd6e-1c2b-4852-99ce-88154693d509",
+        "assertion": "At the White House arrival ceremony on 24 September 2026 Xi said: 'The Thucydides Trap can be overcome.'",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "864570cb-7c91-459f-9579-f7df9b194cbe",
+            "citation": "MFA (PRC), Xi at the White House arrival ceremony, 24 Sep 2026 — official English rendering; MFA (PRC), Chinese",
+            "title": "MFA (PRC), Xi at the White House arrival ceremony, 24 Sep 2026 — official English rendering; MFA (PRC), Chinese",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "7b7e971a-1667-42dd-a85d-43a59614716a",
+        "assertion": "In 430 the Peloponnesian army ravaged the coastal land as far as Laurion, 'where the Athenians' silver mines are'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "00d03602-b9d6-494e-b5a6-8aa618a997cc",
+            "citation": "Thuc. 2.55.1",
+            "title": "Thuc. 2.55.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "7dd3b423-579b-452c-b68b-bcb264b37bdb",
+        "assertion": "At Princeton on 22 February 1947, Secretary of State George C. Marshall said he doubted whether anyone could think wisely about the basic international issues of the day 'who has not at least reviewed in his mind the period of the Peloponnesian War and the fall of Athens'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "4c30313b-c804-4903-8206-3009bb24a6ba",
+            "citation": "Department of State Bulletin 16 no. 400 (2 Mar 1947), p. 391",
+            "title": "Department of State Bulletin 16 no. 400 (2 Mar 1947), p. 391",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "813537dd-c9be-412b-9523-9f28a68ac3d1",
+        "assertion": "Opening a House Armed Services hearing on 15 February 2018, Chairman Mac Thornberry read Allison aloud: 'Indeed, on the historical record, war is more likely than not. Second, war is not inevitable.'",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "90d9eed9-0108-486b-8bf6-c3ff8dca4408",
+            "citation": "Rep. Mac Thornberry, House Armed Services Committee hearing, 15 Feb 2018 — committee video, source 0:05:10.0–0:05:44.2; official hearing record (GPO govinfo) CHRG-115hhrg28995",
+            "title": "Rep. Mac Thornberry, House Armed Services Committee hearing, 15 Feb 2018 — committee video, source 0:05:10.0–0:05:44.2; official hearing record (GPO govinfo) CHRG-115hhrg28995",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "858feef3-8fcd-4b2e-a6d3-da059b44a919",
+        "assertion": "Harvard Kennedy School's own news story (15 May 2026) reported that Xi asked Trump on 14 May whether their nations could 'overcome the Thucydides Trap', and summarised Allison's view that conflict was 'a risk—but not an inevitability'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "227d172e-dd18-443c-ab32-5e15c31f762e",
+            "citation": "HKS, \"President Xi Jinping invokes HKS…\" (K. Selker), 15 May 2026; same",
+            "title": "HKS, \"President Xi Jinping invokes HKS…\" (K. Selker), 15 May 2026; same",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "89250aa4-ecdc-4b19-92b8-0060558419aa",
+        "assertion": "Aristophanes' chain of stolen women (Acharnians 524–529) resembles the opening of Herodotus, where Persian 'learned men' trace the enmity of Greeks and Asians to a chain of abductions — Io, Europa, Medea, Helen; whether Aristophanes is parodying Herodotus is debated.",
+        "status": "qualified",
+        "sources": [
+          {
+            "id": "6d56738d-89c0-4091-9c9b-764a39a91793",
+            "citation": "Hdt. 1.4.2; Hdt. 1.4.3; Hdt. 1.5.3; Ar. Ach. 524–529",
+            "title": "Hdt. 1.4.2; Hdt. 1.4.3; Hdt. 1.5.3; Ar. Ach. 524–529",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status sourced."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "898a7c10-13c5-4997-895c-2662212a6f0d",
+        "assertion": "The Corinthians in 433 already refer to Athenian suspicion 'over the Megarians' — a sign the Megarian quarrel predates the 432 complaints.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "2b82ea5d-0c50-41e6-ab44-a530c8ec2ba1",
+            "citation": "Thuc. 1.42.2",
+            "title": "Thuc. 1.42.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "8f10b5ab-448d-4ba0-b84d-1e7ee2b42e48",
+        "assertion": "The Spartans asked Delphi whether they should go to war; the god answered, 'as it is said', that if they fought with all their strength they would win and that he would help them.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "f8df77d4-bf99-4645-b140-4fdc6a3a8945",
+            "citation": "Thuc. 1.118.3",
+            "title": "Thuc. 1.118.3",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "91796a47-b530-411d-959f-3972104c7122",
+        "assertion": "Thucydides says he began writing as soon as the war broke out, expecting it to be great and more worth recording than any before.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "33967d7f-cae4-46f0-9894-92b467d16a1c",
+            "citation": "Thuc. 1.1.1",
+            "title": "Thuc. 1.1.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "93754354-9ecd-4d29-a21f-1314ebbe739d",
+        "assertion": "After Salamis the Greeks dedicated a captured Phoenician trireme at Sounion.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "7f6227a9-c5e2-4150-a6e2-28135436a390",
+            "citation": "Hdt. 8.121.1",
+            "title": "Hdt. 8.121.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "93c54889-1275-4930-b124-8395b7497054",
+        "assertion": "Former Ambassador Max Baucus told the Senate Foreign Relations subcommittee (14 November 2017) that in Beijing he 'just asked the Thucydides trap question' at many meetings: 'What are your actions to show that you really want to work with us so we can avoid the trap?'",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "003376a9-01a5-4afb-8a7b-25ed83c6ed4d",
+            "citation": "Amb. Max Baucus, Senate Foreign Relations subcommittee, 14 Nov 2017 — source 0:47:12.7–0:47:40.1; official hearing record (GPO govinfo) CHRG-115shrg36854",
+            "title": "Amb. Max Baucus, Senate Foreign Relations subcommittee, 14 Nov 2017 — source 0:47:12.7–0:47:40.1; official hearing record (GPO govinfo) CHRG-115shrg36854",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "93ee9b1a-5650-4d82-ac85-627e4ef78423",
+        "assertion": "Testifying to the Senate Armed Services Committee on 14 April 2015, Allison said: 'I've proposed a metaphor I call Thucydides' trap … my purpose … is not fatalism, and it's not a prediction about an inevitable war, but it is for us to try to realize the magnitude of the challenge that we face'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "90efd004-179e-469c-83b4-999326755f99",
+            "citation": "G. Allison, testimony, Senate Armed Services Committee, 14 Apr 2015 — Senate Recording Studio video, source 10:24.3–10:41.7; Official hearing record (GPO), CHRG-114shrg99665 — oral testimony; same record — Allison prepared statement",
+            "title": "G. Allison, testimony, Senate Armed Services Committee, 14 Apr 2015 — Senate Recording Studio video, source 10:24.3–10:41.7; Official hearing record (GPO), CHRG-114shrg99665 — oral testimony; same record — Allison prepared statement",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "95bbcb95-2178-410d-ae69-61904bba3fed",
+        "assertion": "The ephor Sthenelaidas answered in a few lines — 'Vote, Spartans, for war, as befits Sparta, and do not let the Athenians grow greater' — and, claiming he could not tell which shout was louder, made the assembly divide physically; a large majority held the treaty broken.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "8ac5cd29-51f1-4535-9734-00250c1dfb7a",
+            "citation": "Thuc. 1.86.5; Thuc. 1.87.2; Thuc. 1.87.3",
+            "title": "Thuc. 1.86.5; Thuc. 1.87.2; Thuc. 1.87.3",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "9761b962-1d8b-4fad-8747-b025d0f50d00",
+        "assertion": "Thucydides says the speeches are not verbatim: he made each speaker say what he thought the occasion demanded, keeping as close as possible to the general sense of what was actually said.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "dee429c6-c30e-4dcc-8da1-e82e7234f5f8",
+            "citation": "Thuc. 1.22.1; Thuc. 1.22.4",
+            "title": "Thuc. 1.22.1; Thuc. 1.22.4",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "99d80aa9-d06e-4b89-9478-a1e71a28d893",
+        "assertion": "Before Themistocles' programme Athens' navy was small: Thucydides says the Athenians and Aeginetans had few ships, mostly fifty-oared, until Themistocles persuaded them to build the fleet that fought at Salamis; Herodotus says Athens lacked ships fit to fight Aegina c. 490 and borrowed twenty from Corinth to make up seventy, and that Miltiades asked for seventy ships in 489.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "53536bf4-7938-4bb5-b16a-d55913a3a6ec",
+            "citation": "Thuc. 1.14.3; Hdt. 6.89.1; Hdt. 6.89.1; Hdt. 6.132.1",
+            "title": "Thuc. 1.14.3; Hdt. 6.89.1; Hdt. 6.89.1; Hdt. 6.132.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "9c6c282e-77ac-47cf-ae4e-a8ffc6e0c701",
+        "assertion": "In the Corcyra debate (433) Thucydides gives the alliance logic: the Corcyraeans tell Athens war with Sparta is coming whatever it does and there are only three navies worth counting; the Corinthians answer that the war 'still lies in the unseen' and Athens should not buy certain enmity for it.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "e8d90869-c535-4d7b-b28a-c0f223b33d69",
+            "citation": "Thuc. 1.33.3; Thuc. 1.36.3; Thuc. 1.42.2",
+            "title": "Thuc. 1.33.3; Thuc. 1.36.3; Thuc. 1.42.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "9c94f2f3-a76b-4621-95a5-ba136e0a39f9",
+        "assertion": "Around AD 200 Athenaeus retells the joke as Aristophanes' testimony: Aristophanes 'hints', he says, that Pericles fanned the war because of his love for Aspasia and the maids stolen from her by the Megarians — then quotes the lines.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "03b17eeb-381f-4233-bb04-3729a2b25fdd",
+            "citation": "Ath. 13.569f–570a (Kaibel 13.25); C. D. Yonge (trans.), The Deipnosophists III (Bohn, London 1854), Perseus TEI tlg0008.tlg001.perseus-eng2",
+            "title": "Ath. 13.569f–570a (Kaibel 13.25); C. D. Yonge (trans.), The Deipnosophists III (Bohn, London 1854), Perseus TEI tlg0008.tlg001.perseus-eng2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "a1333abc-f7a0-4457-b4b8-d9b3f49a077b",
+        "assertion": "Others make the same point: Jihyun Kim (Strategic Studies Quarterly, 2015) that 'exaggerated and unmanaged fears could produce the so-called Thucydides trap, creating a devastating self-fulfilling prophecy'; Tim Rood (2026) that 'perceptions of necessity can be self-fulfilling'; and Xi Jinping (2015) that major countries 'might create such traps for themselves'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "b3e820f4-b8e3-417e-9432-3a69c972a062",
+            "citation": "J. Kim, \"Territorial Disputes in the South China Sea…\", Strategic Studies Quarterly 9.2 (Summer 2015); T. Rood, letter, The Guardian, 19 May 2026",
+            "title": "J. Kim, \"Territorial Disputes in the South China Sea…\", Strategic Studies Quarterly 9.2 (Summer 2015); T. Rood, letter, The Guardian, 19 May 2026",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "a1ead4a5-4b19-439c-b994-46baa37d5532",
+        "assertion": "Plutarch says it is not easy to know how the Megarian decree began, though everyone blamed Pericles for not rescinding it; he gives two views — principle, or arrogance and love of strife.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "95f2f81b-7ae5-42b1-8f26-c09f4fd863d5",
+            "citation": "Plut. Per. 31.1",
+            "title": "Plut. Per. 31.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "a4c33ea1-6ae7-4a08-b962-fb4069ff6c15",
+        "assertion": "Barbara Barletta's study of the Athena sanctuary (2017) lists the competing explanations of Pausanias 1.1.1: he saw and correctly named Athena's temple (Staïs, Young); he mistook the prominent Poseidon temple for Athena's; he saw both and the other dropped out of his text; the Poseidon temple housed Athena too in a later phase; or — her own preference — Athena's temple had been dismantled in the Roman period, so he misnamed the only temple left. The identification of the headland temple as Poseidon's rests on an inscription (IG II² 1270, 298/7 BC) 'originally set up in the Sanctuary of Poseidon'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "7fd0388d-86cf-4862-af1b-6039d9f370cd",
+            "citation": "B. A. Barletta, The Sanctuary of Athena at Sounion (ASCSA 2017), p. 10 (preview); same, p. 9; same, p. 18; same, p. 3",
+            "title": "B. A. Barletta, The Sanctuary of Athena at Sounion (ASCSA 2017), p. 10 (preview); same, p. 9; same, p. 18; same, p. 3",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "a97bfff9-f9e8-4881-b32c-914eea0d7aca",
+        "assertion": "Plutarch guesses that Pericles 'seems' to have had a private grudge against Megara, while his public charge was that the Megarians were cutting into the sacred land; after the herald Anthemocritus died, Charinus' decree declared undying, herald-less enmity.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "7d239ed9-6b40-43ab-ac13-b5efb4447b29",
+            "citation": "Plut. Per. 30.2; Plut. Per. 30.3",
+            "title": "Plut. Per. 30.2; Plut. Per. 30.3",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "ab89eec1-4afb-4b4c-ac14-505e75aa8907",
+        "assertion": "The Greek of 1.23.6 is textually secure: Hude's Teubner (1901) records only one manuscript slip in the sentence (ἀναγκαίσαι in B for ἀναγκάσαι) and nothing for ἀληθεστάτην πρόφασιν; the Oxford text (Stuart Jones) records no variant in 1.23.6. The disagreement about 'inevitable' is interpretive and translational, not textual.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "06f9770e-a12c-4030-a890-d8ebe93b3b69",
+            "citation": "K. Hude, Thucydidis Historiae I (Teubner, Leipzig 1901), p. 35, apparatus line 27 — page image viewed; H. Stuart Jones, Thucydidis Historiae I (OCT, Oxford), page with 1.23 — page image viewed",
+            "title": "K. Hude, Thucydidis Historiae I (Teubner, Leipzig 1901), p. 35, apparatus line 27 — page image viewed; H. Stuart Jones, Thucydidis Historiae I (OCT, Oxford), page with 1.23 — page image viewed",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "abc4d532-9e1a-48c9-9143-a386b6a67a67",
+        "assertion": "On the eve of war Pericles counted 6,000 talents of coined silver still on the Acropolis, 600 talents a year of tribute, 300 seaworthy triremes, and — in the last resort — the forty talents of refined gold on Athena's statue, all removable, to be replaced afterwards.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "272b572e-c869-4945-93cf-68ed5caa6276",
+            "citation": "Thuc. 2.13.3; Thuc. 2.13.5; Thuc. 2.13.8",
+            "title": "Thuc. 2.13.3; Thuc. 2.13.5; Thuc. 2.13.8",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "aef85f05-a7f9-4dde-ac98-434d88b07a79",
+        "assertion": "Thucydides gives no months for 432 BC. Counting back six months from Plataea puts the battle at Potidaea in about the autumn of 432; late October 432 therefore falls in the season of the siege of Potidaea and the Spartan deliberations, before the last embassies of the winter — but whether it was before or after the Spartan assembly or the allied congress cannot be fixed from the text.",
+        "status": "qualified",
+        "sources": [
+          {
+            "id": "7b3bf290-0fdd-4f48-af23-ed17b1d016fb",
+            "citation": "Thuc. 2.2.1; Thuc. 1.67.1; Diod. 12.37.1; Diod. 12.38.1",
+            "title": "Thuc. 2.2.1; Thuc. 1.67.1; Diod. 12.37.1; Diod. 12.38.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status sourced."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "b02888a1-88b8-4b75-b8f2-78092d68b787",
+        "assertion": "On Aegina, on the way to the mountain of Zeus Panhellenios, Pausanias saw a sanctuary of Aphaia, for whom Pindar wrote an ode.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "a8e30f6a-1c1d-4392-aeef-84b71fed5f8c",
+            "citation": "Paus. 2.30.3",
+            "title": "Paus. 2.30.3",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "b056893c-0b92-4f5c-a9c8-9f7b05d166a8",
+        "assertion": "Sounion is in the Odyssey: 'holy Sounion, the cape of Athens', where Apollo struck down Menelaus' helmsman.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "64592d59-f41a-4401-9e64-b7d9945f31a1",
+            "citation": "Hom. Od. 3.278–280",
+            "title": "Hom. Od. 3.278–280",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "b0958874-6497-48bc-be4c-dc3fb341dfd9",
+        "assertion": "Joseph Nye has argued since 1998 that believing conflict with China inevitable could be self-fulfilling, citing Thucydides' remark that the Athenians allied with Corcyra because war with the Peloponnesians seemed bound to come; in 2018 he wrote that succumbing to 'the fear that Thucydides described' would be 'an unnecessary self-fulfilling prophecy'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "ab4bb499-a38e-49ae-b4c1-cdb5d9b05aae",
+            "citation": "J. S. Nye Jr., \"As China Rises, Must Others Bow?\", The Economist, June 1998 — reprinted in Nye, Soft Power and Great-Power Competition (Springer OA, 2023); J. S. Nye Jr., Project Syndicate, 6 Nov 2018 — as reprinted 2023; Thuc. 1.44.2",
+            "title": "J. S. Nye Jr., \"As China Rises, Must Others Bow?\", The Economist, June 1998 — reprinted in Nye, Soft Power and Great-Power Competition (Springer OA, 2023); J. S. Nye Jr., Project Syndicate, 6 Nov 2018 — as reprinted 2023; Thuc. 1.44.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "b1964545-9283-4ce0-bbef-86eddcafa9c5",
+        "assertion": "Strabo lists the demes along this coast in order after the Piraeus — Phaleron, Halimous, Aixone, Halai, Anagyrous, Thorai, Lamptrai, Aigilia, Anaphlystos, Azenia — with the headland Zoster and the islands Phabra and Elaioussa offshore.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "9d793de1-70b2-4d74-95ce-423323801f73",
+            "citation": "Strabo 9.1.21",
+            "title": "Strabo 9.1.21",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "b81e1511-5628-4968-b855-ba4412cb7f3d",
+        "assertion": "Pausanias says the point of the spear and the crest of the helmet of Phidias' bronze Athena on the Acropolis — a tithe from Marathon — could be seen by those sailing in from Sounion.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "4d9c00b2-7145-4f8d-ab0c-f79391a60d1b",
+            "citation": "Paus. 1.28.2; Dem. 19.272",
+            "title": "Paus. 1.28.2; Dem. 19.272",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "b8bf552d-0349-4457-9994-4bd6bbf27443",
+        "assertion": "Before the joke, the speaker blames 'not the city' but 'wretched little men, counterfeit, half-foreign', who denounced Megarian cloaks, cucumbers, piglets and salt as contraband — the decree's effect seen from the market.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "e6818606-7cb2-4264-9c0f-3ce6e3f04ff8",
+            "citation": "Ar. Ach. 515–522",
+            "title": "Ar. Ach. 515–522",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "bc34ddd1-a8f9-4be5-8dbc-d0a86b3a1510",
+        "assertion": "The Megarians complained at Sparta, among many other grievances, that they were barred from the harbours of the Athenian empire and the market of Attica, against the treaty.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "1a04b6cf-59d5-49f6-9029-8c4c8c265121",
+            "citation": "Thuc. 1.67.4",
+            "title": "Thuc. 1.67.4",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "bc843cc7-67ec-450d-a2b1-6777c068ae3f",
+        "assertion": "Plutarch says that 'about this time' Aspasia was tried for impiety, prosecuted by the comic poet Hermippus, and Diopeithes carried a decree against those who taught about the heavens, aimed at Pericles through Anaxagoras.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "94ba16c7-766d-4191-9050-256a7be11f52",
+            "citation": "Plut. Per. 32.1; Plut. Per. 32.2",
+            "title": "Plut. Per. 32.1; Plut. Per. 32.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "bd2e04b2-4f43-401d-809f-de6c5e3aad46",
+        "assertion": "The Spartan king Archidamus urged the assembly not to vote for war yet: Athens was rich, naval and allied; ravaging Attica would not end the war quickly — 'I fear rather that we may leave it to our children' — so send embassies, prepare for two or three years, and offer arbitration.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "0e8d91ba-f90d-43c5-919d-c7758d4052fc",
+            "citation": "Thuc. 1.80.1; Thuc. 1.81.6; Thuc. 1.82.1; Thuc. 1.82.2; Thuc. 1.85.2; Thuc. 1.79.2",
+            "title": "Thuc. 1.80.1; Thuc. 1.81.6; Thuc. 1.82.1; Thuc. 1.82.2; Thuc. 1.85.2; Thuc. 1.79.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "bd8552d3-99ae-4492-99a2-09aa3c111b5c",
+        "assertion": "The earliest surviving literary allusion to Athens' silver is in Aeschylus' Persians (472 BC): 'a spring of silver, a treasure in the earth'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "024b89c4-c5bb-4cb4-a9d3-9ad4bc0c1615",
+            "citation": "Aesch. Pers. 238",
+            "title": "Aesch. Pers. 238",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "c4803fb9-64bf-4253-a15f-b4820d31afa9",
+        "assertion": "Plutarch calls the Phidias story 'the worst cause of all, but the one with the most witnesses', tells it with 'they say' and 'as some say', and ends: 'these are the reasons alleged … but the truth is unclear'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "52ec6c3c-e2ee-4efd-a0b6-d320b8a2cdfc",
+            "citation": "Plut. Per. 31.2; Plut. Per. 32.3",
+            "title": "Plut. Per. 31.2; Plut. Per. 32.3",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "cd1155b7-1172-4f1c-9143-6af2a919d25e",
+        "assertion": "Thucydides had the plague of 430 himself and describes its symptoms so that it could be recognised if it came again.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "e01340f2-d85d-4118-85ac-8ffd439610e2",
+            "citation": "Thuc. 2.48.3",
+            "title": "Thuc. 2.48.3",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "ce5b625f-0d4a-4154-922e-4f5137ea196f",
+        "assertion": "In The Atlantic (24 September 2015) Allison repeated the sentence, counted war in 12 of 16 cases over 500 years, and added: 'War, however, is not inevitable.'",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "36f22c20-d1ab-4810-a2de-c3c9c0ccadd2",
+            "citation": "G. Allison, \"The Thucydides Trap: Are the U.S. and China Headed for War?\", The Atlantic, 24 Sep 2015; same, later in the article",
+            "title": "G. Allison, \"The Thucydides Trap: Are the U.S. and China Headed for War?\", The Atlantic, 24 Sep 2015; same, later in the article",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "ce973035-1a74-447f-b338-cbf26bca5bc8",
+        "assertion": "At a Senate Foreign Relations subcommittee hearing on 14 November 2017 Allison said: 'So the proposition, the claim that says war between [the] U.S. and China is inevitable would be wrong on the evidence, but to say that the odds are not good would be correct.'",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "8f8b64cb-1d3f-4111-a2c6-4762a6e61fe6",
+            "citation": "G. Allison, Senate Foreign Relations subcommittee (East Asia), \"American Leadership in the Asia-Pacific, Part 4: The View from Beijing\", 14 Nov 2017 — Senate Recording Studio video, source 1:07:44.2–1:07:56.3; official hearing record (GPO govinfo) CHRG-115shrg36854",
+            "title": "G. Allison, Senate Foreign Relations subcommittee (East Asia), \"American Leadership in the Asia-Pacific, Part 4: The View from Beijing\", 14 Nov 2017 — Senate Recording Studio video, source 1:07:44.2–1:07:56.3; official hearing record (GPO govinfo) CHRG-115shrg36854",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "d1f90a03-e49a-45c0-b81f-6fd59764cb07",
+        "assertion": "Athens answered that it would do nothing on command but was ready to settle the complaints by arbitration as the treaty provided; the envoys went home and no more embassies came.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "89834f0e-9a9a-4008-ac9e-a973697f8f60",
+            "citation": "Thuc. 1.145.1",
+            "title": "Thuc. 1.145.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "d229d85f-c80f-41ec-9df8-d39df8983602",
+        "assertion": "The Spartan assembly voted that the treaty had been broken and that Athens was in the wrong, in the fourteenth year of the Thirty Years' Peace.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "451271d4-0559-4fc6-a4e1-7c14be0ffe7f",
+            "citation": "Thuc. 1.87.6; Thuc. 1.87.2; Thuc. 1.87.3",
+            "title": "Thuc. 1.87.6; Thuc. 1.87.2; Thuc. 1.87.3",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "d29e4cae-2455-472b-99e7-b529b608b8e8",
+        "assertion": "Diodorus quotes Aristophanes' Peace as confirmation, with a different opening line and two lines missing from our manuscripts' text — and Acharnians 531 ('Pericles the Olympian lightened, thundered…') beside it.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "cccc2d0d-8137-43f3-8721-0aa0fc1045e6",
+            "citation": "Diod. 12.40.6; Ar. Peace 603–605",
+            "title": "Diod. 12.40.6; Ar. Peace 603–605",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "d36a2a3c-182a-4b7e-8385-5538721cdf52",
+        "assertion": "Thucydides tells the Corcyra crisis as a series of hedged choices: Athens chose a defensive alliance, not a full one, sent ten ships with orders not to fight unless Corcyra was attacked — 'so as not to break the treaty' — then twenty more; at Sybota (433) the Athenians were drawn in until 'it came to this point of necessity' that Corinthians and Athenians fought; Corinth called it beginning a war and breaking the treaty, and Thucydides names it Corinth's 'first grievance'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "fa2db273-d9f6-4313-95d2-9a7a274a1151",
+            "citation": "Thuc. 1.44.3; Thuc. 1.45.3; Thuc. 1.49.7; Thuc. 1.53.2; Thuc. 1.55.2",
+            "title": "Thuc. 1.44.3; Thuc. 1.45.3; Thuc. 1.49.7; Thuc. 1.53.2; Thuc. 1.55.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "d3d07725-92ab-40a2-90ed-cd8ce9b7b578",
+        "assertion": "At Sparta in 432 the Aeginetans, afraid of Athens, sent no open embassy but secretly pressed hardest for war, saying they were not autonomous as the treaty required.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "28ca9985-4e50-4d26-9ec0-2c5ff1920cc1",
+            "citation": "Thuc. 1.67.2",
+            "title": "Thuc. 1.67.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "d5e3d4b8-54ef-40c0-b8b9-111261c508c5",
+        "assertion": "Thucydides repeats the point at the Spartan vote: they voted the treaty broken less because the allies persuaded them than because they feared Athenian power growing further, seeing most of Greece already under it.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "af52bce7-0c38-45b7-a575-c6002b533051",
+            "citation": "Thuc. 1.88.1; Thuc. 1.118.2",
+            "title": "Thuc. 1.88.1; Thuc. 1.118.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "d5e9518c-26dc-461d-95af-ed10dc20df84",
+        "assertion": "In 432 Athens besieged Potidaea, a Corinthian colony but a tribute-paying ally of Athens; the general Phormio walled it off from the Pallene side.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "bbd1a077-bcf1-47d4-a9d7-441c6f4a003f",
+            "citation": "Thuc. 1.56.2; Thuc. 1.64.2; Thuc. 1.66.1",
+            "title": "Thuc. 1.56.2; Thuc. 1.64.2; Thuc. 1.66.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "d9a44ed4-f558-42d6-a14d-ea79f0f19682",
+        "assertion": "Plutarch quotes the Acharnians lines, but as something the Megarians used: denying the murder of the Athenian herald Anthemocritus, they 'turned the blame on Aspasia and Pericles', using these 'famous, popular little verses'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "6e812e16-4145-4575-8e5d-06a36f241476",
+            "citation": "Plut. Per. 30.4",
+            "title": "Plut. Per. 30.4",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "da004dce-19b1-494b-851d-6f877e82895f",
+        "assertion": "The Constitution of the Athenians dates the find to the archonship of Nikodemos (483/2 BC), at Maroneia: a surplus of 100 talents, lent to the 100 richest Athenians, each of whom built one trireme — the ships that fought at Salamis.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "12ae835c-9778-460c-918d-97c35b6b83f9",
+            "citation": "Ath. Pol. 22.7; Plut. Them. 4.1; Plut. Them. 4.2",
+            "title": "Ath. Pol. 22.7; Plut. Them. 4.1; Plut. Them. 4.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "e17eae54-b2d1-4d6d-88c4-4f5d84b15ecf",
+        "assertion": "After Marathon (490) the Persian fleet sailed round Sounion to reach Athens before the army; the Athenians marched back in time.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "a7294bc7-0bf8-4bf0-ad0a-18cd7f8c9322",
+            "citation": "Hdt. 6.115.1",
+            "title": "Hdt. 6.115.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "e2f50e4e-5a60-4d7a-8855-fec24ea887ed",
+        "assertion": "Hobbes's first published work was his translation of Thucydides (1629); in his verse autobiography he wrote 'Sed mihi præ reliquis Thucydides placuit' — in the English version of 1680, 'There's none that pleas'd me like Thucydides'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "02d41888-8726-4780-8287-e4fe12e788a9",
+            "citation": "T. Hobbes, Eight Bookes of the Peloponnesian Warre (London: Hen. Seile, 1629), title page; Hobbes, Vita carmine expressa, in Opera Latina I (ed. Molesworth, 1839) p. lxxxviii; first printed 1679; The Life of Mr. Thomas Hobbes of Malmesbury … Translated into English (London 1680) — Newberry copy",
+            "title": "T. Hobbes, Eight Bookes of the Peloponnesian Warre (London: Hen. Seile, 1629), title page; Hobbes, Vita carmine expressa, in Opera Latina I (ed. Molesworth, 1839) p. lxxxviii; first printed 1679; The Life of Mr. Thomas Hobbes of Malmesbury … Translated into English (London 1680) — Newberry copy",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "e39b991d-23b4-41e3-a756-1ed35f027f13",
+        "assertion": "Pericles told the Athenians not to think they would be going to war over a trifle if they refused to lift the Megarian decree: giving way would only bring a bigger demand.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "94e70538-6b67-42e6-b2b1-f494d64b0f66",
+            "citation": "Thuc. 1.140.4; Thuc. 1.140.5",
+            "title": "Thuc. 1.140.4; Thuc. 1.140.5",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "e4600143-dffe-432b-8928-73e107af940c",
+        "assertion": "Spartan envoys told Athens that there would be no war if it lifted the Megarian decree, which barred the Megarians from the harbours of the Athenian empire and the Attic market; Athens refused, accusing Megara of farming sacred and unmarked border land and harbouring runaway slaves.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "c4b41236-2b0e-4ca3-bd6c-d9d04a516688",
+            "citation": "Thuc. 1.139.1; Thuc. 1.139.2",
+            "title": "Thuc. 1.139.1; Thuc. 1.139.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "ea26b10c-d32d-4008-a8a1-928169c06341",
+        "assertion": "In 432 BC no fortification at Sounion is attested in the texts we examined: Thucydides reports that the Athenians fortified it in winter 413/12 'so that the grain ships might round it safely'; archaeologists date the fortress tower to 413/12.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "605c5461-2bb1-42be-a771-a9340bc606b4",
+            "citation": "Thuc. 8.4.1",
+            "title": "Thuc. 8.4.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "ef43dae4-20ec-42ac-b6eb-6e6a28bc31cf",
+        "assertion": "Kantharos (κάνθαρος) means a dung-beetle, but also a two-handled drinking cup and a kind of Naxian boat; why the Piraeus harbour bore the name is not known: an ancient commentary on Aristophanes derives it from a local hero Kantharos (citing Philochoros) or from the kantharos-boats moored there.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "8a4c2935-3016-4ebe-890d-ece947c659fc",
+            "citation": "LSJ s.v. κάνθαρος (Perseus); Scholia on Ar. Peace 145 (Dübner, Scholia Graeca in Aristophanem, archive.org OCR, normalised)",
+            "title": "LSJ s.v. κάνθαρος (Perseus); Scholia on Ar. Peace 145 (Dübner, Scholia Graeca in Aristophanem, archive.org OCR, normalised)",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "f0ed7312-2adb-4fea-afba-6e04b68e7adf",
+        "assertion": "In the 350s Xenophon notes forts by the mines at Anaphlystos on the southern sea and at Thorikos on the northern, about sixty stades apart.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "5c005bb1-4488-40bf-8803-082796a83220",
+            "citation": "Xen. Poroi 4.43",
+            "title": "Xen. Poroi 4.43",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "f1e34ba5-2737-40aa-8bd5-3256dbd8b8c6",
+        "assertion": "Aristophanes imagines how Athens would react to a provocation: three hundred ships launched at once, the city loud with soldiers, pay, rations — and the dockyard ringing with oars being planed.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "8efb9329-bb17-4568-ae1b-7e07222a3de1",
+            "citation": "Ar. Ach. 544–547",
+            "title": "Ar. Ach. 544–547",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "f558eeb1-3a8c-4ee9-ba52-a53c2972d462",
+        "assertion": "Tim Rood had already identified the Feetham revision in 2007: reviewing a Crawley reissue in Bryn Mawr Classical Review, he noted that the translation of 1.23.6 'in fact derives from a revision of Crawley made by Richard Feetham in 1903 — a fact neglected by most modern editions of Crawley'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "25c64ec7-5b32-4fee-b950-dfdcfc1cba50",
+            "citation": "T. Rood, review of D. Lateiner (ed.), Thucydides: The Peloponnesian War (Barnes & Noble 2006), BMCR 2007.08.14, n. 2",
+            "title": "T. Rood, review of D. Lateiner (ed.), Thucydides: The Peloponnesian War (Barnes & Noble 2006), BMCR 2007.08.14, n. 2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "f5a5fd06-0e14-41d8-9bc2-557c9bbd8ea9",
+        "assertion": "Before the war Thucydides' speakers voice the fear he calls the truest cause: the Corcyraeans tell Athens the Spartans are eager for war 'through fear of you' (1.33.3); the Corinthians accuse Sparta of letting Athenian power 'double' (1.69.4) and call Athens a 'tyrant city' (1.122.3, 1.124.3); the Athenians at Sparta say they themselves were compelled to build their empire 'chiefly by fear, then honour, then profit' (1.75.3).",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "2878bae2-3472-4e70-91d9-be7e63ca0d7d",
+            "citation": "Thuc. 1.33.3; Thuc. 1.69.4; Thuc. 1.124.3; Thuc. 1.75.3",
+            "title": "Thuc. 1.33.3; Thuc. 1.69.4; Thuc. 1.124.3; Thuc. 1.75.3",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "f6d98185-2f19-4450-8146-e4c20f5d546b",
+        "assertion": "The phrase was in print before Allison's 2012 op-ed: in January 2011 the New York Times (David Sanger) wrote of 'what Graham Allison of Harvard University has labeled \"the Thucydides Trap\"'; and in 1980 the novelist Herman Wouk, lecturing at the Naval War College on the nuclear age, asked 'How do we break out of this Thucydidean trap'.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "200d2fd2-a58e-4403-8a42-9b1a4c36d707",
+            "citation": "D. E. Sanger, \"Superpower and Upstart: Sometimes It Ends Well\", New York Times, online 22 Jan 2011; print 23 Jan 2011, p. WK1; D. W. Drezner, \"This week on Thucydides Abuse Watch\", Foreign Policy, 24 Jan 2011; H. Wouk, \"Sadness and Hope: Some Thoughts on Modern Warfare\", Naval War College Review 33.5 (1980), printed p. 6",
+            "title": "D. E. Sanger, \"Superpower and Upstart: Sometimes It Ends Well\", New York Times, online 22 Jan 2011; print 23 Jan 2011, p. WK1; D. W. Drezner, \"This week on Thucydides Abuse Watch\", Foreign Policy, 24 Jan 2011; H. Wouk, \"Sadness and Hope: Some Thoughts on Modern Warfare\", Naval War College Review 33.5 (1980), printed p. 6",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "f96321b0-528b-4a3f-a3c2-7bacdfe1d53b",
+        "assertion": "Two days earlier, in Seattle on 22 September 2015, Xi Jinping said: 'There is no such thing as the so-called Thucydides trap in the world. But should major countries time and again make the mistakes of strategic miscalculation, they might create such traps for themselves.'",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "c94ae0e3-fa00-4f98-9794-b00429d9ece3",
+            "citation": "Full text of Xi Jinping's speech on China-U.S. relations in Seattle, Seattle, 22 Sep 2015 — official English rendering (PRC Consulate General, Chicago)",
+            "title": "Full text of Xi Jinping's speech on China-U.S. relations in Seattle, Seattle, 22 Sep 2015 — official English rendering (PRC Consulate General, Chicago)",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "fa460cac-66e6-46ca-a233-81b25273e0e5",
+        "assertion": "The circuit walls visible today on the Akte peninsula of the Piraeus are attributed in the excavators' notices to Konon's rebuild of the 390s BC, after the walls were demolished in 404; in 432 a wall stood on the same line in its Themistoclean phase.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "9ea6fbe2-b9fe-43e8-881b-03a9ecf5fc60",
+            "citation": "Chronique des fouilles en ligne #20244 (Le Pirée 1982, presqu’île de l’Aktè); Chronique des fouilles en ligne #13919 (Le Pirée 1997); Paus. 1.2.2",
+            "title": "Chronique des fouilles en ligne #20244 (Le Pirée 1982, presqu’île de l’Aktè); Chronique des fouilles en ligne #13919 (Le Pirée 1997); Paus. 1.2.2",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "fabf228a-b961-40df-b74b-957d971474b9",
+        "assertion": "As general in Thrace in 424, Thucydides — who held rights to work gold mines there — arrived at Eion late on the day Amphipolis surrendered to Brasidas; he was then exiled for twenty years, which, he says, let him see both sides.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "e4a6ea11-0fdf-4a52-bd79-e7cfbda1f51e",
+            "citation": "Thuc. 4.104.4; Thuc. 4.105.1; Thuc. 4.106.3; Thuc. 5.26.5",
+            "title": "Thuc. 4.104.4; Thuc. 4.105.1; Thuc. 4.106.3; Thuc. 5.26.5",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "fd5b8fc6-08c2-41c2-9502-90773ba99bdf",
+        "assertion": "In the 450s Athens built Long Walls to the sea, one to Phaleron and one to the Piraeus; Thucydides gives the Phaleric wall as 35 stades and the walls to the Piraeus as 40.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "761434bf-2dc5-482c-b8f0-7ebb135e05a7",
+            "citation": "Thuc. 1.107.1; Thuc. 1.108.3; Thuc. 2.13.7; Pl. Grg. 455e",
+            "title": "Thuc. 1.107.1; Thuc. 1.108.3; Thuc. 2.13.7; Pl. Grg. 455e",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      },
+      {
+        "id": "ffa4e2d7-57d3-450b-aaec-7d4c051d8378",
+        "assertion": "Diodorus adds the Phidias affair and the prosecution of Anaxagoras for impiety, and says Pericles judged it in his interest to throw the city into a great war so that it would need him and have no leisure to examine his accounts.",
+        "status": "asserted",
+        "sources": [
+          {
+            "id": "bd643dc4-873c-4761-813d-d6e935c2884f",
+            "citation": "Diod. 12.39.1; Diod. 12.39.2; Diod. 12.39.3",
+            "title": "Diod. 12.39.1; Diod. 12.39.2; Diod. 12.39.3",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 4188292
+          }
+        ]
+      }
+    ]
+  }
+}

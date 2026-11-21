@@ -11,8 +11,8 @@ and verify it.
 - `examples/voyage-432bc/` — a published 11-hour film. `eokyma-export/` holds the two statements exactly as the
   publisher's software exports them for the live edition (47 claims, 16 withdrawn); `claims.statement.UNSIGNED.json`
   is the richer record built from the claims bench, with the reason and replacement for every withdrawal.
-- `examples/last-autumn/` — a draft for the film *The Last Autumn Before the War* (119 claims), three of which point
-  back at withdrawals and a dispute in the voyage film. The subject digest is a placeholder until the film is sealed
-  as an edition.
+- `examples/last-autumn/` — the 70-minute film *The Last Autumn Before the War* (119 claims), published as edition 1.
+  `eokyma-export/` holds the publisher's two statements; `claims.statement.UNSIGNED.json` is the bench record, with
+  the passage read for every claim and three claims that point back at withdrawals and a dispute in the voyage film.
 
 Licence: Apache-2.0.

@@ -1,0 +1,67 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "fbEaVeqkaWg-edition-1.mp4",
+      "digest": {
+        "sha256": "50e98b79a7e85afe3e66f012524b6ad3fb397a633cb2af815f1f09503a42245a"
+      }
+    }
+  ],
+  "predicateType": "https://slsa.dev/provenance/v1",
+  "predicate": {
+    "buildDefinition": {
+      "buildType": "https://eokyma.com/attestations/build/v0.1",
+      "externalParameters": {
+        "edition": "https://eokyma.com/watch/fbEaVeqkaWg/versions/1",
+        "mode": "uploaded",
+        "inputHash": "b81ad53ae657aa96c6dc33e77a8348e2ae952204dd3c41d013a1b5f564b53f83"
+      },
+      "internalParameters": {
+        "tool": "ffmpeg",
+        "uploadPresetId": "upload-flat-1080p",
+        "normalisation": "transcode",
+        "observedMedia": {
+          "fps": 24,
+          "codec": "h264",
+          "width": 1920,
+          "height": 1080,
+          "hasAudio": true,
+          "durationMs": 4188458
+        }
+      },
+      "resolvedDependencies": [
+        {
+          "name": "source-media",
+          "digest": {
+            "sha256": "bac40bc5fe17130c293cf6370c22fc4e0f1e01eecaaefb4ac4a64d4b1f3e0070"
+          }
+        }
+      ]
+    },
+    "runDetails": {
+      "builder": {
+        "id": "https://eokyma.com/attestations/builders/worker",
+        "version": {
+          "eolumen": "uploaded-normalise-v5",
+          "ffmpeg": "9.0.2"
+        }
+      },
+      "metadata": {
+        "invocationId": "038db4363c5b789c3b5ea9dcbdb04abfe3072d3fe7c1859b17505425ff6b6437",
+        "finishedOn": "2026-11-21T14:40:34.686Z"
+      },
+      "byproducts": [
+        {
+          "name": "captions",
+          "digest": {
+            "sha256": "84d6282a81a3e0ddc9811f3625f02914de35b4f11e9b9b82aec09307eb7aec27"
+          },
+          "annotations": {
+            "captionStatus": "machine_unreviewed"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "subject": [
+    {
+      "name": "fbEaVeqkaWg-edition-1.mp4",
+      "digest": {
+        "sha256": "50e98b79a7e85afe3e66f012524b6ad3fb397a633cb2af815f1f09503a42245a"
+      }
+    }
+  ],
+  "edition": {
+    "publisher": "Eostrata",
+    "title": "The Last Autumn Before the War: Did Thucydides Say War Was Inevitable?",
+    "url": "https://eokyma.com/watch/fbEaVeqkaWg/versions/1",
+    "editionNumber": 1,
+    "releaseHash": "038db4363c5b789c3b5ea9dcbdb04abfe3072d3fe7c1859b17505425ff6b6437",
+    "alsoPublishedAt": [
+      "https://www.youtube.com/watch?v=VmH6jnZBF9A"
+    ]
+  },
+  "method": {
+    "uri": "https://eostrata.com/bench",
+    "summary": "Every claim is checked against its cited source before publication. A claim that fails is refused and recorded, not dropped silently."
+  }
+}
