@@ -1,0 +1,57 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "C57CcyWSBh3-edition-2.mp4",
+      "digest": {
+        "sha256": "2a8560fcad334cde1d0dd7298f8c1bdb55ec7f7d2534aa76014cd05e7e5211aa"
+      }
+    }
+  ],
+  "predicateType": "https://slsa.dev/provenance/v1",
+  "predicate": {
+    "buildDefinition": {
+      "buildType": "https://eokyma.com/attestations/build/v0.1",
+      "externalParameters": {
+        "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2",
+        "mode": "uploaded",
+        "inputHash": "cf434a070b6543ed3f0c400d3579806c89603452e9904a50004715a280fe6858"
+      },
+      "internalParameters": {
+        "tool": "ffmpeg",
+        "uploadPresetId": "upload-flat-1080p",
+        "normalisation": "transcode",
+        "observedMedia": {
+          "fps": 24,
+          "codec": "h264",
+          "width": 1920,
+          "height": 1080,
+          "hasAudio": true,
+          "durationMs": 41152667
+        }
+      },
+      "resolvedDependencies": [
+        {
+          "name": "source-media",
+          "digest": {
+            "sha256": "6b94c7c4cde228b25a26f2e33543555a62f30ddead84c8836bbd5f80a849fe71"
+          }
+        }
+      ]
+    },
+    "runDetails": {
+      "builder": {
+        "id": "https://eokyma.com/attestations/builders/worker",
+        "version": {
+          "eolumen": "uploaded-normalise-v4",
+          "ffmpeg": "9.0"
+        }
+      },
+      "metadata": {
+        "invocationId": "3db3a507d5b9157469af2f87fd94c6d5550374fa976f7ceed73f366b7fb102a3",
+        "finishedOn": "2026-10-11T02:37:21.967Z"
+      },
+      "byproducts": []
+    }
+  }
+}
