@@ -192,6 +192,65 @@ class CrossWork(unittest.TestCase):
         self.assertTrue(any("whose position there is withdrawn" in e for e in errors(self.later(relation="follows-dispute"), [minimal()])))
 
 
+class WhatTheReportMayClaim(unittest.TestCase):
+    """The report must not make a record look better checked than it is."""
+
+    def person(self, action):
+        s = minimal()
+        s["predicate"]["claims"][0]["trail"] = [{"at": "2026-11-01", "actor": {"name": "A. Reader", "type": "person"}, "action": action}]
+        return validate.validate(s)[1]
+
+    def test_a_person_who_only_proposed_a_claim_has_not_checked_it(self):
+        for action in ("proposed", "sourced", "locked"):
+            self.assertEqual(self.person(action)["entriesCheckedByANamedPerson"], 0, action)
+        self.assertEqual(self.person("proposed")["entriesNotCheckedByANamedPerson"], 3)
+
+    def test_a_person_who_checked_a_claim_is_counted(self):
+        for action in ("checked", "verified", "contested", "refused"):
+            self.assertEqual(self.person(action)["entriesCheckedByANamedPerson"], 1, action)
+
+    def test_a_link_whose_target_was_not_supplied_is_reported_as_not_checked(self):
+        s = CrossWork().later()
+        s["predicate"]["claims"][0]["related"].append({"relation": "same-as", "id": "invented", "edition": "https://example.org/e/nowhere"})
+        errs, rep = validate.validate(s, [minimal()])
+        self.assertEqual(errs, [])
+        self.assertEqual((rep["crossWorkLinksChecked"], rep["crossWorkLinksNotChecked"]), (1, 1))
+
+    def run_cli(self, statement, *args):
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "s.json")
+            with open(path, "w") as f:
+                f.write(statement if isinstance(statement, str) else json.dumps(statement))
+            return subprocess.run([sys.executable, os.path.join(ROOT, "tools", "validate.py"), path, *args], capture_output=True, text=True)
+
+    def test_an_unchecked_link_is_announced_and_can_be_made_an_error(self):
+        s = CrossWork().later()
+        r = self.run_cli(s)
+        self.assertEqual(r.returncode, 0)
+        self.assertIn("NOT CHECKED: 1 cross-work link", r.stdout)
+        r = self.run_cli(s, "--require-links")
+        self.assertEqual(r.returncode, 1)
+        self.assertIn("could not be checked", r.stderr)
+
+    def test_a_key_given_twice_is_refused(self):
+        text = json.dumps(minimal()).replace('"issuedAt"', '"issuedAt": "2026-01-01T00:00:00Z", "issuedAt"', 1)
+        r = self.run_cli(text)
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("appears twice", r.stderr)
+
+    def test_time_ranges_nobody_compared_with_the_file(self):
+        s = minimal()
+        self.assertEqual(validate.validate(s)[1]["howTimeRangesWereFound"], "not stated")
+        s["predicate"]["locating"] = {"method": "Computed from the edit timeline.", "by": AI}
+        errs, rep = validate.validate(s)
+        self.assertEqual(errs, [])
+        self.assertFalse(rep["timeRangesComparedWithTheFileByAPerson"])
+        s["predicate"]["locating"]["confirmedBy"] = AI
+        self.assertTrue(any("must be a person" in e for e in errors(s)))
+        s["predicate"]["locating"]["confirmedBy"] = {"name": "A. Reader", "type": "person"}
+        self.assertTrue(validate.validate(s)[1]["timeRangesComparedWithTheFileByAPerson"])
+
+
 class FileDigest(unittest.TestCase):
     def test_file_digest_is_checked(self):
         with tempfile.TemporaryDirectory() as d:
@@ -253,6 +312,23 @@ class Build(unittest.TestCase):
         self.assertEqual([c["id"] for c in s["predicate"]["claims"]], ["c1", "c2"])
         self.assertEqual([(c["id"], c["replaces"]) for c in s["predicate"]["corrections"]], [("c2r", "c2")])
         self.assertEqual(s["predicate"]["claims"][1]["where"], [])
+
+    def test_refuses_a_claim_the_export_lists_twice(self):
+        self.export["predicate"]["claims"].append(dict(self.export["predicate"]["claims"][0]))
+        with self.assertRaisesRegex(build.Refuse, "c1: appears more than once in the publisher's export"):
+            self.run_build()
+
+    def test_refuses_a_bench_row_listed_twice(self):
+        self.rows.append(dict(self.rows[0]))
+        with self.assertRaisesRegex(build.Refuse, "c1: appears more than once in the bench rows"):
+            self.run_build()
+
+    def test_refuses_an_input_object_with_the_same_key_twice(self):
+        self.run_build()
+        with open(os.path.join(self.d, "replacements.json"), "w") as f:
+            f.write('{"c2": "c2r", "c2": "other"}')
+        with self.assertRaisesRegex(build.Refuse, "replacements.json: the same key appears twice"):
+            build.build(self.d, self.actors)
 
     def test_refuses_when_the_wording_differs(self):
         self.rows[0]["assertion"] = "A, more or less."

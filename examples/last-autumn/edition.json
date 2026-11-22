@@ -6,5 +6,12 @@
   },
   "alsoPublishedAt": [
     "https://www.youtube.com/watch?v=VmH6jnZBF9A"
-  ]
+  ],
+  "locating": {
+    "method": "Each claim was matched against the narration lines and on-screen overlays of the final cut's timeline, and the timeline's times were taken as the file's. Not compared with the rendered video. See anchors.json.",
+    "by": {
+      "name": "Claude (AI model, run by the publisher)",
+      "type": "ai-model"
+    }
+  }
 }

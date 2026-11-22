@@ -11,7 +11,7 @@ usage: build.py <example-dir> [--actors tools/actors.json]  > claims.statement.j
 <example-dir> holds:
   eokyma-export/claims.statement.json   the publisher's export (subject, edition, pinned claims, positions)
   bench-rows.raw.json                   the bench rows for this work
-  edition.json                          method, alsoPublishedAt, durationMs
+  edition.json                          method, alsoPublishedAt, durationMs, locating (how the time ranges were found)
   replacements.json   (optional)        { "<withdrawn claim id>": "<correction id>" }
   anchors.json        (optional)        { "claims": { "<claim id>": [ { "startMs", "endMs" } ] } }
                                         used only when the export binds claims to the whole file; when both locate a
@@ -40,8 +40,26 @@ def load(d, name, default=None):
         if default is None:
             raise Refuse(f"missing {p}")
         return default
+
+    def no_duplicate_keys(pairs):
+        keys = [k for k, _ in pairs]
+        twice = sorted({k for k in keys if keys.count(k) > 1})
+        if twice:
+            raise Refuse(f"{name}: the same key appears twice in one object: {', '.join(twice)}")
+        return dict(pairs)
+
     with open(p, encoding="utf-8") as f:
-        return json.load(f)
+        return json.load(f, object_pairs_hook=no_duplicate_keys)
+
+
+def by_id(records, what):
+    """A record listed twice is a fault in the input, even when the two copies agree. Never keep one and drop the other."""
+    out = {}
+    for r in records:
+        if r["id"] in out:
+            raise Refuse(f"{r['id']}: appears more than once in {what}")
+        out[r["id"]] = r
+    return out
 
 
 def trail(row, actors):
@@ -109,7 +127,7 @@ def common(row, actors, uris):
 
 def build(d, actors):
     export = load(d, "eokyma-export/claims.statement.json")
-    rows = {r["id"]: r for r in load(d, "bench-rows.raw.json")}
+    rows = by_id(load(d, "bench-rows.raw.json"), "the bench rows")
     extra = load(d, "edition.json")
     replaced_by = load(d, "replacements.json", {})
     anchors = load(d, "anchors.json", {}).get("claims", {})
@@ -121,7 +139,7 @@ def build(d, actors):
     duration = extra.get("durationMs")
 
     not_in_file = load(d, "not-in-file.json", {})
-    pinned = {c["id"]: c for c in pred["claims"]}
+    pinned = by_id(pred["claims"], "the publisher's export")
     for cid in not_in_file:
         if cid not in rows:
             raise Refuse(f"{cid}: listed as not in the file but unknown to the bench")
@@ -193,6 +211,7 @@ def build(d, actors):
         "edition": edition,
         "method": extra["method"],
         "issuedAt": extra.get("issuedAt", pred["issuedAt"]),
+        **({"locating": extra["locating"]} if extra.get("locating") and any(c["where"] for c in claims) else {}),
         "summary": dict(sorted(collections.Counter(c["position"] for c in claims).items())),
         "claims": claims,
     }

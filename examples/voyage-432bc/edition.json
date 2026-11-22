@@ -3,5 +3,12 @@
   "method": {
     "uri": "https://eostrata.com/bench",
     "summary": "Every claim is checked against its cited source. A claim that fails is withdrawn and stays on the record with the reason and its replacement."
+  },
+  "locating": {
+    "method": "Computed by running the film's own placard code every half second over the whole running time; a placard counts as shown at drawn opacity 0.5 or more. Not compared with the rendered video. See anchors.json.",
+    "by": {
+      "name": "Claude (AI model, run by the publisher)",
+      "type": "ai-model"
+    }
   }
 }

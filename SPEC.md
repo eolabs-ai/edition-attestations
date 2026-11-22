@@ -76,6 +76,7 @@ re-encoding that changes what is seen or heard, or its timing, is a new edition.
 | `method.uri` | yes | A public description of how claims are checked. |
 | `method.summary` | no | One or two sentences. |
 | `issuedAt` | yes | The moment at which the positions below are the publisher's (RFC 3339, `Z`). |
+| `locating` | no | How the time ranges in `where` were found: `{ "method", "by", "confirmedBy" }`. `method` is a sentence or two, `by` an actor (see Trail). `confirmedBy`, a `person` actor, is present only when that person has compared the ranges with the published file. Without it, a reader should take the ranges as not compared with the file by anyone accountable. |
 | `supersedes` | no | `{ "sha256": "<hex>" }`: digest of the earlier statement over the same subject that this one replaces. |
 | `summary` | yes | Count of `claims` per `position`. MUST equal the counts in `claims`. |
 | `claims` | yes | Every claim **the file makes** that the publisher answers for, sorted by `id`. |
@@ -166,8 +167,10 @@ Each entry: `at` (date), `actor`, `action`, and optionally `verdict` and `note`.
 | `program` | Deterministic software (a script, a string search). |
 | `ai-model` | A language model or other AI system, whoever ran it. |
 
-An entry made by an AI system MUST say so. A trail with no `person` entry has not been reviewed by an accountable
-human, and a reader is entitled to draw that conclusion.
+An entry made by an AI system MUST say so. A claim counts as checked by a person only when its trail has a `checked`,
+`verified`, `contested` or `refused` entry whose actor is a `person`. A person who proposed, sourced or locked a claim
+has not thereby checked it. A trail without such an entry has not been reviewed by an accountable human, and a reader
+is entitled to draw that conclusion.
 
 `action` is one of `proposed`, `checked`, `verified`, `sourced`, `contested`, `refused`, `locked`. A `checked` entry
 SHOULD record the passage that was read.
@@ -190,7 +193,9 @@ format finds them automatically.
 1. Verify the signature and the signer's identity with standard tools.
 2. Compute the SHA-256 of the file you hold and compare it with `subject[0].digest.sha256`.
 3. Run `tools/validate.py` (or an equivalent): structure, identifiers, `summary`, time ranges, the two-way link
-   between each withdrawn claim and its correction, and, given the other statement, each cross-work link.
+   between each withdrawn claim and its correction, and, given the other statement, each cross-work link. A link
+   whose target statement was not supplied has **not** been checked: the validator says how many, and
+   `--require-links` turns any such link into an error. Use it before relying on, or signing, a statement.
 4. Optional, and the point of the format: open any claim's sources and repeat the check recorded in its trail.
 
 ## Companion statement
@@ -212,6 +217,8 @@ of the uploaded original, tool versions, and digests of captions and renditions.
 - A source may carry a `uri`.
 - `subject` may hold one entry per published encoding of the same edition.
 - `whole` added, for a claim about the entire file.
+- `locating` added: how the time ranges were found, and whether a person compared them with the file.
+- "Checked by a person" is defined by the action as well as the actor.
 
 ## Open questions
 

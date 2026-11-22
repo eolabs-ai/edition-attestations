@@ -76,7 +76,7 @@ Each film example folder holds the inputs and the built statement:
 
 ```
 python3 tools/validate.py examples/voyage-432bc/claims.statement.json
-python3 tools/validate.py examples/last-autumn/claims.statement.json --related examples/voyage-432bc/claims.statement.json
+python3 tools/validate.py examples/last-autumn/claims.statement.json --related examples/voyage-432bc/claims.statement.json --require-links
 python3 tools/validate.py <statement> --file <the published video file>     # also checks the file's SHA-256
 python3 tools/validate.py examples/handel-air/tracks/air.claims.statement.json
 ```
@@ -91,6 +91,12 @@ The validator prints what a reader should know before relying on a statement, th
 | Entries checked by a named person | 0 of 45 | 0 of 86 |
 | Sources with a stable address | 44 of 45 | 197 of 198 |
 | Links to an earlier work, checked against its statement | 0 | 2 of 2 |
+| Time ranges compared with the file by a person | no | no |
+
+These are counts of what the record contains. A located claim is one with a time range, not one whose range has been
+watched; a source with an address is one that can be opened, not one that has been shown to say what the claim says.
+Without `--related`, the validator still passes a statement and says how many links it could not check; with
+`--require-links` an unchecked link is an error. The builder refuses an input that lists a claim twice.
 
 ## Known limits of the examples
 

@@ -27,6 +27,13 @@
       "summary": "Every claim is checked against its cited source before publication. A claim that fails is refused and recorded, not dropped silently."
     },
     "issuedAt": "2026-11-22T09:22:59.986Z",
+    "locating": {
+      "method": "Each claim was matched against the narration lines and on-screen overlays of the final cut's timeline, and the timeline's times were taken as the file's. Not compared with the rendered video. See anchors.json.",
+      "by": {
+        "name": "Claude (AI model, run by the publisher)",
+        "type": "ai-model"
+      }
+    },
     "summary": {
       "asserted": 85,
       "qualified": 1

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check a claims statement (predicate v0.2). Standard library only.
 
-usage: validate.py <statement.json> [--file <published file>] [--related <other statement.json>]...
+usage: validate.py <statement.json> [--file <published file>] [--related <other statement.json>]... [--require-links]
 
 Checks structure, identifiers, the summary, time ranges, the two-way link between each withdrawn claim and its
 correction and, for every --related statement given, each cross-work link. With --file, checks the SHA-256 of the file
@@ -16,6 +16,7 @@ from urllib.parse import urlparse
 STATEMENT_TYPE = "https://in-toto.io/Statement/v1"
 PREDICATE_TYPE = "https://eokyma.com/attestations/claims/v0.2"
 POSITIONS = ("asserted", "qualified", "disputed", "withdrawn")
+REVIEW_ACTIONS = ("checked", "verified", "contested", "refused")  # the actions that record a judgement on the claim
 ACTOR_TYPES = ("person", "organisation", "program", "ai-model")
 ACTIONS = ("proposed", "checked", "verified", "sourced", "contested", "refused", "locked")
 RELATIONS = {"follows-withdrawal": "withdrawn", "follows-dispute": "disputed", "same-as": None}
@@ -69,6 +70,10 @@ class Checker:
                     self.err(here, "uri is not an absolute URI")
                 if "relationship" in s and s["relationship"] not in RELATIONSHIPS:
                     self.err(here, f"relationship must be one of {RELATIONSHIPS}")
+
+    def actor(self, at, a):
+        if not (isinstance(a, dict) and is_str(a.get("name")) and a.get("type") in ACTOR_TYPES):
+            self.err(at, f"must be {{ name, type }} with type one of {', '.join(ACTOR_TYPES)}")
 
     def trail(self, at, trail):
         if not isinstance(trail, list):
@@ -153,6 +158,16 @@ class Checker:
             self.err("method", "needs a uri")
         if not (isinstance(p.get("issuedAt"), str) and TIME.match(p["issuedAt"])):
             self.err("issuedAt", "must be an RFC 3339 time ending in Z")
+        if "locating" in p:
+            loc = p["locating"]
+            if not (isinstance(loc, dict) and is_str(loc.get("method"))):
+                self.err("locating", "needs a method: how the time ranges were found")
+            else:
+                self.actor("locating.by", loc.get("by"))
+                if "confirmedBy" in loc:
+                    self.actor("locating.confirmedBy", loc["confirmedBy"])
+                    if isinstance(loc["confirmedBy"], dict) and loc["confirmedBy"].get("type") != "person":
+                        self.err("locating.confirmedBy", "must be a person: someone who compared the ranges with the file")
         if "supersedes" in p:
             sup = p["supersedes"]
             if not (isinstance(sup, dict) and isinstance(sup.get("sha256"), str) and HEX64.match(sup["sha256"])):
@@ -289,8 +304,12 @@ class Checker:
 def report(claims, corrections):
     """Facts a reader should know. None of these is an error."""
     unlocated = [c["id"] for c in claims if c.get("where") == [] and c.get("whole") is not True]
+    def by_person(c, actions):
+        return any(isinstance(t, dict) and isinstance(t.get("actor"), dict) and t["actor"].get("type") == "person" and t.get("action") in actions
+                   for t in c.get("trail", []))
     def human(c):
-        return any(isinstance(t, dict) and isinstance(t.get("actor"), dict) and t["actor"].get("type") == "person" for t in c.get("trail", []))
+        # Proposing, sourcing or locking a claim is not checking it.
+        return by_person(c, REVIEW_ACTIONS)
     entries = claims + corrections
     sources = [s for c in entries for s in c.get("sources", []) if isinstance(s, dict) and not s.get("restricted")]
     withdrawn = [c for c in claims if c.get("position") == "withdrawn"]
@@ -302,10 +321,21 @@ def report(claims, corrections):
         "withdrawnClaims": len(withdrawn),
         "withdrawnClaimsWithACorrection": sum(1 for c in withdrawn if "replacedBy" in c),
         "entriesCheckedByANamedPerson": sum(1 for c in entries if human(c)),
-        "entriesWithNoPersonInTheTrail": sum(1 for c in entries if not human(c)),
+        "entriesNotCheckedByANamedPerson": sum(1 for c in entries if not human(c)),
         "sources": len(sources),
         "sourcesWithoutAnAddress": sum(1 for s in sources if "uri" not in s),
         "crossWorkLinks": sum(len(c.get("related", [])) for c in claims),
+    }
+
+
+def locating_report(p, claims):
+    """How the time ranges were found, and whether a person has compared them with the file."""
+    if not any(c.get("where") for c in claims):
+        return {}
+    loc = p.get("locating") if isinstance(p.get("locating"), dict) else None
+    return {
+        "howTimeRangesWereFound": "not stated" if loc is None else f"stated; by {loc.get('by', {}).get('type')}",
+        "timeRangesComparedWithTheFileByAPerson": bool(loc and isinstance(loc.get("confirmedBy"), dict)),
     }
 
 
@@ -317,7 +347,23 @@ def validate(statement, others=()):
     rep = report(claims, corrections) if got else {}
     if got:
         rep["crossWorkLinksChecked"] = links_checked
+        rep["crossWorkLinksNotChecked"] = rep["crossWorkLinks"] - links_checked
+        rep.update(locating_report(statement["predicate"], claims))
     return ch.errors, rep
+
+
+def no_duplicate_keys(pairs):
+    keys = [k for k, _ in pairs]
+    twice = sorted({k for k in keys if keys.count(k) > 1})
+    if twice:
+        raise ValueError(f"the same key appears twice in one object: {', '.join(twice)}")
+    return dict(pairs)
+
+
+def load_json(path):
+    """A JSON parser keeps the last of two equal keys and says nothing. A record must not lose an entry that way."""
+    with open(path, encoding="utf-8") as f:
+        return json.load(f, object_pairs_hook=no_duplicate_keys)
 
 
 def sha256_file(path):
@@ -330,24 +376,28 @@ def sha256_file(path):
 
 def main(argv):
     args = argv[1:]
-    file_path, related, positional = None, [], []
+    file_path, related, positional, require_links = None, [], [], False
     while args:
         a = args.pop(0)
         if a == "--file":
             file_path = args.pop(0)
         elif a == "--related":
             related.append(args.pop(0))
+        elif a == "--require-links":
+            require_links = True
         else:
             positional.append(a)
     if len(positional) != 1:
         sys.exit(__doc__)
-    with open(positional[0], encoding="utf-8") as f:
-        statement = json.load(f)
-    others = []
-    for r in related:
-        with open(r, encoding="utf-8") as f:
-            others.append(json.load(f))
+    try:
+        statement = load_json(positional[0])
+        others = [load_json(r) for r in related]
+    except ValueError as e:
+        sys.exit(f"INVALID: {e}")
     errors, rep = validate(statement, others)
+    unchecked = rep.get("crossWorkLinksNotChecked", 0)
+    if require_links and unchecked:
+        errors.append(f"--require-links: {unchecked} cross-work link(s) could not be checked; give the statement of each edition they point at with --related")
     if file_path:
         want = [e.get("digest", {}).get("sha256") for e in statement.get("subject") or [] if isinstance(e, dict)]
         got = sha256_file(file_path)
@@ -363,6 +413,9 @@ def main(argv):
             print(f"  {e}", file=sys.stderr)
         sys.exit(1)
     print("\nstructure valid (signature not checked; truth of the claims cannot be checked by a program)")
+    if unchecked:
+        print(f"NOT CHECKED: {unchecked} cross-work link(s). Their target statements were not given, so nothing here shows that the "
+              "claims they point at exist. Use --related, and --require-links to make this an error.")
 
 
 if __name__ == "__main__":
