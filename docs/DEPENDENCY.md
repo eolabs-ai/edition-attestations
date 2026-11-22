@@ -3,6 +3,10 @@
 **A proposal, written by an AI model on 22 November 2026. Not part of the format (`SPEC.md`), not implemented, and
 not checked by a person.** Background and references: `LITERATURE.md`.
 
+> **Superseded in part (22 Nov 2026).** The status table below mixes two things: how a later work relates to an
+> earlier claim, and what an editor concluded on examining it. `MODEL.md` separates them. The worked table for the
+> two films remains a record of a first, string-matched pass.
+
 ## The gap
 
 `SPEC.md` has one relation for this, `follows-withdrawal`: a later claim was written after a withdrawal elsewhere

@@ -1,5 +1,8 @@
 # Literature review: what happens to later works when a claim is withdrawn
 
+> **Superseded (22 Nov 2026).** A first pass, largely from memory. Use `LITERATURE-ANALYSIS.md` and the reading notes
+> in `sources/` for any statement about prior work; treat this file as a list of leads.
+
 **Compiled by an AI model on 22 November 2026. It has not been checked by a person.**
 
 How to read the references. Each one was checked on that date in one of two ways, marked after the link:

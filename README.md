@@ -66,9 +66,12 @@ no reader has used it, so whether it helps anyone is untested.
   what it found. Awaiting a person: the same ten are a check sheet inside the reader page.
 - `tools/dsse.py`, `keys/`, `signed/` — sign a statement with a local key and verify it; nothing is written to a
   public log.
-- `docs/LITERATURE.md` — a literature review on what happens to later works when a claim is withdrawn.
-- `docs/DEPENDENCY.md` — a proposal, outside the format, for what a later work should state about an earlier
-  withdrawal.
+- `docs/LITERATURE-ANALYSIS.md`, `docs/sources/` — what about ten primary texts say on withdrawal and later
+  works, with quoted reading notes, and the one-sentence contribution that is left to claim.
+- `docs/MODEL.md` — a model of correction obligations: relationships between occurrences, editorial dispositions,
+  and nine properties. Draft, outside the format.
+- `docs/PREREGISTRATION.md` — protocol for a pilot on whether independent reviewers agree. Draft, not frozen.
+- `docs/LITERATURE.md`, `docs/DEPENDENCY.md` — earlier passes, superseded in part.
 - `tests/` — `python3 -m unittest discover -s tests -v`
 - `examples/voyage-432bc/` — an 11-hour film whose file shows 11 claims the publisher has withdrawn.
 - `examples/last-autumn/` — a 70-minute film, *The Last Autumn Before the War*, edition 2; two of its claims point
