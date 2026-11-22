@@ -448,6 +448,50 @@ class Reader(unittest.TestCase):
             self.assertIn("no page built", r.stderr)
 
 
+class Signed(unittest.TestCase):
+    """A local signature: the committed envelope verifies, and a changed payload or another key does not."""
+
+    DSSE = os.path.join(ROOT, "tools", "dsse.py")
+    PUB = os.path.join(ROOT, "keys", "draft-2026-11-22.pub.pem")
+    ENV = os.path.join(ROOT, "signed", "last-autumn.claims.dsse.json")
+
+    def verify(self, env, key=None):
+        return subprocess.run([sys.executable, self.DSSE, "verify", "--key", key or self.PUB, env, "--related",
+                               os.path.join(ROOT, "examples", "voyage-432bc", "claims.statement.json"), "--require-links"], capture_output=True, text=True)
+
+    def test_the_committed_envelope_verifies_and_holds_the_committed_statement(self):
+        import base64
+        r = self.verify(self.ENV)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("signature valid", r.stdout)
+        with open(self.ENV) as f, open(os.path.join(ROOT, "examples", "last-autumn", "claims.statement.json"), "rb") as g:
+            self.assertEqual(base64.b64decode(json.load(f)["payload"]), g.read())
+
+    def test_a_changed_payload_is_refused(self):
+        import base64
+        with open(self.ENV) as f:
+            env = json.load(f)
+        env["payload"] = base64.b64encode(base64.b64decode(env["payload"]).replace(b"Peace 145", b"Peace 137", 1)).decode()
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "e.json")
+            with open(path, "w") as f:
+                json.dump(env, f)
+            r = self.verify(path)
+        self.assertNotEqual(r.returncode, 0)
+        self.assertIn("SIGNATURE INVALID", r.stderr)
+
+    def test_another_key_is_refused_and_a_fresh_signature_round_trips(self):
+        with tempfile.TemporaryDirectory() as d:
+            key, pub, env = (os.path.join(d, n) for n in ("k.pem", "p.pem", "e.json"))
+            subprocess.run(["openssl", "ecparam", "-name", "prime256v1", "-genkey", "-noout", "-out", key], check=True, capture_output=True)
+            subprocess.run(["openssl", "ec", "-in", key, "-pubout", "-out", pub], check=True, capture_output=True)
+            self.assertNotEqual(self.verify(self.ENV, pub).returncode, 0)
+            signed = subprocess.run([sys.executable, self.DSSE, "sign", "--key", key, os.path.join(ROOT, "examples", "last-autumn", "claims.statement.json")], capture_output=True, text=True, check=True)
+            with open(env, "w") as f:
+                f.write(signed.stdout)
+            self.assertEqual(self.verify(env, pub).returncode, 0)
+
+
 class Trace(unittest.TestCase):
     """The one end-to-end case: a withdrawn citation in one film, its correction, and the later film that follows it."""
 

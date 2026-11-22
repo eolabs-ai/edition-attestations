@@ -1,6 +1,7 @@
 # edition-attestations
 
-Draft. Not yet public. **Nothing here is signed.**
+Draft. Not yet public. **Nothing here is signed under a published identity or logged.** One statement carries a
+local draft signature, to show the mechanism (see `keys/README.md`).
 
 A published film or essay makes factual claims. Some turn out to be wrong after publication, and later works repeat or
 correct them. This repository is a format, and worked examples (two films and a music release), for one question:
@@ -63,6 +64,11 @@ no reader has used it, so whether it helps anyone is untested.
 - `tools/reader.py`, `demo/reader.html` — a page that plays a film and shows what it is claiming at that moment.
 - `examples/spot-check-2026-11-22.json` — ten claim locations compared with the published files by an AI model, with
   what it found. Awaiting a person: the same ten are a check sheet inside the reader page.
+- `tools/dsse.py`, `keys/`, `signed/` — sign a statement with a local key and verify it; nothing is written to a
+  public log.
+- `docs/LITERATURE.md` — a literature review on what happens to later works when a claim is withdrawn.
+- `docs/DEPENDENCY.md` — a proposal, outside the format, for what a later work should state about an earlier
+  withdrawal.
 - `tests/` — `python3 -m unittest discover -s tests -v`
 - `examples/voyage-432bc/` — an 11-hour film whose file shows 11 claims the publisher has withdrawn.
 - `examples/last-autumn/` — a 70-minute film, *The Last Autumn Before the War*, edition 2; two of its claims point
