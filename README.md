@@ -34,6 +34,14 @@ later: The Last Autumn Before the War: Did Thucydides Say War Was Inevitable? (e
   follows-withdrawal  cl-lastautumn-kantharos-named  at 0:01:51–0:02:06
 ```
 
+## The same correction, as a reader meets it
+
+Open `demo/reader.html` in a browser (it is one file; the films play from the publisher's site). Play the voyage
+film at 0:12:00: the page shows the Kantharos claim as withdrawn, with the reason and what the publisher says
+instead, and offers the moment in the later film that takes it up, which links back. The page is built by
+`tools/reader.py` from the two statements and nothing else. It has been run in one desktop browser by an AI model;
+no reader has used it, so whether it helps anyone is untested.
+
 ## What this is not
 
 - **Not proof that a claim is true.** A signature will show who said what about which file, and when.
@@ -52,6 +60,9 @@ later: The Last Autumn Before the War: Did Thucydides Say War Was Inevitable? (e
 - `tools/build.py` — joins the publisher's export with the claims bench, by claim id, and refuses on any disagreement.
 - `tools/validate.py` — checks a statement; standard library only.
 - `tools/trace.py` — follows one claim across statements.
+- `tools/reader.py`, `demo/reader.html` — a page that plays a film and shows what it is claiming at that moment.
+- `examples/spot-check-2026-11-22.json` — ten claim locations compared with the published files by an AI model, with
+  what it found. Awaiting a person: the same ten are a check sheet inside the reader page.
 - `tests/` — `python3 -m unittest discover -s tests -v`
 - `examples/voyage-432bc/` — an 11-hour film whose file shows 11 claims the publisher has withdrawn.
 - `examples/last-autumn/` — a 70-minute film, *The Last Autumn Before the War*, edition 2; two of its claims point
@@ -104,6 +115,10 @@ Without `--related`, the validator still passes a statement and says how many li
   code every half second; for *Last Autumn* from matching each claim against the narration lines and overlays of the
   final cut. Both were done by an AI model and neither has been checked by a person against the video. Each
   `anchors.json` states its method.
+- **A first comparison with the files found two faults in ten.** One voyage placard is readable at least 10 seconds
+  before its stated range begins (the computation counts a placard only from half strength), and one *Last Autumn*
+  claim is worded more broadly than what was found at its place in the film. Neither has been corrected in the
+  statements yet. See `examples/spot-check-2026-11-22.json`.
 - **Claims the files do not make were taken out.** 13 voyage placards are never drawn legibly by that computation
   (5 of them among the 16 withdrawn on the bench), and 33 *Last Autumn* claims are research the narration never
   states. Each is listed with its reason in `not-in-file.json` and left out of the statement. The decision rests on

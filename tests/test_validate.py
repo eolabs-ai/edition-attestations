@@ -422,6 +422,32 @@ class MusicExample(unittest.TestCase):
                     self.assertEqual(c["where"], build.merge(t["claims"][cid]))
 
 
+class Reader(unittest.TestCase):
+    """The reader page is exactly what tools/reader.py makes from the committed statements."""
+
+    def test_the_committed_page_is_current(self):
+        ex = os.path.join(ROOT, "examples")
+        r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "reader.py"), "--media", os.path.join(ROOT, "demo", "media.json"),
+                            "--checks", os.path.join(ex, "spot-check-2026-11-22.json"),
+                            os.path.join(ex, "voyage-432bc", "claims.statement.json"), os.path.join(ex, "last-autumn", "claims.statement.json")],
+                           capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        with open(os.path.join(ROOT, "demo", "reader.html"), encoding="utf-8") as f:
+            self.assertEqual(r.stdout, f.read())
+        self.assertIn("cl-voyage-001r", r.stdout)
+
+    def test_no_page_from_an_invalid_statement(self):
+        with tempfile.TemporaryDirectory() as d:
+            s = minimal()
+            s["predicate"]["summary"] = {"asserted": 2}
+            path = os.path.join(d, "s.json")
+            with open(path, "w") as f:
+                json.dump(s, f)
+            r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "reader.py"), path], capture_output=True, text=True)
+            self.assertNotEqual(r.returncode, 0)
+            self.assertIn("no page built", r.stderr)
+
+
 class Trace(unittest.TestCase):
     """The one end-to-end case: a withdrawn citation in one film, its correction, and the later film that follows it."""
 
