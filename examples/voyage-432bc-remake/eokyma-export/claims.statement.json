@@ -1,0 +1,1054 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "C57CcyWSBh3-edition-3.mp4",
+      "digest": {
+        "sha256": "4454a3b8b1ccd7c2d46b37b2faa875ffc7d73f33680cd45d7a92a76271bc3ac0"
+      }
+    }
+  ],
+  "predicateType": "https://eokyma.com/attestations/claims/v0.2",
+  "predicate": {
+    "edition": {
+      "publisher": "Eostrata",
+      "title": "Sail Through One Real Day in 432 BC — Ancient Greece Music & Ambience, 11 Hours in Real Time",
+      "url": "https://eokyma.com/watch/C57CcyWSBh3/versions/3",
+      "editionNumber": 3,
+      "releaseHash": "8287983203d9ab07b7b0e4dd7de597b1ded549fcc66a770e51e1ec9518253707",
+      "publishedAt": "2026-11-22T16:38:14.880Z"
+    },
+    "method": {
+      "uri": "https://eokyma.com/evidence",
+      "summary": "Each edition pins the exact claim and source revisions it presents; the creator's stance on each claim is recorded per edition."
+    },
+    "issuedAt": "2026-11-22T16:38:14.880Z",
+    "summary": {
+      "asserted": 28,
+      "disputed": 4,
+      "qualified": 2
+    },
+    "claims": [
+      {
+        "id": "cl-voyage-001r",
+        "idNamespace": "eostrata-bench",
+        "revision": "e70fda25-7fec-40f8-9512-4cfb8d54fc37",
+        "assertion": "The earliest literary witness in our source corpus that names Kantharos is Aristophanes, Peace 145.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "918e306c-abe1-4752-a854-a18673b35f4e",
+            "citation": "Aristophanes, Peace 145",
+            "title": "Aristophanes, Peace 145",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 3454500,
+            "endMs": 3548500
+          },
+          {
+            "startMs": 3665000,
+            "endMs": 3796500
+          },
+          {
+            "startMs": 3828000,
+            "endMs": 3941000
+          },
+          {
+            "startMs": 4377000,
+            "endMs": 4656000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-007",
+        "idNamespace": "eostrata-bench",
+        "revision": "41e48dcf-0757-42f6-875c-03f9f5df0d78",
+        "assertion": "The earliest literary witness in our source corpus that names Psyttaleia is Herodotus, Histories 8.76.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "3b582497-499d-40e1-9023-21e41d01c4eb",
+            "citation": "Herodotus, Histories 8.76",
+            "title": "Herodotus, Histories 8.76",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 2925500,
+            "endMs": 3140000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-008r",
+        "idNamespace": "eostrata-bench",
+        "revision": "c9c6d368-4852-40d3-8d64-d814b6f2589d",
+        "assertion": "The earliest literary witness in our source corpus that names Salamis is Homer, Iliad 2.557.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "cf22011d-50c2-48f4-8538-e3ba3e213031",
+            "citation": "Homer, Iliad 2.557",
+            "title": "Homer, Iliad 2.557",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 2916500,
+            "endMs": 3153500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-011",
+        "idNamespace": "eostrata-bench",
+        "revision": "fc51247e-c0ee-4198-8492-953dbd118674",
+        "assertion": "The earliest literary witness in our source corpus that names Piraeus is Herodotus 8.85.1.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "e2fc14b5-5a72-4b8a-98df-d4c8daf3d579",
+            "citation": "Herodotus 8.85.1",
+            "title": "Herodotus 8.85.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 3417000,
+            "endMs": 3548500
+          },
+          {
+            "startMs": 3665000,
+            "endMs": 5268500
+          },
+          {
+            "startMs": 5385000,
+            "endMs": 5508500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-012r",
+        "idNamespace": "eostrata-bench",
+        "revision": "3d8a1205-4234-4226-b1f0-220ed7f1d26e",
+        "assertion": "No literary text in our source corpus names Zea.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "edccaa71-2650-4632-81ee-9f197086cc0f",
+            "citation": "Demosthenes 22.76 (context only)",
+            "title": "Demosthenes 22.76 (context only)",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 3425000,
+            "endMs": 3547500
+          },
+          {
+            "startMs": 3666500,
+            "endMs": 4348000
+          },
+          {
+            "startMs": 4469000,
+            "endMs": 5267500
+          },
+          {
+            "startMs": 5386500,
+            "endMs": 5509000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-014",
+        "idNamespace": "eostrata-bench",
+        "revision": "601e546f-f8af-45c5-ba68-ea28e38939d7",
+        "assertion": "The earliest literary witness in our source corpus that names Serangeion is Isaeus, On the Estate of Philoctemones 33.",
+        "position": "qualified",
+        "sources": [
+          {
+            "id": "2c8a4dd8-3f77-4691-9989-a3e868feb341",
+            "citation": "Isaeus, On the Estate of Philoctemones 33",
+            "title": "Isaeus, On the Estate of Philoctemones 33",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status sourced."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 5582000,
+            "endMs": 5768500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-015",
+        "idNamespace": "eostrata-bench",
+        "revision": "551fff4b-362c-4252-bb54-394fa78a3a64",
+        "assertion": "The earliest literary witness in our source corpus that names Mounychia is Herodotus 8.76.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "edff99af-71cf-4bfd-92ca-f9852c98de98",
+            "citation": "Herodotus 8.76",
+            "title": "Herodotus 8.76",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 3414500,
+            "endMs": 3548000
+          },
+          {
+            "startMs": 3665500,
+            "endMs": 4348500
+          },
+          {
+            "startMs": 4468500,
+            "endMs": 5867500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-016",
+        "idNamespace": "eostrata-bench",
+        "revision": "468f41b8-aa0a-4b3d-87fd-fbec46c8351f",
+        "assertion": "The earliest literary witness in our source corpus that names Artemis Mounychia is Lysias, Against Agoratus 24.",
+        "position": "disputed",
+        "sources": [
+          {
+            "id": "9eef1dac-8590-4668-a809-384a0b49547e",
+            "citation": "Lysias, Against Agoratus 24",
+            "title": "Lysias, Against Agoratus 24",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status contested."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 5525500,
+            "endMs": 5952500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-017r",
+        "idNamespace": "eostrata-bench",
+        "revision": "e66a13a1-0960-447e-8761-6f1ed202b8af",
+        "assertion": "The earliest literary witness in our source corpus that names Kephisos is Euripides, Medea 835.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "d2cbb713-2004-4893-be86-7488107d8352",
+            "citation": "Euripides, Medea 835",
+            "title": "Euripides, Medea 835",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 5794000,
+            "endMs": 6274500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-018",
+        "idNamespace": "eostrata-bench",
+        "revision": "076b44b8-bbeb-420e-a855-b7d2bab11511",
+        "assertion": "The earliest literary witness in our source corpus that names Ilissos is Herodotus, Histories 7.189.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "bb3bab63-dca6-4ffb-a655-3e12dd9c8a26",
+            "citation": "Herodotus, Histories 7.189",
+            "title": "Herodotus, Histories 7.189",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 5975500,
+            "endMs": 6669500
+          },
+          {
+            "startMs": 6704000,
+            "endMs": 6711000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-019",
+        "idNamespace": "eostrata-bench",
+        "revision": "f3e12370-7aba-4965-b6a1-d6abb3a1295e",
+        "assertion": "The earliest literary witness in our source corpus that names The Long Walls is Thucydides, Peloponnesian War 1.69.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "b1382cda-ef2f-4aae-be99-ca43db07c573",
+            "citation": "Thucydides, Peloponnesian War 1.69",
+            "title": "Thucydides, Peloponnesian War 1.69",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 5895500,
+            "endMs": 5939500
+          },
+          {
+            "startMs": 5972000,
+            "endMs": 5974000
+          },
+          {
+            "startMs": 6317500,
+            "endMs": 6359500
+          },
+          {
+            "startMs": 6734500,
+            "endMs": 6989000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-020",
+        "idNamespace": "eostrata-bench",
+        "revision": "3506820a-5ce0-487b-85ff-851dd289c8c9",
+        "assertion": "The earliest literary witness in our source corpus that names Acropolis of Athens is Herodotus, Histories 1.59.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "9f0e8b0b-0bd1-4065-96f2-5138ca470d5d",
+            "citation": "Herodotus, Histories 1.59",
+            "title": "Herodotus, Histories 1.59",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 6009500,
+            "endMs": 6669000
+          },
+          {
+            "startMs": 6704500,
+            "endMs": 7393000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-021",
+        "idNamespace": "eostrata-bench",
+        "revision": "8e8d2e49-29f7-4c2e-89b8-0e6de6dbd7bc",
+        "assertion": "The earliest literary witness in our source corpus that names Phaleron is Herodotus, Histories 5.63.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "b95554e5-2e86-410f-a825-120027a90a87",
+            "citation": "Herodotus, Histories 5.63",
+            "title": "Herodotus, Histories 5.63",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 6396500,
+            "endMs": 6669500
+          },
+          {
+            "startMs": 6704000,
+            "endMs": 7516500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-022r",
+        "idNamespace": "eostrata-bench",
+        "revision": "44f6b9cb-86aa-44e7-8238-60cd20c9aeef",
+        "assertion": "The earliest literary witness in our source corpus that names Lykabettos is Aristophanes, Frogs 1056.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "4f724576-68dd-4d81-a7b9-89a3a21c6551",
+            "citation": "Aristophanes, Frogs 1056",
+            "title": "Aristophanes, Frogs 1056",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 7003000,
+            "endMs": 7493500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-023r",
+        "idNamespace": "eostrata-bench",
+        "revision": "7affdb9e-ba10-493e-9cdb-ab9d9f88c7cf",
+        "assertion": "The earliest literary witness in our source corpus that names Athena Skiras (Phaleron) is Pausanias, Description of Greece 1.1.4.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "eb1876af-7140-4fe7-973a-344104f8cb87",
+            "citation": "Pausanias, Description of Greece 1.1.4",
+            "title": "Pausanias, Description of Greece 1.1.4",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 7459000,
+            "endMs": 7508000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-026r",
+        "idNamespace": "eostrata-bench",
+        "revision": "7e018ccd-7154-4019-91a0-64b461163e38",
+        "assertion": "The earliest literary witness in our source corpus that names Halimous is Aristophanes, Birds 496.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "2f1f547d-64f4-4363-8269-98a187ea0688",
+            "citation": "Aristophanes, Birds 496",
+            "title": "Aristophanes, Birds 496",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 7647000,
+            "endMs": 7817000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-027",
+        "idNamespace": "eostrata-bench",
+        "revision": "d0b342d3-e976-4668-873a-4c61bc2ac833",
+        "assertion": "The earliest literary witness in our source corpus that names Kolias is Herodotus, Histories 8.96.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "806cb5f0-fe1b-4d13-a24a-20d5bf09cfe8",
+            "citation": "Herodotus, Histories 8.96",
+            "title": "Herodotus, Histories 8.96",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 3339000,
+            "endMs": 3380000
+          },
+          {
+            "startMs": 7711500,
+            "endMs": 9650000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-028r",
+        "idNamespace": "eostrata-bench",
+        "revision": "cfad6655-6d46-42c8-b565-a8b0481c433a",
+        "assertion": "The earliest literary witness in our source corpus that names Aixone is Aristophanes, Wasps 895.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "53a05330-9a96-48de-840a-c7d2fbc80b51",
+            "citation": "Aristophanes, Wasps 895",
+            "title": "Aristophanes, Wasps 895",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 7699000,
+            "endMs": 9240500
+          },
+          {
+            "startMs": 10234000,
+            "endMs": 10589000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-029",
+        "idNamespace": "eostrata-bench",
+        "revision": "4a56b8a8-0e0f-485c-9b66-5c4223ae1aac",
+        "assertion": "The earliest literary witness in our source corpus that names Halai Aixonides is Demosthenes, Against Olympiodorus 5.",
+        "position": "disputed",
+        "sources": [
+          {
+            "id": "10e7f762-ae0e-4219-8d52-538c185b37b0",
+            "citation": "Demosthenes, Against Olympiodorus 5",
+            "title": "Demosthenes, Against Olympiodorus 5",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status contested."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 9038500,
+            "endMs": 9164000
+          },
+          {
+            "startMs": 10308000,
+            "endMs": 10816500
+          },
+          {
+            "startMs": 11018000,
+            "endMs": 11138500
+          },
+          {
+            "startMs": 11313000,
+            "endMs": 12319500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-030",
+        "idNamespace": "eostrata-bench",
+        "revision": "ad379bd5-91ed-4a6f-95d4-85a13e806da9",
+        "assertion": "The earliest literary witness in our source corpus that names Hydroussa is Strabo, Geography 9.1.21.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "de439369-2548-43ec-b356-880b7e261c8a",
+            "citation": "Strabo, Geography 9.1.21",
+            "title": "Strabo, Geography 9.1.21",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 10601500,
+            "endMs": 11651000
+          },
+          {
+            "startMs": 12333500,
+            "endMs": 12629000
+          },
+          {
+            "startMs": 13111000,
+            "endMs": 13201500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-031",
+        "idNamespace": "eostrata-bench",
+        "revision": "383b6cf8-bae8-4325-be2c-ce1683a7bb18",
+        "assertion": "The earliest literary witness in our source corpus that names Anagyrous is Herodotus, Histories 8.93.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "cc2ac3a1-7b97-4a97-8daf-142336bf7fcd",
+            "citation": "Herodotus, Histories 8.93",
+            "title": "Herodotus, Histories 8.93",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 12124000,
+            "endMs": 12319500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-032",
+        "idNamespace": "eostrata-bench",
+        "revision": "f65d86f0-aa4e-4619-840e-526b8c458d9e",
+        "assertion": "The earliest literary witness in our source corpus that names Apollo Zoster is Pausanias, Description of Greece 1.31.1.",
+        "position": "qualified",
+        "sources": [
+          {
+            "id": "34f4c6b6-1092-47ad-8c21-62354dda9cb8",
+            "citation": "Pausanias, Description of Greece 1.31.1",
+            "title": "Pausanias, Description of Greece 1.31.1",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status sourced."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 11735000,
+            "endMs": 11827500
+          },
+          {
+            "startMs": 12321500,
+            "endMs": 12329000
+          },
+          {
+            "startMs": 12340000,
+            "endMs": 12602500
+          },
+          {
+            "startMs": 12839000,
+            "endMs": 13248000
+          },
+          {
+            "startMs": 13283000,
+            "endMs": 13982000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-033",
+        "idNamespace": "eostrata-bench",
+        "revision": "758f7883-502a-47a3-9451-fd803d320eed",
+        "assertion": "The earliest literary witness in our source corpus that names Cape Zoster is Herodotus, Histories 8.107.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "7db278e0-99d1-4e43-9877-8d520ec7d1e9",
+            "citation": "Herodotus, Histories 8.107",
+            "title": "Herodotus, Histories 8.107",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 7829000,
+            "endMs": 8630000
+          },
+          {
+            "startMs": 10528500,
+            "endMs": 11636000
+          },
+          {
+            "startMs": 12344500,
+            "endMs": 13248000
+          },
+          {
+            "startMs": 13283000,
+            "endMs": 14095500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-034r",
+        "idNamespace": "eostrata-bench",
+        "revision": "9093c388-c1fc-440d-9e00-34794085a85c",
+        "assertion": "The earliest literary witness in our source corpus that names Aegina is Homer, Iliad 2.562.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "855c6566-efb1-469a-8b47-91f90cf72b59",
+            "citation": "Homer, Iliad 2.562",
+            "title": "Homer, Iliad 2.562",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 3202500,
+            "endMs": 3277500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-035",
+        "idNamespace": "eostrata-bench",
+        "revision": "9b45b8ce-97d2-43fd-8802-b6a02be15bfb",
+        "assertion": "The earliest literary witness in our source corpus that names Phabra is Strabo, Geography 9.1.21.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "de439369-2548-43ec-b356-880b7e261c8a",
+            "citation": "Strabo, Geography 9.1.21",
+            "title": "Strabo, Geography 9.1.21",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 14818000,
+            "endMs": 15685000
+          },
+          {
+            "startMs": 15710000,
+            "endMs": 15897000
+          },
+          {
+            "startMs": 18446500,
+            "endMs": 18527000
+          },
+          {
+            "startMs": 18784000,
+            "endMs": 18834000
+          },
+          {
+            "startMs": 19364500,
+            "endMs": 19486000
+          },
+          {
+            "startMs": 19570500,
+            "endMs": 19796000
+          },
+          {
+            "startMs": 19936000,
+            "endMs": 20023500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-039",
+        "idNamespace": "eostrata-bench",
+        "revision": "4e7335af-cd10-422e-ac9f-defb0796c602",
+        "assertion": "The earliest literary witness in our source corpus that names Anaphlystos is Herodotus, Histories 4.99.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "93d215bb-2936-42a6-8ab5-5b6aceca1446",
+            "citation": "Herodotus, Histories 4.99",
+            "title": "Herodotus, Histories 4.99",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 25715500,
+            "endMs": 25843000
+          },
+          {
+            "startMs": 26318500,
+            "endMs": 26405500
+          },
+          {
+            "startMs": 26440500,
+            "endMs": 26467000
+          },
+          {
+            "startMs": 26612000,
+            "endMs": 26741000
+          },
+          {
+            "startMs": 26889000,
+            "endMs": 27414000
+          },
+          {
+            "startMs": 27444500,
+            "endMs": 28438000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-040r",
+        "idNamespace": "eostrata-bench",
+        "revision": "d3229fa7-9a9c-4f4e-88d3-ae6eeed7324b",
+        "assertion": "The earliest literary witness in our source corpus that names Elaiousa is Strabo, Geography 9.1.21.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "de439369-2548-43ec-b356-880b7e261c8a",
+            "citation": "Strabo, Geography 9.1.21",
+            "title": "Strabo, Geography 9.1.21",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 26385500,
+            "endMs": 26405000
+          },
+          {
+            "startMs": 26440500,
+            "endMs": 26783500
+          },
+          {
+            "startMs": 26869500,
+            "endMs": 27116000
+          },
+          {
+            "startMs": 27149000,
+            "endMs": 27322500
+          },
+          {
+            "startMs": 28974500,
+            "endMs": 29137000
+          },
+          {
+            "startMs": 29293000,
+            "endMs": 29368000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-041",
+        "idNamespace": "eostrata-bench",
+        "revision": "4036a011-9cad-491a-ace9-c7c0d15c183f",
+        "assertion": "The earliest literary witness in our source corpus that names Astypalaia is Strabo, Geography 9.1.21.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "de439369-2548-43ec-b356-880b7e261c8a",
+            "citation": "Strabo, Geography 9.1.21",
+            "title": "Strabo, Geography 9.1.21",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 27154500,
+            "endMs": 29006000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-042",
+        "idNamespace": "eostrata-bench",
+        "revision": "066153b4-f63c-4fda-9740-ae8a4893d32e",
+        "assertion": "The earliest literary witness in our source corpus that names Laureion is Herodotus, Histories 7.144.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "cfa1ac8c-2c9a-4738-9456-eadf7e8cb486",
+            "citation": "Herodotus, Histories 7.144",
+            "title": "Herodotus, Histories 7.144",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 28036000,
+            "endMs": 28392000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-043",
+        "idNamespace": "eostrata-bench",
+        "revision": "8c4630bb-5332-490c-bbd6-46312c5fca03",
+        "assertion": "The earliest literary witness in our source corpus that names Patroklou Charax is Strabo, Geography 9.1.21.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "de439369-2548-43ec-b356-880b7e261c8a",
+            "citation": "Strabo, Geography 9.1.21",
+            "title": "Strabo, Geography 9.1.21",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 27547500,
+            "endMs": 27569000
+          },
+          {
+            "startMs": 27812000,
+            "endMs": 27911500
+          },
+          {
+            "startMs": 28441000,
+            "endMs": 29695000
+          },
+          {
+            "startMs": 29729500,
+            "endMs": 30484000
+          },
+          {
+            "startMs": 31039500,
+            "endMs": 31452000
+          },
+          {
+            "startMs": 34899500,
+            "endMs": 35444500
+          },
+          {
+            "startMs": 35492000,
+            "endMs": 35634500
+          },
+          {
+            "startMs": 36308000,
+            "endMs": 36422000
+          },
+          {
+            "startMs": 41194000,
+            "endMs": 41433500
+          },
+          {
+            "startMs": 41960500,
+            "endMs": 42852000
+          },
+          {
+            "startMs": 42887000,
+            "endMs": 42960000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-044",
+        "idNamespace": "eostrata-bench",
+        "revision": "83c6adf8-f147-4976-8811-172c5cbd16b4",
+        "assertion": "The earliest literary witness in our source corpus that names Atene is Strabo, Geography 9.1.21.",
+        "position": "disputed",
+        "sources": [
+          {
+            "id": "de439369-2548-43ec-b356-880b7e261c8a",
+            "citation": "Strabo, Geography 9.1.21",
+            "title": "Strabo, Geography 9.1.21",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status contested."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 37318000,
+            "endMs": 37606000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-045r",
+        "idNamespace": "eostrata-bench",
+        "revision": "c5dd53ef-b713-4cb4-95f6-89799b4c7d7d",
+        "assertion": "The earliest literary witness in our source corpus that names Sounion is Homer, Odyssey 3.278.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "54d2af51-bd15-4ef7-8cf0-1f38732f0f6b",
+            "citation": "Homer, Odyssey 3.278",
+            "title": "Homer, Odyssey 3.278",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 18185500,
+            "endMs": 19354500
+          },
+          {
+            "startMs": 20931500,
+            "endMs": 21317000
+          },
+          {
+            "startMs": 35580500,
+            "endMs": 35884000
+          },
+          {
+            "startMs": 36809500,
+            "endMs": 36887500
+          },
+          {
+            "startMs": 37871500,
+            "endMs": 39563000
+          },
+          {
+            "startMs": 39685000,
+            "endMs": 40678000
+          },
+          {
+            "startMs": 40884000,
+            "endMs": 41445000
+          },
+          {
+            "startMs": 41981000,
+            "endMs": 42852500
+          },
+          {
+            "startMs": 42886500,
+            "endMs": 43000500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-046",
+        "idNamespace": "eostrata-bench",
+        "revision": "c986c515-976d-4deb-9db5-350ff93afa4d",
+        "assertion": "The earliest literary witness in our source corpus that names Sounion fortress is Thucydides, Peloponnesian War 8.4.",
+        "position": "asserted",
+        "sources": [
+          {
+            "id": "5b0a487e-808b-4bdd-9bc5-8e2307c33a15",
+            "citation": "Thucydides, Peloponnesian War 8.4",
+            "title": "Thucydides, Peloponnesian War 8.4",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status verified."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 37858000,
+            "endMs": 39563000
+          },
+          {
+            "startMs": 39684500,
+            "endMs": 40641000
+          },
+          {
+            "startMs": 40884000,
+            "endMs": 41458000
+          },
+          {
+            "startMs": 41969000,
+            "endMs": 42852500
+          },
+          {
+            "startMs": 42886500,
+            "endMs": 43000500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-047",
+        "idNamespace": "eostrata-bench",
+        "revision": "81a0e49a-eb12-4904-a30d-287d4fca6e4a",
+        "assertion": "The earliest literary witness in our source corpus that names Helena (Makronisos) is Euripides, Helen 1670.",
+        "position": "disputed",
+        "sources": [
+          {
+            "id": "c3b0ac87-8a61-4cff-bc01-baf0e9aacfce",
+            "citation": "Euripides, Helen 1670",
+            "title": "Euripides, Helen 1670",
+            "relationship": "supports",
+            "explanation": "Citation recorded with bench status contested."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 40584000,
+            "endMs": 40642000
+          }
+        ]
+      }
+    ]
+  }
+}

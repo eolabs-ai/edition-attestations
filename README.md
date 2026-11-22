@@ -4,7 +4,7 @@ Draft. Not yet public. **Nothing here is signed under a published identity or lo
 local draft signature, to show the mechanism (see `keys/README.md`).
 
 A published film or essay makes factual claims. Some turn out to be wrong after publication, and later works repeat or
-correct them. This repository is a format, and worked examples (two films and a music release), for one question:
+correct them. This repository is a format, and worked examples (two films, one of them in two files, and a music release), for one question:
 
 > How can a publication stay accountable for its claims after it is published, when those claims are challenged,
 > corrected, or reused in later works?
@@ -18,8 +18,8 @@ publisher says in place of a claim it has withdrawn. It is an in-toto statement,
 
 An 11-hour film shows a placard citing Aristophanes, *Peace* 137, as the earliest text to name the harbour Kantharos.
 A check against the Greek found that line 137 is about feeding a beetle; the harbour is named at line 145. The film
-cannot be re-rendered, so the file still shows 137. The record keeps the claim, marks it withdrawn, gives the reason,
-and gives the correction. A later film touches the same fact, cites 145, and points back at the withdrawal.
+was not re-rendered at the time, so that file still shows 137. The record keeps the claim, marks it withdrawn, gives the reason,
+and gives the correction. Six weeks later the film was remade; the new file shows 145 and points back at the withdrawal. A later film touches the same fact, cites 145, and points back at the withdrawal.
 
 ```
 $ python3 tools/trace.py cl-voyage-001 examples/*/claims.statement.json
@@ -31,7 +31,10 @@ Sail Through One Real Day in 432 BC … (edition 2)
   instead   … Aristophanes, Peace 145.  (cl-voyage-001r; not in the file)
             source: Aristophanes, Peace 145  https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0019.tlg005.perseus-grc2:145/
 
-later: The Last Autumn Before the War: Did Thucydides Say War Was Inevitable? (edition 1)
+later: Sail Through One Real Day in 432 BC … (edition 3)
+  follows-withdrawal  cl-voyage-001r  at 0:57:34–0:59:08, 1:01:05–1:03:16, …
+
+later: The Last Autumn Before the War: Did Thucydides Say War Was Inevitable? (edition 2)
   follows-withdrawal  cl-lastautumn-kantharos-named  at 0:01:51–0:02:06
 ```
 
@@ -74,6 +77,8 @@ no reader has used it, so whether it helps anyone is untested.
 - `docs/LITERATURE.md`, `docs/DEPENDENCY.md` — earlier passes, superseded in part.
 - `tests/` — `python3 -m unittest discover -s tests -v`
 - `examples/voyage-432bc/` — an 11-hour film whose file shows 11 claims the publisher has withdrawn.
+- `examples/voyage-432bc-remake/` — the same film remade (edition 3, a new file): it shows the corrected citations, and
+  11 of its claims point back at the withdrawals in the earlier file.
 - `examples/last-autumn/` — a 70-minute film, *The Last Autumn Before the War*, edition 2; two of its claims point
   back at withdrawals in the voyage film.
 
@@ -103,15 +108,15 @@ python3 tools/validate.py examples/handel-air/tracks/air.claims.statement.json
 
 The validator prints what a reader should know before relying on a statement, then any errors:
 
-| | Voyage film (original file) | Last Autumn (edition 2) |
-|---|---|---|
-| Claims the file makes | 34 | 86 |
-| Located in the file | 34 | 86 |
-| Withdrawn, and still shown by the file | 11, each with a correction | 0 |
-| Entries checked by a named person | 0 of 45 | 0 of 86 |
-| Sources with a stable address | 44 of 45 | 197 of 198 |
-| Links to an earlier work, checked against its statement | 0 | 2 of 2 |
-| Time ranges compared with the file by a person | no | no |
+| | Voyage film (original file) | Voyage film (remade, edition 3) | Last Autumn (edition 2) |
+|---|---|---|---|
+| Claims the file makes | 34 | 34 | 86 |
+| Located in the file | 34 | 34 | 86 |
+| Withdrawn, and still shown by the file | 11, each with a correction | 0 | 0 |
+| Entries checked by a named person | 0 of 45 | 0 of 34 | 0 of 86 |
+| Sources with a stable address | 44 of 45 | 34 of 34 | 197 of 198 |
+| Links to an earlier work, checked against its statement | 0 | 11 of 11 | 2 of 2 |
+| Time ranges compared with the file by a person | no | no | no |
 
 These are counts of what the record contains. A located claim is one with a time range, not one whose range has been
 watched; a source with an address is one that can be opened, not one that has been shown to say what the claim says.
@@ -139,6 +144,10 @@ Without `--related`, the validator still passes a statement and says how many li
   made. The trail carries the dates of the checks.
 - **One voyage source has no address** (Stephanus of Byzantium): no open edition with a stable citation
   address was found.
+- **Nobody has watched the remade file.** Its time ranges come from the same kind of computation, and its placards
+  show place, author, work, passage and date without the words "earliest witness", so each is recorded under a bench
+  claim worded more strongly than the screen. If the file was rendered with an older departure time, every range is
+  18.1 seconds early. See its `anchors.json`.
 - **The media files are not in this repository.** `--file` needs the published file from the edition's page.
 
 Licence: Apache-2.0.

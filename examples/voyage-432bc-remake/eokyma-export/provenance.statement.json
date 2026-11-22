@@ -1,0 +1,58 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "C57CcyWSBh3-edition-3.mp4",
+      "digest": {
+        "sha256": "4454a3b8b1ccd7c2d46b37b2faa875ffc7d73f33680cd45d7a92a76271bc3ac0"
+      }
+    }
+  ],
+  "predicateType": "https://slsa.dev/provenance/v1",
+  "predicate": {
+    "buildDefinition": {
+      "buildType": "https://eokyma.com/attestations/build/v0.1",
+      "externalParameters": {
+        "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/3",
+        "mode": "uploaded",
+        "inputHash": "779c62ea57707e1810b30f824757bd84f1e4da33c36676a1a73ebbe3a97773a7"
+      },
+      "internalParameters": {
+        "tool": "ffmpeg",
+        "uploadPresetId": "upload-flat-1080p",
+        "normalisation": "transcode",
+        "sourceMediaNote": "Remake master rendered 23-24 Oct 2026 (11:57:00, 24 fps)",
+        "observedMedia": {
+          "fps": 24,
+          "codec": "h264",
+          "width": 1920,
+          "height": 1080,
+          "hasAudio": true,
+          "durationMs": 43020000
+        }
+      },
+      "resolvedDependencies": [
+        {
+          "name": "source-media",
+          "digest": {
+            "sha256": "6970bcbf04596fb38ddd5138b39e01d4133cdcbcf89d6018f9e8e80574533c13"
+          }
+        }
+      ]
+    },
+    "runDetails": {
+      "builder": {
+        "id": "https://eokyma.com/attestations/builders/worker",
+        "version": {
+          "eolumen": "uploaded-normalise-v5",
+          "ffmpeg": "9.0.2"
+        }
+      },
+      "metadata": {
+        "invocationId": "8287983203d9ab07b7b0e4dd7de597b1ded549fcc66a770e51e1ec9518253707",
+        "finishedOn": "2026-11-22T16:36:55.245Z"
+      },
+      "byproducts": []
+    }
+  }
+}

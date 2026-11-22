@@ -375,7 +375,7 @@ class Examples(unittest.TestCase):
             return {k: v for k, v in json.load(f).items() if not k.startswith("_")}
 
     def test_examples_rebuild_identically(self):
-        for name in ("voyage-432bc", "last-autumn"):
+        for name in ("voyage-432bc", "voyage-432bc-remake", "last-autumn"):
             self.assertEqual(build.build(os.path.join(ROOT, "examples", name), self.actors()), self.load(name), name)
 
     def test_examples_are_valid_and_their_cross_work_links_hold(self):
@@ -386,8 +386,16 @@ class Examples(unittest.TestCase):
         self.assertEqual(rep["crossWorkLinksChecked"], rep["crossWorkLinks"])
         self.assertEqual(rep["crossWorkLinks"], 2)
 
+    def test_the_remade_film_shows_no_withdrawn_claim_and_points_back_at_each_one_it_corrects(self):
+        voyage, remake = self.load("voyage-432bc"), self.load("voyage-432bc-remake")
+        errs, rep = validate.validate(remake, [voyage])
+        self.assertEqual(errs, [])
+        self.assertEqual(rep["withdrawnClaims"], 0)
+        self.assertEqual((rep["crossWorkLinks"], rep["crossWorkLinksChecked"]), (11, 11))
+        self.assertNotEqual(remake["subject"], voyage["subject"])
+
     def test_the_publisher_export_and_the_statement_agree_claim_by_claim(self):
-        for name in ("voyage-432bc", "last-autumn"):
+        for name in ("voyage-432bc", "voyage-432bc-remake", "last-autumn"):
             with open(os.path.join(ROOT, "examples", name, "eokyma-export", "claims.statement.json"), encoding="utf-8") as f:
                 export = json.load(f)
             s = self.load(name)

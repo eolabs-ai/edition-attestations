@@ -1,0 +1,914 @@
+{
+ "_note": "When each placard is on screen in the remade film. Computed on 22 Nov 2026 by an AI model running the film's own per-frame code every 0.5 s; not checked against the rendered pixels and not yet checked by a person. A placard counts as on screen at drawn opacity 0.5 or more.",
+ "method": "Computed from the film's own code, not from pixels. Source = git HEAD 45831bf of project-films (exported to scratch), composition voyage-master with the master script's props {plan autumn-432bc, hours 11.95, rmk {prelude, opening, rise, flash}}; the renderer's per-frame function computeFrame (place cards, landmark cards, HUD-off states, hourly rise, Pleiades/moon looks, opening fade) was evaluated every 12 frames (0.5 s) over all 1,032,480 frames (86040 samples), plus the poetic-note, Hesiod-card, hour-card and end-card alpha functions. An item counts as on screen at drawn opacity >= 0.5 (end card treated as covering everything); gaps < 10 s merged. Shown text is produced by the same functions the components call (witnessLine(ERRATA[name].witness ?? places.json witness), ed2-greek-names, ed2-card-caveats, landmark-cards.json, notes-ed2.json). Unlike edition 1 the place card shows only 'author · work · passage · date' with no 'oldest/earliest witness' wording, so every bench match is a match of place + citation, not of the assertion's wording. Placard N -> bench id via the row's place_id (47/47 one-to-one with places.json), then the card's source citation is compared with the row's cite and the replacement row's cite.",
+ "timeMapping": "videoMs = frame/24*1000; voyage second = video second - 2861.9 (PRELUDE_S in plan.ts at HEAD), so departure (voyage 0) is at video 2,861,900 ms and the film ends at voyage second 40,158.1. Established from code: round(11.95*3600*24) = 1,032,480 frames = 43,020.000 s = 11:57:00. NOTE the brief said a 2880 s prelude: HEAD (commit of 23 Oct 22:30, 'Athens premiere sync') changed 2880 -> 2861.9 and the audio-join script also defaults to 2861.9; the master file is dated 24 Oct 07:15, after that commit, but no render log survives locally and the master could not be probed (iCloud placeholder), so the 18.1 s difference is not verified against the file. If the master was rendered with 2880, add 18,100 ms to every voyage-phase range.",
+ "limits": [
+  "The time of departure in the file is taken as 2,861.9 s from the current film code. An earlier version of the code used 2,880 s and no render log survives; if the file was rendered with 2,880 s, every range is 18.1 s early.",
+  "The placards in this file show place, author, work, passage and date. They do not carry the words 'earliest witness'. Each placard is recorded under the bench claim for the same place and citation, whose wording is stronger than what the screen shows.",
+  "The film also shows 17 quotations, 9 landmark cards and 1 hour card. None has a bench claim, so none is in the statement."
+ ],
+ "videoDurationMs": 43020000,
+ "claims": {
+  "cl-voyage-001r": [
+   {
+    "startMs": 3454500,
+    "endMs": 3548500
+   },
+   {
+    "startMs": 3665000,
+    "endMs": 3796500
+   },
+   {
+    "startMs": 3828000,
+    "endMs": 3941000
+   },
+   {
+    "startMs": 4377000,
+    "endMs": 4656000
+   }
+  ],
+  "cl-voyage-007": [
+   {
+    "startMs": 2925500,
+    "endMs": 3140000
+   }
+  ],
+  "cl-voyage-008r": [
+   {
+    "startMs": 2916500,
+    "endMs": 3153500
+   }
+  ],
+  "cl-voyage-011": [
+   {
+    "startMs": 3417000,
+    "endMs": 3548500
+   },
+   {
+    "startMs": 3665000,
+    "endMs": 5268500
+   },
+   {
+    "startMs": 5385000,
+    "endMs": 5508500
+   }
+  ],
+  "cl-voyage-012r": [
+   {
+    "startMs": 3425000,
+    "endMs": 3547500
+   },
+   {
+    "startMs": 3666500,
+    "endMs": 4348000
+   },
+   {
+    "startMs": 4469000,
+    "endMs": 5267500
+   },
+   {
+    "startMs": 5386500,
+    "endMs": 5509000
+   }
+  ],
+  "cl-voyage-014": [
+   {
+    "startMs": 5582000,
+    "endMs": 5768500
+   }
+  ],
+  "cl-voyage-015": [
+   {
+    "startMs": 3414500,
+    "endMs": 3548000
+   },
+   {
+    "startMs": 3665500,
+    "endMs": 4348500
+   },
+   {
+    "startMs": 4468500,
+    "endMs": 5867500
+   }
+  ],
+  "cl-voyage-016": [
+   {
+    "startMs": 5525500,
+    "endMs": 5952500
+   }
+  ],
+  "cl-voyage-017r": [
+   {
+    "startMs": 5794000,
+    "endMs": 6274500
+   }
+  ],
+  "cl-voyage-018": [
+   {
+    "startMs": 5975500,
+    "endMs": 6669500
+   },
+   {
+    "startMs": 6704000,
+    "endMs": 6711000
+   }
+  ],
+  "cl-voyage-019": [
+   {
+    "startMs": 5895500,
+    "endMs": 5939500
+   },
+   {
+    "startMs": 5972000,
+    "endMs": 5974000
+   },
+   {
+    "startMs": 6317500,
+    "endMs": 6359500
+   },
+   {
+    "startMs": 6734500,
+    "endMs": 6989000
+   }
+  ],
+  "cl-voyage-020": [
+   {
+    "startMs": 6009500,
+    "endMs": 6669000
+   },
+   {
+    "startMs": 6704500,
+    "endMs": 7393000
+   }
+  ],
+  "cl-voyage-021": [
+   {
+    "startMs": 6396500,
+    "endMs": 6669500
+   },
+   {
+    "startMs": 6704000,
+    "endMs": 7516500
+   }
+  ],
+  "cl-voyage-022r": [
+   {
+    "startMs": 7003000,
+    "endMs": 7493500
+   }
+  ],
+  "cl-voyage-023r": [
+   {
+    "startMs": 7459000,
+    "endMs": 7508000
+   }
+  ],
+  "cl-voyage-026r": [
+   {
+    "startMs": 7647000,
+    "endMs": 7817000
+   }
+  ],
+  "cl-voyage-027": [
+   {
+    "startMs": 3339000,
+    "endMs": 3380000
+   },
+   {
+    "startMs": 7711500,
+    "endMs": 9650000
+   }
+  ],
+  "cl-voyage-028r": [
+   {
+    "startMs": 7699000,
+    "endMs": 9240500
+   },
+   {
+    "startMs": 10234000,
+    "endMs": 10589000
+   }
+  ],
+  "cl-voyage-029": [
+   {
+    "startMs": 9038500,
+    "endMs": 9164000
+   },
+   {
+    "startMs": 10308000,
+    "endMs": 10816500
+   },
+   {
+    "startMs": 11018000,
+    "endMs": 11138500
+   },
+   {
+    "startMs": 11313000,
+    "endMs": 12319500
+   }
+  ],
+  "cl-voyage-030": [
+   {
+    "startMs": 10601500,
+    "endMs": 11651000
+   },
+   {
+    "startMs": 12333500,
+    "endMs": 12629000
+   },
+   {
+    "startMs": 13111000,
+    "endMs": 13201500
+   }
+  ],
+  "cl-voyage-031": [
+   {
+    "startMs": 12124000,
+    "endMs": 12319500
+   }
+  ],
+  "cl-voyage-032": [
+   {
+    "startMs": 11735000,
+    "endMs": 11827500
+   },
+   {
+    "startMs": 12321500,
+    "endMs": 12329000
+   },
+   {
+    "startMs": 12340000,
+    "endMs": 12602500
+   },
+   {
+    "startMs": 12839000,
+    "endMs": 13248000
+   },
+   {
+    "startMs": 13283000,
+    "endMs": 13982000
+   }
+  ],
+  "cl-voyage-033": [
+   {
+    "startMs": 7829000,
+    "endMs": 8630000
+   },
+   {
+    "startMs": 10528500,
+    "endMs": 11636000
+   },
+   {
+    "startMs": 12344500,
+    "endMs": 13248000
+   },
+   {
+    "startMs": 13283000,
+    "endMs": 14095500
+   }
+  ],
+  "cl-voyage-034r": [
+   {
+    "startMs": 3202500,
+    "endMs": 3277500
+   }
+  ],
+  "cl-voyage-035": [
+   {
+    "startMs": 14818000,
+    "endMs": 15685000
+   },
+   {
+    "startMs": 15710000,
+    "endMs": 15897000
+   },
+   {
+    "startMs": 18446500,
+    "endMs": 18527000
+   },
+   {
+    "startMs": 18784000,
+    "endMs": 18834000
+   },
+   {
+    "startMs": 19364500,
+    "endMs": 19486000
+   },
+   {
+    "startMs": 19570500,
+    "endMs": 19796000
+   },
+   {
+    "startMs": 19936000,
+    "endMs": 20023500
+   }
+  ],
+  "cl-voyage-039": [
+   {
+    "startMs": 25715500,
+    "endMs": 25843000
+   },
+   {
+    "startMs": 26318500,
+    "endMs": 26405500
+   },
+   {
+    "startMs": 26440500,
+    "endMs": 26467000
+   },
+   {
+    "startMs": 26612000,
+    "endMs": 26741000
+   },
+   {
+    "startMs": 26889000,
+    "endMs": 27414000
+   },
+   {
+    "startMs": 27444500,
+    "endMs": 28438000
+   }
+  ],
+  "cl-voyage-040r": [
+   {
+    "startMs": 26385500,
+    "endMs": 26405000
+   },
+   {
+    "startMs": 26440500,
+    "endMs": 26783500
+   },
+   {
+    "startMs": 26869500,
+    "endMs": 27116000
+   },
+   {
+    "startMs": 27149000,
+    "endMs": 27322500
+   },
+   {
+    "startMs": 28974500,
+    "endMs": 29137000
+   },
+   {
+    "startMs": 29293000,
+    "endMs": 29368000
+   }
+  ],
+  "cl-voyage-041": [
+   {
+    "startMs": 27154500,
+    "endMs": 29006000
+   }
+  ],
+  "cl-voyage-042": [
+   {
+    "startMs": 28036000,
+    "endMs": 28392000
+   }
+  ],
+  "cl-voyage-043": [
+   {
+    "startMs": 27547500,
+    "endMs": 27569000
+   },
+   {
+    "startMs": 27812000,
+    "endMs": 27911500
+   },
+   {
+    "startMs": 28441000,
+    "endMs": 29695000
+   },
+   {
+    "startMs": 29729500,
+    "endMs": 30484000
+   },
+   {
+    "startMs": 31039500,
+    "endMs": 31452000
+   },
+   {
+    "startMs": 34899500,
+    "endMs": 35444500
+   },
+   {
+    "startMs": 35492000,
+    "endMs": 35634500
+   },
+   {
+    "startMs": 36308000,
+    "endMs": 36422000
+   },
+   {
+    "startMs": 41194000,
+    "endMs": 41433500
+   },
+   {
+    "startMs": 41960500,
+    "endMs": 42852000
+   },
+   {
+    "startMs": 42887000,
+    "endMs": 42960000
+   }
+  ],
+  "cl-voyage-044": [
+   {
+    "startMs": 37318000,
+    "endMs": 37606000
+   }
+  ],
+  "cl-voyage-045r": [
+   {
+    "startMs": 18185500,
+    "endMs": 19354500
+   },
+   {
+    "startMs": 20931500,
+    "endMs": 21317000
+   },
+   {
+    "startMs": 35580500,
+    "endMs": 35884000
+   },
+   {
+    "startMs": 36809500,
+    "endMs": 36887500
+   },
+   {
+    "startMs": 37871500,
+    "endMs": 39563000
+   },
+   {
+    "startMs": 39685000,
+    "endMs": 40678000
+   },
+   {
+    "startMs": 40884000,
+    "endMs": 41445000
+   },
+   {
+    "startMs": 41981000,
+    "endMs": 42852500
+   },
+   {
+    "startMs": 42886500,
+    "endMs": 43000500
+   }
+  ],
+  "cl-voyage-046": [
+   {
+    "startMs": 37858000,
+    "endMs": 39563000
+   },
+   {
+    "startMs": 39684500,
+    "endMs": 40641000
+   },
+   {
+    "startMs": 40884000,
+    "endMs": 41458000
+   },
+   {
+    "startMs": 41969000,
+    "endMs": 42852500
+   },
+   {
+    "startMs": 42886500,
+    "endMs": 43000500
+   }
+  ],
+  "cl-voyage-047": [
+   {
+    "startMs": 40584000,
+    "endMs": 40642000
+   }
+  ]
+ },
+ "detail": [
+  {
+   "placard": 1,
+   "place": "Kantharos",
+   "shownCitation": "Aristophanes · Peace · 145 · 421 BC",
+   "claimId": "cl-voyage-001r",
+   "matches": "replacement",
+   "peakOpacity": 0.955,
+   "everLegible": true
+  },
+  {
+   "placard": 2,
+   "place": "Eetioneia",
+   "shownCitation": "Thucydides · Histories · 8.90 · c. 400 BC",
+   "claimId": "cl-voyage-002",
+   "matches": "original",
+   "peakOpacity": 0,
+   "everLegible": false
+  },
+  {
+   "placard": 3,
+   "place": "Xerxes' throne",
+   "shownCitation": "Aeschylus · Persians · 466–467 · 472 BC",
+   "claimId": "cl-voyage-003r",
+   "matches": "replacement",
+   "peakOpacity": 0,
+   "everLegible": false
+  },
+  {
+   "placard": 4,
+   "place": "Athena Skiras (Salamis)",
+   "shownCitation": "Herodotus · Histories · 8.94 · c. 430 BC",
+   "claimId": "cl-voyage-004",
+   "matches": "original",
+   "peakOpacity": 0,
+   "everLegible": false
+  },
+  {
+   "placard": 5,
+   "place": "Aigaleos",
+   "shownCitation": "Herodotus · Histories · 8.90 · c. 430 BC",
+   "claimId": "cl-voyage-005",
+   "matches": "original",
+   "peakOpacity": 0,
+   "everLegible": false
+  },
+  {
+   "placard": 6,
+   "place": "Parnes",
+   "shownCitation": "Aristophanes · Acharnians · 348 · 425 BC",
+   "claimId": "cl-voyage-006r",
+   "matches": "replacement",
+   "peakOpacity": 0,
+   "everLegible": false
+  },
+  {
+   "placard": 7,
+   "place": "Psyttaleia",
+   "shownCitation": "Herodotus · Histories · 8.76 · c. 430 BC",
+   "claimId": "cl-voyage-007",
+   "matches": "original",
+   "peakOpacity": 0.91,
+   "everLegible": true
+  },
+  {
+   "placard": 8,
+   "place": "Salamis",
+   "shownCitation": "Homer · Iliad · 2.557 · c. 700 BC",
+   "claimId": "cl-voyage-008r",
+   "matches": "replacement",
+   "peakOpacity": 0.787,
+   "everLegible": true
+  },
+  {
+   "placard": 9,
+   "place": "Sileniai",
+   "shownCitation": "Aeschylus · Persians · 302 · 472 BC",
+   "claimId": "cl-voyage-009",
+   "matches": "original",
+   "peakOpacity": 0,
+   "everLegible": false
+  },
+  {
+   "placard": 10,
+   "place": "Kophos Limen",
+   "shownCitation": "Xenophon · Hellenika · 2.4.31 · c. 360 BC",
+   "claimId": "cl-voyage-010",
+   "matches": "original",
+   "peakOpacity": 0,
+   "everLegible": false
+  },
+  {
+   "placard": 11,
+   "place": "Piraeus",
+   "shownCitation": "Herodotus · Histories · 8.85.1 · c. 430 BC",
+   "claimId": "cl-voyage-011",
+   "matches": "original",
+   "peakOpacity": 0.96,
+   "everLegible": true
+  },
+  {
+   "placard": 12,
+   "place": "Zea",
+   "shownCitation": "no ancient text in our corpus names it · Demosthenes 22.76 names the ship-sheds",
+   "claimId": "cl-voyage-012r",
+   "matches": "replacement",
+   "peakOpacity": 0.686,
+   "everLegible": true
+  },
+  {
+   "placard": 13,
+   "place": "Hippodameian agora",
+   "shownCitation": "Andocides · On the Mysteries · 45 · 400 BC",
+   "claimId": "cl-voyage-013",
+   "matches": "original",
+   "peakOpacity": 0.252,
+   "everLegible": false
+  },
+  {
+   "placard": 14,
+   "place": "Serangeion",
+   "shownCitation": "Isaeus · On the Estate of Philoctemon · 33 · c. 364 BC",
+   "claimId": "cl-voyage-014",
+   "matches": "original",
+   "peakOpacity": 0.704,
+   "everLegible": true
+  },
+  {
+   "placard": 15,
+   "place": "Mounychia",
+   "shownCitation": "Herodotus · Histories · 8.76 · c. 430 BC",
+   "claimId": "cl-voyage-015",
+   "matches": "original",
+   "peakOpacity": 0.96,
+   "everLegible": true
+  },
+  {
+   "placard": 16,
+   "place": "Artemis Mounychia",
+   "shownCitation": "Lysias · Against Agoratus · 24 · c. 399 BC",
+   "claimId": "cl-voyage-016",
+   "matches": "original",
+   "peakOpacity": 0.96,
+   "everLegible": true
+  },
+  {
+   "placard": 17,
+   "place": "Kephisos",
+   "shownCitation": "Euripides · Medea · 835 · 431 BC",
+   "claimId": "cl-voyage-017r",
+   "matches": "replacement",
+   "peakOpacity": 0.96,
+   "everLegible": true
+  },
+  {
+   "placard": 18,
+   "place": "Ilissos",
+   "shownCitation": "Herodotus · Histories · 7.189 · c. 430 BC",
+   "claimId": "cl-voyage-018",
+   "matches": "original",
+   "peakOpacity": 0.957,
+   "everLegible": true
+  },
+  {
+   "placard": 19,
+   "place": "The Long Walls",
+   "shownCitation": "Thucydides · Histories · 1.69 · c. 400 BC",
+   "claimId": "cl-voyage-019",
+   "matches": "original",
+   "peakOpacity": 0.633,
+   "everLegible": true
+  },
+  {
+   "placard": 20,
+   "place": "Acropolis of Athens",
+   "shownCitation": "Herodotus · Histories · 1.59 · c. 430 BC",
+   "claimId": "cl-voyage-020",
+   "matches": "original",
+   "peakOpacity": 0.999,
+   "everLegible": true
+  },
+  {
+   "placard": 21,
+   "place": "Phaleron",
+   "shownCitation": "Herodotus · Histories · 5.63 · c. 430 BC",
+   "claimId": "cl-voyage-021",
+   "matches": "original",
+   "peakOpacity": 0.957,
+   "everLegible": true
+  },
+  {
+   "placard": 22,
+   "place": "Lykabettos",
+   "shownCitation": "Aristophanes · Frogs · 1056 · 405 BC",
+   "claimId": "cl-voyage-022r",
+   "matches": "replacement",
+   "peakOpacity": 1.0,
+   "everLegible": true
+  },
+  {
+   "placard": 23,
+   "place": "Athena Skiras (Phaleron)",
+   "shownCitation": "Pausanias · Description of Greece · 1.1.4 · c. AD 160",
+   "claimId": "cl-voyage-023r",
+   "matches": "replacement",
+   "peakOpacity": 0.947,
+   "everLegible": true
+  },
+  {
+   "placard": 24,
+   "place": "Pentelikon",
+   "shownCitation": "Thucydides · Histories · 2.23.1 · c. 400 BC (as Brilessos)",
+   "claimId": "cl-voyage-024r",
+   "matches": "replacement",
+   "peakOpacity": 0,
+   "everLegible": false
+  },
+  {
+   "placard": 25,
+   "place": "Hymettos",
+   "shownCitation": "Herodotus · Histories · 6.137.2 · c. 430 BC",
+   "claimId": "cl-voyage-025r",
+   "matches": "replacement",
+   "peakOpacity": 0,
+   "everLegible": false
+  },
+  {
+   "placard": 26,
+   "place": "Halimous",
+   "shownCitation": "Aristophanes · Birds · 496 · 414 BC",
+   "claimId": "cl-voyage-026r",
+   "matches": "replacement",
+   "peakOpacity": 0.928,
+   "everLegible": true
+  },
+  {
+   "placard": 27,
+   "place": "Kolias",
+   "shownCitation": "Herodotus · Histories · 8.96 · c. 430 BC",
+   "claimId": "cl-voyage-027",
+   "matches": "original",
+   "peakOpacity": 0.96,
+   "everLegible": true
+  },
+  {
+   "placard": 28,
+   "place": "Aixone",
+   "shownCitation": "Aristophanes · Wasps · 895 · 422 BC",
+   "claimId": "cl-voyage-028r",
+   "matches": "replacement",
+   "peakOpacity": 0.895,
+   "everLegible": true
+  },
+  {
+   "placard": 29,
+   "place": "Halai Aixonides",
+   "shownCitation": "Demosthenes · Against Olympiodorus · 5 · c. 341 BC",
+   "claimId": "cl-voyage-029",
+   "matches": "original",
+   "peakOpacity": 0.99,
+   "everLegible": true
+  },
+  {
+   "placard": 30,
+   "place": "Hydroussa",
+   "shownCitation": "Strabo · Geography · 9.1.21 · c. AD 20",
+   "claimId": "cl-voyage-030",
+   "matches": "original",
+   "peakOpacity": 0.959,
+   "everLegible": true
+  },
+  {
+   "placard": 31,
+   "place": "Anagyrous",
+   "shownCitation": "Herodotus · Histories · 8.93 · c. 430 BC",
+   "claimId": "cl-voyage-031",
+   "matches": "original",
+   "peakOpacity": 0.697,
+   "everLegible": true
+  },
+  {
+   "placard": 32,
+   "place": "Apollo Zoster",
+   "shownCitation": "Pausanias · Description of Greece · 1.31.1 · c. AD 160",
+   "claimId": "cl-voyage-032",
+   "matches": "original",
+   "peakOpacity": 0.855,
+   "everLegible": true
+  },
+  {
+   "placard": 33,
+   "place": "Cape Zoster",
+   "shownCitation": "Herodotus · Histories · 8.107 · c. 430 BC",
+   "claimId": "cl-voyage-033",
+   "matches": "original",
+   "peakOpacity": 0.844,
+   "everLegible": true
+  },
+  {
+   "placard": 34,
+   "place": "Aegina",
+   "shownCitation": "Homer · Iliad · 2.562 · c. 700 BC",
+   "claimId": "cl-voyage-034r",
+   "matches": "replacement",
+   "peakOpacity": 1.0,
+   "everLegible": true
+  },
+  {
+   "placard": 35,
+   "place": "Phabra",
+   "shownCitation": "Strabo · Geography · 9.1.21 · c. AD 20",
+   "claimId": "cl-voyage-035",
+   "matches": "original",
+   "peakOpacity": 1.0,
+   "everLegible": true
+  },
+  {
+   "placard": 36,
+   "place": "Lamptrai",
+   "shownCitation": "Lysias · Against Eratosthenes · 55 · 403 BC",
+   "claimId": "cl-voyage-036",
+   "matches": "original",
+   "peakOpacity": 0,
+   "everLegible": false
+  },
+  {
+   "placard": 37,
+   "place": "Paneion",
+   "shownCitation": "Strabo · Geography · 9.1.21 · c. AD 20",
+   "claimId": "cl-voyage-037r",
+   "matches": "replacement",
+   "peakOpacity": 0,
+   "everLegible": false
+  },
+  {
+   "placard": 38,
+   "place": "Phrearrhioi",
+   "shownCitation": "Lysias · Defence against a Bribery Charge · 8 · c. 402 BC",
+   "claimId": "cl-voyage-038",
+   "matches": "original",
+   "peakOpacity": 0,
+   "everLegible": false
+  },
+  {
+   "placard": 39,
+   "place": "Anaphlystos",
+   "shownCitation": "Herodotus · Histories · 4.99 · c. 430 BC",
+   "claimId": "cl-voyage-039",
+   "matches": "original",
+   "peakOpacity": 0.862,
+   "everLegible": true
+  },
+  {
+   "placard": 40,
+   "place": "Elaiousa",
+   "shownCitation": "Strabo · Geography · 9.1.21 · c. AD 20",
+   "claimId": "cl-voyage-040r",
+   "matches": "replacement",
+   "peakOpacity": 0.96,
+   "everLegible": true
+  },
+  {
+   "placard": 41,
+   "place": "Astypalaia",
+   "shownCitation": "Strabo · Geography · 9.1.21 · c. AD 20",
+   "claimId": "cl-voyage-041",
+   "matches": "original",
+   "peakOpacity": 0.948,
+   "everLegible": true
+  },
+  {
+   "placard": 42,
+   "place": "Laureion",
+   "shownCitation": "Herodotus · Histories · 7.144 · c. 430 BC",
+   "claimId": "cl-voyage-042",
+   "matches": "original",
+   "peakOpacity": 0.807,
+   "everLegible": true
+  },
+  {
+   "placard": 43,
+   "place": "Patroklou Charax",
+   "shownCitation": "Strabo · Geography · 9.1.21 · c. AD 20",
+   "claimId": "cl-voyage-043",
+   "matches": "original",
+   "peakOpacity": 1.0,
+   "everLegible": true
+  },
+  {
+   "placard": 44,
+   "place": "Atene",
+   "shownCitation": "Strabo · Geography · 9.1.21 · c. AD 20",
+   "claimId": "cl-voyage-044",
+   "matches": "original",
+   "peakOpacity": 0.962,
+   "everLegible": true
+  },
+  {
+   "placard": 45,
+   "place": "Sounion",
+   "shownCitation": "Homer · Odyssey · 3.278 · c. 700 BC",
+   "claimId": "cl-voyage-045r",
+   "matches": "replacement",
+   "peakOpacity": 1.0,
+   "everLegible": true
+  },
+  {
+   "placard": 46,
+   "place": "Sounion fortress",
+   "shownCitation": "Thucydides · Histories · 8.4 · c. 400 BC",
+   "claimId": "cl-voyage-046",
+   "matches": "original",
+   "peakOpacity": 1.0,
+   "everLegible": true
+  },
+  {
+   "placard": 47,
+   "place": "Helena (Makronisos)",
+   "shownCitation": "Euripides · Helen · 1670 · 412 BC",
+   "claimId": "cl-voyage-047",
+   "matches": "original",
+   "peakOpacity": 0.521,
+   "everLegible": true
+  }
+ ]
+}
