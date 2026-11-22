@@ -102,5 +102,7 @@ publication, not as a first test.
 - `PREREGISTRATION.md`: do not freeze until the 2022 paper is read; reuse its instrument if suitable; add its
   agreement figure as the comparison point.
 - An observation for the record: the first review (`LITERATURE.md`) described 21 references from memory and
-  looked complete. Reading four sets of primary texts changed three statements in it and found the most relevant
-  paper to be one it had only named.
+  looked complete. Reading the primary texts found things it did not contain (that micropublications already
+  entail a challenge along a chain of support; that the keystone paper rests on one analyst and reports no
+  agreement figure) and found that the most relevant paper is one that has still not been read. The two files
+  have not been compared line by line.
