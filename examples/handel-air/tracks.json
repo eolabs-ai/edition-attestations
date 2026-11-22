@@ -1,0 +1,347 @@
+{
+ "_note": "Per track: where each claim is heard (ms from the start of the track), and the claims that are about the whole track (how it was made). Times come from each file's own marker file: pitch sag stretches the worn versions slightly. Computed by an AI model from the marker files; not checked by ear.",
+ "tracks": {
+  "air": {
+   "title": "Air, played three times",
+   "base": "handel-water-music-air",
+   "sections": [
+    {
+     "name": "First time: strings and oboes",
+     "startMs": 0,
+     "endMs": 188113
+    },
+    {
+     "name": "Second time: with horns",
+     "startMs": 188113,
+     "endMs": 376228
+    },
+    {
+     "name": "Third time: everyone (our choice)",
+     "startMs": 376228,
+     "endMs": 564839
+    }
+   ],
+   "claims": {
+    "cl-handel-air-001": [
+     {
+      "startMs": 0,
+      "endMs": 376228
+     }
+    ],
+    "cl-handel-air-002": [
+     {
+      "startMs": 0,
+      "endMs": 376228
+     }
+    ],
+    "cl-handel-air-009": [
+     {
+      "startMs": 0,
+      "endMs": 376228
+     }
+    ],
+    "cl-handel-air-006": [
+     {
+      "startMs": 0,
+      "endMs": 188113
+     }
+    ],
+    "cl-handel-air-003": [
+     {
+      "startMs": 376228,
+      "endMs": 564839
+     }
+    ],
+    "cl-handel-air-004": [
+     {
+      "startMs": 376228,
+      "endMs": 564839
+     }
+    ],
+    "cl-handel-air-005": [
+     {
+      "startMs": 376228,
+      "endMs": 564839
+     }
+    ],
+    "cl-handel-air-010": [
+     {
+      "startMs": 219420,
+      "endMs": 224637
+     },
+     {
+      "startMs": 261159,
+      "endMs": 266376
+     },
+     {
+      "startMs": 308115,
+      "endMs": 313333
+     },
+     {
+      "startMs": 318550,
+      "endMs": 323767
+     },
+     {
+      "startMs": 360289,
+      "endMs": 365507
+     },
+     {
+      "startMs": 370724,
+      "endMs": 376228
+     },
+     {
+      "startMs": 407535,
+      "endMs": 412752
+     },
+     {
+      "startMs": 449274,
+      "endMs": 454491
+     },
+     {
+      "startMs": 496231,
+      "endMs": 501448
+     },
+     {
+      "startMs": 506665,
+      "endMs": 511883
+     },
+     {
+      "startMs": 548404,
+      "endMs": 553622
+     },
+     {
+      "startMs": 558839,
+      "endMs": 564839
+     }
+    ]
+   },
+   "whole": [
+    "cl-handel-air-007",
+    "cl-handel-air-008"
+   ],
+   "files": [
+    {
+     "name": "handel-water-music-air.mp3",
+     "bytes": 18170924,
+     "sha256": "f23f5b9028d5a7213eaeb5b8dadc5bf92dfdda93249dbdc99536ebf3ee304134"
+    },
+    {
+     "name": "handel-water-music-air.flac",
+     "bytes": 48525473,
+     "sha256": "fcca978447a4f65a80d2ba205ccd5bb4444b162dc8c2d6c3e7ba0f929ea1ac89"
+    }
+   ],
+   "durationMs": 567791
+  },
+  "air-medium-wear": {
+   "title": "Air, played three times, medium wear",
+   "base": "handel-water-music-air-medium-wear",
+   "sections": [
+    {
+     "name": "First time: strings and oboes",
+     "startMs": 0,
+     "endMs": 188741
+    },
+    {
+     "name": "Second time: with horns",
+     "startMs": 188741,
+     "endMs": 378222
+    },
+    {
+     "name": "Third time: everyone (our choice)",
+     "startMs": 378222,
+     "endMs": 569264
+    }
+   ],
+   "claims": {
+    "cl-handel-air-001": [
+     {
+      "startMs": 0,
+      "endMs": 378222
+     }
+    ],
+    "cl-handel-air-002": [
+     {
+      "startMs": 0,
+      "endMs": 378222
+     }
+    ],
+    "cl-handel-air-009": [
+     {
+      "startMs": 0,
+      "endMs": 378222
+     }
+    ],
+    "cl-handel-air-006": [
+     {
+      "startMs": 0,
+      "endMs": 188741
+     }
+    ],
+    "cl-handel-air-003": [
+     {
+      "startMs": 378222,
+      "endMs": 569264
+     }
+    ],
+    "cl-handel-air-004": [
+     {
+      "startMs": 378222,
+      "endMs": 569264
+     }
+    ],
+    "cl-handel-air-005": [
+     {
+      "startMs": 378222,
+      "endMs": 569264
+     }
+    ],
+    "cl-handel-air-010": [
+     {
+      "startMs": 220216,
+      "endMs": 225464
+     },
+     {
+      "startMs": 262213,
+      "endMs": 267463
+     },
+     {
+      "startMs": 309508,
+      "endMs": 314761
+     },
+     {
+      "startMs": 320027,
+      "endMs": 325282
+     },
+     {
+      "startMs": 362128,
+      "endMs": 367398
+     },
+     {
+      "startMs": 372660,
+      "endMs": 378222
+     },
+     {
+      "startMs": 409851,
+      "endMs": 415122
+     },
+     {
+      "startMs": 452065,
+      "endMs": 457344
+     },
+     {
+      "startMs": 499625,
+      "endMs": 504915
+     },
+     {
+      "startMs": 510206,
+      "endMs": 515498
+     },
+     {
+      "startMs": 552562,
+      "endMs": 557866
+     },
+     {
+      "startMs": 563166,
+      "endMs": 569264
+     }
+    ]
+   },
+   "whole": [
+    "cl-handel-air-007",
+    "cl-handel-air-008",
+    "cl-handel-air-011",
+    "cl-handel-air-012"
+   ],
+   "files": [
+    {
+     "name": "handel-water-music-air-medium-wear.mp3",
+     "bytes": 18313772,
+     "sha256": "40bddd043e848c2ed1715d571370be067a93d6b8473a6b6766db0234b8d3b348"
+    },
+    {
+     "name": "handel-water-music-air-medium-wear.flac",
+     "bytes": 28980594,
+     "sha256": "7c9ddde92e3269f9d9a0c8383ceda11840d9cc8b6aa7627cf39bc5b1f65c9511"
+    }
+   ],
+   "durationMs": 572247
+  },
+  "air-deteriorating-loop": {
+   "title": "Air, second time, deteriorating loop",
+   "base": "handel-water-music-air-deteriorating-loop",
+   "sections": [
+    {
+     "name": "Second time: with horns",
+     "startMs": 0,
+     "endMs": 192279
+    }
+   ],
+   "claims": {
+    "cl-handel-air-010": [
+     {
+      "startMs": 31516,
+      "endMs": 36807
+     },
+     {
+      "startMs": 74380,
+      "endMs": 79794
+     },
+     {
+      "startMs": 123301,
+      "endMs": 128700
+     },
+     {
+      "startMs": 134095,
+      "endMs": 139458
+     },
+     {
+      "startMs": 176553,
+      "endMs": 181797
+     },
+     {
+      "startMs": 187037,
+      "endMs": 192279
+     }
+    ],
+    "cl-handel-air-013": [
+     {
+      "startMs": 61625,
+      "endMs": 130653
+     }
+    ]
+   },
+   "whole": [
+    "cl-handel-air-001",
+    "cl-handel-air-007",
+    "cl-handel-air-008",
+    "cl-handel-air-009",
+    "cl-handel-air-011",
+    "cl-handel-air-014"
+   ],
+   "wearPeak": {
+    "note": "wear at or beyond heavy",
+    "startMs": 61625,
+    "endMs": 130653
+   },
+   "loop": {
+    "startSample": 0,
+    "endSample": 9229373,
+    "sampleRate": 48000
+   },
+   "files": [
+    {
+     "name": "handel-water-music-air-deteriorating-loop.mp3",
+     "bytes": 6154796,
+     "sha256": "a1ec4f4d1b4e0ecb9e1124466189ac8f89b580e15001b6e86ac33fed327e7bfb"
+    },
+    {
+     "name": "handel-water-music-air-deteriorating-loop.flac",
+     "bytes": 8540804,
+     "sha256": "8e726f427e25ece8f7820b9480e29202b38fcf76cf9ca2f4f12148fd0af9ab29"
+    }
+   ],
+   "durationMs": 192279
+  }
+ }
+}

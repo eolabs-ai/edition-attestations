@@ -71,6 +71,27 @@ class Invalid(unittest.TestCase):
     def test_subject_needs_a_digest(self):
         self.bad(lambda p, s: s["subject"][0].update(digest={"sha256": "xyz"}), "digest.sha256")
 
+    def test_a_claim_about_the_whole_file_has_no_ranges(self):
+        s = minimal()
+        s["predicate"]["claims"][0].update(whole=True, where=[])
+        errors, rep = validate.validate(s)
+        self.assertEqual(errors, [])
+        self.assertEqual(rep["claimsAboutTheWholeFile"], 1)
+        self.assertEqual(rep["claimsNotLocatedInTheFile"], 0)
+        self.bad(lambda p, s: p["claims"][0].update(whole=True), "where must be empty")
+        self.bad(lambda p, s: p["claims"][0].update(whole=False, where=[]), "must be true")
+
+    def test_subject_must_not_be_empty(self):
+        self.bad(lambda p, s: s.update(subject=[]), "at least one entry")
+
+    def test_one_subject_per_encoding_is_allowed(self):
+        s = minimal()
+        s["subject"].append({"name": "track.flac", "digest": {"sha256": "c" * 64}})
+        self.assertEqual(validate.validate(s)[0], [])
+
+    def test_two_subjects_must_differ(self):
+        self.bad(lambda p, s: s["subject"].append(dict(s["subject"][0])), "share a")
+
     def test_summary_must_match_the_claims(self):
         self.bad(lambda p, s: p.update(summary={"asserted": 2}), "summary")
 
@@ -300,6 +321,29 @@ class Examples(unittest.TestCase):
             left_out = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
             self.assertEqual([(c["id"], c["revision"], c["assertion"], c["position"]) for c in export["predicate"]["claims"] if c["id"] not in left_out],
                              [(c["id"], c["revision"], c["assertion"], c["position"]) for c in s["predicate"]["claims"]])
+
+
+class MusicExample(unittest.TestCase):
+    """A release in three tracks: each statement covers two encodings and is valid; its claims are the bench's."""
+
+    def test_track_statements_are_valid_and_match_the_bench(self):
+        d = os.path.join(ROOT, "examples", "handel-air")
+        rows = {r["id"]: r for r in json.load(open(os.path.join(d, "bench-rows.raw.json"), encoding="utf-8"))}
+        tracks = json.load(open(os.path.join(d, "tracks.json"), encoding="utf-8"))["tracks"]
+        for slug, t in tracks.items():
+            s = json.load(open(os.path.join(d, "tracks", slug + ".claims.statement.json"), encoding="utf-8"))
+            errs, rep = validate.validate(s)
+            self.assertEqual(errs, [], slug)
+            self.assertEqual(rep["claimsNotLocatedInTheFile"], 0)
+            self.assertEqual(sorted((e["name"], e["digest"]["sha256"]) for e in s["subject"]), sorted((f["name"], f["sha256"]) for f in t["files"]))
+            claims = {c["id"]: c for c in s["predicate"]["claims"]}
+            self.assertEqual(sorted(claims), sorted(list(t["claims"]) + t["whole"]))
+            for cid, c in claims.items():
+                self.assertEqual(c["assertion"], rows[cid]["assertion"])
+                self.assertEqual(c["position"], build.POSITION[rows[cid]["status"]])
+                self.assertEqual(c.get("whole", False), cid in t["whole"])
+                if cid in t["claims"]:
+                    self.assertEqual(c["where"], build.merge(t["claims"][cid]))
 
 
 class Trace(unittest.TestCase):

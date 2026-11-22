@@ -24,7 +24,7 @@ HEX64 = re.compile(r"^[0-9a-f]{64}$")
 TIME = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?Z$")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}:\d{2}(\.\d+)?Z)?$")
 
-CLAIM_FIELDS = {"id", "idNamespace", "revision", "uri", "assertion", "kind", "position", "where", "sources", "trail", "place", "caveat", "replacedBy", "related"}
+CLAIM_FIELDS = {"id", "idNamespace", "revision", "uri", "assertion", "kind", "position", "where", "sources", "trail", "place", "caveat", "replacedBy", "related", "whole"}
 CORRECTION_FIELDS = {"id", "idNamespace", "uri", "assertion", "kind", "position", "sources", "trail", "place", "caveat", "replaces", "publishedAt"}
 
 
@@ -112,14 +112,19 @@ class Checker:
         if s.get("predicateType") != PREDICATE_TYPE:
             self.err("predicateType", f"must be {PREDICATE_TYPE}")
         subject = s.get("subject")
-        if not (isinstance(subject, list) and len(subject) == 1 and isinstance(subject[0], dict)):
-            self.err("subject", "must hold exactly one entry: the published file")
+        if not (isinstance(subject, list) and subject and all(isinstance(e, dict) for e in subject)):
+            self.err("subject", "must hold at least one entry: the published file, or one entry per published encoding of it")
         else:
-            digest = (subject[0].get("digest") or {}).get("sha256")
-            if not is_str(subject[0].get("name")):
-                self.err("subject[0]", "needs a name")
-            if not (isinstance(digest, str) and HEX64.match(digest)):
-                self.err("subject[0]", "needs digest.sha256 as 64 lower-case hex characters")
+            for i, e in enumerate(subject):
+                digest = (e.get("digest") or {}).get("sha256")
+                if not is_str(e.get("name")):
+                    self.err(f"subject[{i}]", "needs a name")
+                if not (isinstance(digest, str) and HEX64.match(digest)):
+                    self.err(f"subject[{i}]", "needs digest.sha256 as 64 lower-case hex characters")
+            for k, what in (("name", "name"), ("digest", "digest")):
+                seen = [json.dumps(e.get(k), sort_keys=True) for e in subject]
+                if len(set(seen)) != len(seen):
+                    self.err("subject", f"two entries share a {what}")
         p = s.get("predicate")
         if not isinstance(p, dict):
             return self.err("predicate", "must be an object")
@@ -205,6 +210,11 @@ class Checker:
                         self.err(at, "a range over the whole file locates nothing; use an empty list")
                 if where and duration is None:
                     self.err(at, "has time ranges but edition.durationMs is missing")
+            if "whole" in c:
+                if c["whole"] is not True:
+                    self.err(at, "whole, when present, must be true")
+                elif where:
+                    self.err(at, "is about the whole file, so where must be empty")
             if "replacedBy" in c:
                 target = corr_by_id.get(c["replacedBy"])
                 if position != "withdrawn":
@@ -278,7 +288,7 @@ class Checker:
 
 def report(claims, corrections):
     """Facts a reader should know. None of these is an error."""
-    unlocated = [c["id"] for c in claims if c.get("where") == []]
+    unlocated = [c["id"] for c in claims if c.get("where") == [] and c.get("whole") is not True]
     def human(c):
         return any(isinstance(t, dict) and isinstance(t.get("actor"), dict) and t["actor"].get("type") == "person" for t in c.get("trail", []))
     entries = claims + corrections
@@ -288,6 +298,7 @@ def report(claims, corrections):
         "claims": len(claims),
         "corrections": len(corrections),
         "claimsNotLocatedInTheFile": len(unlocated),
+        "claimsAboutTheWholeFile": sum(1 for c in claims if c.get("whole") is True),
         "withdrawnClaims": len(withdrawn),
         "withdrawnClaimsWithACorrection": sum(1 for c in withdrawn if "replacedBy" in c),
         "entriesCheckedByANamedPerson": sum(1 for c in entries if human(c)),
@@ -338,10 +349,10 @@ def main(argv):
             others.append(json.load(f))
     errors, rep = validate(statement, others)
     if file_path:
-        want = (statement.get("subject") or [{}])[0].get("digest", {}).get("sha256")
+        want = [e.get("digest", {}).get("sha256") for e in statement.get("subject") or [] if isinstance(e, dict)]
         got = sha256_file(file_path)
-        if got != want:
-            errors.append(f"--file: the file's SHA-256 is {got}; the statement is about {want}")
+        if got not in want:
+            errors.append(f"--file: the file's SHA-256 is {got}; the statement is about {', '.join(map(str, want))}")
         else:
             rep["fileDigestMatches"] = True
     for k, v in rep.items():

@@ -56,7 +56,10 @@ file was produced; the file cannot, in general, be rebuilt bit for bit.
 }
 ```
 
-`subject` MUST contain exactly one entry: the published primary file with its SHA-256 digest.
+`subject` MUST contain at least one entry: the published primary file with its SHA-256 digest. When the same edition
+is published in more than one encoding (a music release as MP3 and FLAC, say), `subject` holds one entry per encoding.
+The statement then says the same thing about each of them, so every time range MUST hold for every encoding. A
+re-encoding that changes what is seen or heard, or its timing, is a new edition.
 
 ## Predicate
 
@@ -93,6 +96,7 @@ existing field within a major version (the in-toto "monotonic" principle).
 | `kind` | no | Publisher's category, e.g. `text`, `reception`, `chronology`. |
 | `position` | yes | The publisher's stance at `issuedAt`: one of the four values below. |
 | `where` | yes | Where the file makes the claim: a list of `{ "startMs", "endMs" }` ranges from the start of the file, sorted, not overlapping. An **empty list** means the publisher has not located the claim. |
+| `whole` | no | `true` when the claim is about the entire file and no part of it more than another: how a recording was made, which samples it uses, its tempo. `where` MUST then be empty. Not a substitute for locating a claim that is made at a particular moment. |
 | `sources` | yes | One entry per cited source (see below). May be empty only for a `withdrawn` claim. |
 | `trail` | no | Ordered history of the checking (see below). |
 | `place` | no | URI of a place the claim is about. |
@@ -100,10 +104,19 @@ existing field within a major version (the in-toto "monotonic" principle).
 | `replacedBy` | no | For a `withdrawn` claim: the `id` of the entry in `corrections` that the publisher makes in its place. |
 | `related` | no | Links to claims in **other** editions or works (see below). |
 
-A range that covers the whole file locates nothing and MUST NOT be used; use an empty list. Time ranges correspond to
+A range that covers the whole file locates nothing and MUST NOT be used; use an empty list, with `whole: true` when
+the claim really is about all of it. Time ranges correspond to
 W3C Media Fragments (`#t=<start>,<end>` in seconds), so a claim can be expressed as a
 [Web Annotation](https://www.w3.org/TR/annotation-model/) with a `FragmentSelector`. Selectors for text spans and
 image regions are not defined yet.
+
+### Works without words
+
+A piece of music states nothing in words, and still rests on decisions that can be checked: which page the notes were
+read from, which reading was taken where the page is unclear, what was added that no source prints, what was done to
+the sound. For such a file, "the file makes the claim" means that the claim describes what is heard there. A claim is
+located where the decision is audible (the bars with a doubtful note, the repeat whose scoring is the publisher's own)
+and marked `whole` when it holds for everything heard. See `examples/handel-air/`.
 
 ### Position
 
@@ -197,6 +210,8 @@ of the uploaded original, tool versions, and digests of captions and renditions.
 - `actor` is an object with a `type`.
 - `id` is defined as identifying the proposition, the same in every system; `revision` is the publishing system's internal record id.
 - A source may carry a `uri`.
+- `subject` may hold one entry per published encoding of the same edition.
+- `whole` added, for a claim about the entire file.
 
 ## Open questions
 

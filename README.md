@@ -3,7 +3,7 @@
 Draft. Not yet public. **Nothing here is signed.**
 
 A published film or essay makes factual claims. Some turn out to be wrong after publication, and later works repeat or
-correct them. This repository is a format, and two worked examples, for one question:
+correct them. This repository is a format, and worked examples (two films and a music release), for one question:
 
 > How can a publication stay accountable for its claims after it is published, when those claims are challenged,
 > corrected, or reused in later works?
@@ -37,7 +37,7 @@ later: The Last Autumn Before the War: Did Thucydides Say War Was Inevitable? (e
 ## What this is not
 
 - **Not proof that a claim is true.** A signature will show who said what about which file, and when.
-- **Not independent review.** Every check recorded in the two examples was made by an AI system run by the publisher.
+- **Not independent review.** Every check recorded in the examples was made by an AI system run by the publisher.
   No accountable human reviewer is recorded for any claim, and the record says so (`actor.type`). The validator
   prints the count.
 - **Not automatic.** The links between a withdrawal in one work and a claim in a later one were written by hand.
@@ -57,7 +57,10 @@ later: The Last Autumn Before the War: Did Thucydides Say War Was Inevitable? (e
 - `examples/last-autumn/` — a 70-minute film, *The Last Autumn Before the War*, edition 2; two of its claims point
   back at withdrawals in the voyage film.
 
-Each example folder holds the inputs and the built statement:
+- `examples/handel-air/` — a music release in three tracks (Handel's Air, clean, worn and as a loop): what a claim
+  means for a work with no words. See its own README.
+
+Each film example folder holds the inputs and the built statement:
 
 | File | What it is |
 |---|---|
@@ -75,6 +78,7 @@ Each example folder holds the inputs and the built statement:
 python3 tools/validate.py examples/voyage-432bc/claims.statement.json
 python3 tools/validate.py examples/last-autumn/claims.statement.json --related examples/voyage-432bc/claims.statement.json
 python3 tools/validate.py <statement> --file <the published video file>     # also checks the file's SHA-256
+python3 tools/validate.py examples/handel-air/tracks/air.claims.statement.json
 ```
 
 The validator prints what a reader should know before relying on a statement, then any errors:

@@ -24,7 +24,7 @@ def trace(claim_id, statements):
             found = True
             lines.append(f"{ed['title']} (edition {ed['editionNumber']})")
             lines.append(f"  file      {s['subject'][0]['name']}  sha256 {s['subject'][0]['digest']['sha256'][:16]}…")
-            where = ", ".join(f"{clock(r['startMs'])}–{clock(r['endMs'])}" for r in c["where"]) or "not located"
+            where = ", ".join(f"{clock(r['startMs'])}–{clock(r['endMs'])}" for r in c["where"]) or ("the whole file" if c.get("whole") else "not located")
             lines.append(f"  in file   {where}")
             lines.append(f"  claim     {c['assertion']}")
             lines.append(f"  position  {c['position']} as of {p['issuedAt'][:10]}")
@@ -43,7 +43,7 @@ def trace(claim_id, statements):
         for c in p["claims"]:
             for rel in c.get("related", []):
                 if rel["id"] == claim_id:
-                    where = ", ".join(f"{clock(r['startMs'])}–{clock(r['endMs'])}" for r in c["where"]) or "not located"
+                    where = ", ".join(f"{clock(r['startMs'])}–{clock(r['endMs'])}" for r in c["where"]) or ("the whole file" if c.get("whole") else "not located")
                     lines.append("")
                     lines.append(f"later: {p['edition']['title']} (edition {p['edition']['editionNumber']})")
                     lines.append(f"  {rel['relation']}  {c['id']}  at {where}")

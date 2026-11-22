@@ -1,0 +1,789 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "handel-water-music-air-medium-wear.mp3",
+      "digest": {
+        "sha256": "40bddd043e848c2ed1715d571370be067a93d6b8473a6b6766db0234b8d3b348"
+      }
+    },
+    {
+      "name": "handel-water-music-air-medium-wear.flac",
+      "digest": {
+        "sha256": "7c9ddde92e3269f9d9a0c8383ceda11840d9cc8b6aa7627cf39bc5b1f65c9511"
+      }
+    }
+  ],
+  "predicateType": "https://eokyma.com/attestations/claims/v0.2",
+  "predicate": {
+    "edition": {
+      "publisher": "Eostrata",
+      "title": "Handel · Water Music: Air (HWV 348 no. 6): Air, played three times, medium wear",
+      "url": "https://eostrata.com/music/handel-water-music-air/air-medium-wear",
+      "editionNumber": 1,
+      "durationMs": 572247,
+      "publishedAt": "2026-11-22T12:26:00Z"
+    },
+    "method": {
+      "uri": "https://eostrata.com/bench",
+      "summary": "Each claim is typed, cited and checked against its source on the Eostrata claims bench. The trail records what was read, and by whom or by what."
+    },
+    "issuedAt": "2026-11-22T12:26:00Z",
+    "summary": {
+      "asserted": 8,
+      "qualified": 4
+    },
+    "claims": [
+      {
+        "id": "cl-handel-air-001",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-handel-air-001",
+        "assertion": "The notes played the first and second time through the Air were read by us from the Händel-Gesellschaft edition, vol. 47 (1886), pp. 40–41, in the scan held by the Badische Landesbibliothek, Karlsruhe.",
+        "kind": "attribution",
+        "position": "qualified",
+        "sources": [
+          {
+            "citation": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 40",
+            "uri": "https://digital.blb-karlsruhe.de/download/webcache/0/8373773"
+          },
+          {
+            "citation": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 41",
+            "uri": "https://digital.blb-karlsruhe.de/download/webcache/0/8373774"
+          },
+          {
+            "citation": "Our transcription, score/hwv348_air.py and score/parts/hwv348_air_statement1.py"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "from the music working notes (project-films, branch voyage-making-of-music: tools/voyage-music/README.md, SOURCES-AIR.md, LICENCE.md, 29 Oct 2026); Handel, Water Music, Air, HWV 348 no. 6, score video"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 40 [page_image_read] — the page is headed “AIR. 3 fois.” and carries the Air in F, common time, in two scorings <https://digital.blb-karlsruhe.de/download/webcache/0/8373773>"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 41 [page_image_read] — the second scoring continues to its final repeat sign; the next movement follows <https://digital.blb-karlsruhe.de/download/webcache/0/8373774>"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Our transcription, score/hwv348_air.py and score/parts/hwv348_air_statement1.py [code_read] — 18 bars per part for each statement; the files list 15 and 11 doubtful readings"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "sourced",
+            "note": "The pages were read on 22 Nov 2026 and carry the Air. The transcription was not compared with the page bar by bar in this check; it lists its own doubtful readings."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 378222
+          }
+        ]
+      },
+      {
+        "id": "cl-handel-air-002",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-handel-air-002",
+        "assertion": "The 1886 edition heads the movement “AIR. 3 fois.” (three times) and prints it in two scorings only: strings with the oboes on the first violin line, then the same with two horns added.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 40",
+            "uri": "https://digital.blb-karlsruhe.de/download/webcache/0/8373773"
+          },
+          {
+            "citation": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 41",
+            "uri": "https://digital.blb-karlsruhe.de/download/webcache/0/8373774"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "from the music working notes (project-films, branch voyage-making-of-music: tools/voyage-music/README.md, SOURCES-AIR.md, LICENCE.md, 29 Oct 2026); Handel, Water Music, Air, HWV 348 no. 6, score video"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 40 [page_image_read] — heading “AIR. / 3 fois.”; first system labelled “(Violino I. Tutti Oboe.)”, “(Violino II.)”, “(Viola.)”, “(Bassi.)”; fourth system labelled “Corno I.”, “Corno II.”, “Viol. I, e tutti Oboe.”, “Violino II.”, “Viola.”, “(Tutti) Bassi.” <https://digital.blb-karlsruhe.de/download/webcache/0/8373773>"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 41 [page_image_read] — the six-stave scoring ends at a repeat sign; directly below it a new movement in 3/4 begins, also marked “3 fois.”; no third scoring of the Air is printed <https://digital.blb-karlsruhe.de/download/webcache/0/8373774>"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Both pages read on 22 Nov 2026."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 378222
+          }
+        ]
+      },
+      {
+        "id": "cl-handel-air-003",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-handel-air-003",
+        "assertion": "No source prints how the Air is scored the third time. The third time in this performance, with everyone playing, is our own choice.",
+        "kind": "attribution",
+        "position": "qualified",
+        "sources": [
+          {
+            "citation": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 40",
+            "uri": "https://digital.blb-karlsruhe.de/download/webcache/0/8373773"
+          },
+          {
+            "citation": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 41",
+            "uri": "https://digital.blb-karlsruhe.de/download/webcache/0/8373774"
+          },
+          {
+            "citation": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), Vorwort p. I",
+            "uri": "https://digital.blb-karlsruhe.de/download/webcache/0/8373730"
+          },
+          {
+            "citation": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), Vorwort p. II",
+            "uri": "https://digital.blb-karlsruhe.de/download/webcache/0/8373731"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "from the music working notes (project-films, branch voyage-making-of-music: tools/voyage-music/README.md, SOURCES-AIR.md, LICENCE.md, 29 Oct 2026); Handel, Water Music, Air, HWV 348 no. 6, score video"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 40 [page_image_read] — “3 fois.” is the only instruction; two scorings follow <https://digital.blb-karlsruhe.de/download/webcache/0/8373773>"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 41 [page_image_read] — no third scoring and no rubric before the next movement <https://digital.blb-karlsruhe.de/download/webcache/0/8373774>"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), Vorwort p. I [page_image_read] — “…dass weder das Autograph, noch eine zuverlässige Abschrift desselben erhalten zu sein scheint. Wir sind also lediglich an die Ausgaben von Walsh und Arnold gewiesen.” Nothing on the Air. <https://digital.blb-karlsruhe.de/download/webcache/0/8373730>"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), Vorwort p. II [page_image_read] — “Diese Ausgabe von Arnold ist also unsere einzige Vorlage für das Gesammtwerk.” Nothing on the Air or on “3 fois”. <https://digital.blb-karlsruhe.de/download/webcache/0/8373731>"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "sourced",
+            "note": "“No source prints it” is the film's on-screen wording, and it is stronger than what was checked. None of the sources we read prints an instruction, but two that could have not been seen: Arnold's score of c. 1788 and the Royal Society of Musicians manuscript of c. 1717–19. Not seen: Samuel Arnold's score (c. 1788), which the 1886 editor names as his only source for the whole work, and the manuscript score at the Royal Society of Musicians (MBM273, c. 1717–19), the oldest known. Either could carry an instruction. Walsh's keyboard print, which gives the Air once with no scoring, was read on 29 Oct 2026 and not re-read in this check."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 378222,
+            "endMs": 569264
+          }
+        ]
+      },
+      {
+        "id": "cl-handel-air-004",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-handel-air-004",
+        "assertion": "The model for our third time is the instruction the same edition prints over the Bourrée of the same suite: “3 times; First all the Violins, 2d all the Hautboys, 3d all together.”",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 44",
+            "uri": "https://digital.blb-karlsruhe.de/download/webcache/0/8373777"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "from the music working notes (project-films, branch voyage-making-of-music: tools/voyage-music/README.md, SOURCES-AIR.md, LICENCE.md, 29 Oct 2026); Handel, Water Music, Air, HWV 348 no. 6, score video"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 44 [page_image_read] — “BOURRÉE. / 3 times:– First all the Violins,– 2d all the Hautboys,– 3d all together.” <https://digital.blb-karlsruhe.de/download/webcache/0/8373777>"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Read on 22 Nov 2026. The rubric belongs to the Bourrée. Applying its pattern to the Air is our inference, not something the edition says."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 378222,
+            "endMs": 569264
+          }
+        ]
+      },
+      {
+        "id": "cl-handel-air-005",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-handel-air-005",
+        "assertion": "The third time uses the notes of the second time, with a second oboe added on the second violin line and a slightly fuller dynamic.",
+        "kind": "mechanism",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Our render code, tools/voyage-music/render/render_full.py"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "from the music working notes (project-films, branch voyage-making-of-music: tools/voyage-music/README.md, SOURCES-AIR.md, LICENCE.md, 29 Oct 2026); Handel, Water Music, Air, HWV 348 no. 6, score video"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Our render code, tools/voyage-music/render/render_full.py [code_read] — “Statement 3 (tutti, our editorial choice)” is built from score/hwv348_air.py with add_parts {'oboe2': 'violino2'} and vel=6"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Read in the code on 22 Nov 2026. The audio was not analysed to confirm it."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 378222,
+            "endMs": 569264
+          }
+        ]
+      },
+      {
+        "id": "cl-handel-air-006",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-handel-air-006",
+        "assertion": "In the first scoring every instrument name stands in brackets. The editor says brackets mark what stands literally in none of his sources, so the oboes doubling the first violins the first time are the editor's reading.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 40",
+            "uri": "https://digital.blb-karlsruhe.de/download/webcache/0/8373773"
+          },
+          {
+            "citation": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), Vorwort p. II",
+            "uri": "https://digital.blb-karlsruhe.de/download/webcache/0/8373731"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "from the music working notes (project-films, branch voyage-making-of-music: tools/voyage-music/README.md, SOURCES-AIR.md, LICENCE.md, 29 Oct 2026); Handel, Water Music, Air, HWV 348 no. 6, score video"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 40 [page_image_read] — “(Violino I. Tutti Oboe.)”, “(Violino II.)”, “(Viola.)”, “(Bassi.)”, all in brackets; in the second scoring only “(Tutti)” is bracketed <https://digital.blb-karlsruhe.de/download/webcache/0/8373773>"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), Vorwort p. II [page_image_read] — “Bei den vorgezeichneten Instrumenten ist das eingeklammert, was in keiner der Vorlagen wörtlich so steht.” <https://digital.blb-karlsruhe.de/download/webcache/0/8373731>"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Both read on 22 Nov 2026."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 188741
+          }
+        ]
+      },
+      {
+        "id": "cl-handel-air-007",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-handel-air-007",
+        "assertion": "The 1886 edition prints no tempo for the Air. This performance takes it at 46 quarter-notes a minute, which is our choice.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 40",
+            "uri": "https://digital.blb-karlsruhe.de/download/webcache/0/8373773"
+          },
+          {
+            "citation": "Our marker file, handel-hwv348-air-full-nowear.markers.json"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "from the music working notes (project-films, branch voyage-making-of-music: tools/voyage-music/README.md, SOURCES-AIR.md, LICENCE.md, 29 Oct 2026); Handel, Water Music, Air, HWV 348 no. 6, score video"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Händel-Gesellschaft edition, vol. 47 (ed. F. Chrysander, Leipzig 1886), p. 40 [page_image_read] — no tempo word above or below the heading “AIR. 3 fois.” <https://digital.blb-karlsruhe.de/download/webcache/0/8373773>"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Our marker file, handel-hwv348-air-full-nowear.markers.json [code_read] — tempo_quarter_bpm 46; one bar of four quarter-notes lasts 5.217 s"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Read on 22 Nov 2026. The working notes report that other prints call the movement Presto and that it is usually played Andante; neither was checked here."
+          }
+        ],
+        "where": [],
+        "whole": true
+      },
+      {
+        "id": "cl-handel-air-008",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-handel-air-008",
+        "assertion": "The sound is a computer performance of recorded instrument samples from VSCO 2 Community Edition (Versilian Studios), which is released under CC0. No players were recorded for it.",
+        "kind": "mechanism",
+        "position": "qualified",
+        "sources": [
+          {
+            "citation": "VSCO 2 Community Edition, LICENSE",
+            "uri": "https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE"
+          },
+          {
+            "citation": "Our render code, tools/voyage-music/render/perform.py"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "from the music working notes (project-films, branch voyage-making-of-music: tools/voyage-music/README.md, SOURCES-AIR.md, LICENCE.md, 29 Oct 2026); Handel, Water Music, Air, HWV 348 no. 6, score video"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "VSCO 2 Community Edition, LICENSE [full_text_checked] — the repository's LICENSE file is the CC0 1.0 Universal text <https://github.com/sgossner/VSCO-2-CE/blob/master/LICENSE>"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Our render code, tools/voyage-music/render/perform.py [code_read] — “Performance model + mix for the Handel excerpts (VSCO 2 CE samples, CC0)”"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "sourced",
+            "note": "The licence was read on 22 Nov 2026. That every instrument in the mix comes from this library rests on our own notes and code, which were not traced sample by sample."
+          }
+        ],
+        "where": [],
+        "whole": true
+      },
+      {
+        "id": "cl-handel-air-009",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-handel-air-009",
+        "assertion": "The library's record marks the scan of this volume as public domain (Public Domain Mark 1.0), and gives 1886 as the date of the edition.",
+        "kind": "existence",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Badische Landesbibliothek, METS record 8040348",
+            "uri": "https://digital.blb-karlsruhe.de/oai/?verb=GetRecord&metadataPrefix=mets&identifier=8040348"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "from the music working notes (project-films, branch voyage-making-of-music: tools/voyage-music/README.md, SOURCES-AIR.md, LICENCE.md, 29 Oct 2026); Handel, Water Music, Air, HWV 348 no. 6, score video"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Badische Landesbibliothek, METS record 8040348 [record_read] — accessCondition “PDM 1.0” (creativecommons.org/publicdomain/mark/1.0/); dateIssued 1886; title “Wassermusik. Feuerwerksmusik. Concerte und Doppelconcerte für großes Orchester” <https://digital.blb-karlsruhe.de/oai/?verb=GetRecord&metadataPrefix=mets&identifier=8040348>"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Record read on 22 Nov 2026."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 0,
+            "endMs": 378222
+          }
+        ]
+      },
+      {
+        "id": "cl-handel-air-010",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-handel-air-010",
+        "assertion": "Three bass notes in our reading of the page are doubtful and can be heard: bar 7 (A, possibly B), bar 16 (D, giving a deceptive cadence, where F would be the plain one) and bar 18 (a low C).",
+        "kind": "identification",
+        "position": "qualified",
+        "sources": [
+          {
+            "citation": "Our transcription, score/hwv348_air.py"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "from the music working notes (project-films, branch voyage-making-of-music: tools/voyage-music/README.md, SOURCES-AIR.md, LICENCE.md, 29 Oct 2026); Handel, Water Music, Air, HWV 348 no. 6, score video"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Our transcription, score/hwv348_air.py [code_read] — DOUBTS: “bar 7, Bassi: first eighth read A2 … B2 possible”; “bar 16, Bassi: half note on beat 3 read D3 (deceptive cadence …); F3 would be the plain cadence but the head sits on the D3 line”; “bar 18, Bassi: 2nd quarter read C2 … the engraving's ledger placement is slightly ambiguous”"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "sourced",
+            "note": "The doubts are our transcriber's own, recorded for the scoring with horns. They were not re-examined against the page in this check, and no other edition was compared."
+          }
+        ],
+        "where": [
+          {
+            "startMs": 220216,
+            "endMs": 225464
+          },
+          {
+            "startMs": 262213,
+            "endMs": 267463
+          },
+          {
+            "startMs": 309508,
+            "endMs": 314761
+          },
+          {
+            "startMs": 320027,
+            "endMs": 325282
+          },
+          {
+            "startMs": 362128,
+            "endMs": 367398
+          },
+          {
+            "startMs": 372660,
+            "endMs": 378222
+          },
+          {
+            "startMs": 409851,
+            "endMs": 415122
+          },
+          {
+            "startMs": 452065,
+            "endMs": 457344
+          },
+          {
+            "startMs": 499625,
+            "endMs": 504915
+          },
+          {
+            "startMs": 510206,
+            "endMs": 515498
+          },
+          {
+            "startMs": 552562,
+            "endMs": 557866
+          },
+          {
+            "startMs": 563166,
+            "endMs": 569264
+          }
+        ]
+      },
+      {
+        "id": "cl-handel-air-011",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-handel-air-011",
+        "assertion": "The worn sound is an effect we apply to our own clean performance. It softens the top, makes the pitch wander and sag, adds a dark reverb tail and narrows the stereo. No noise, hiss, crackle or dropouts are added, and no old recording is used.",
+        "kind": "mechanism",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Our wear code, tools/voyage-music/render/wear2.py"
+          },
+          {
+            "citation": "Our wear code, tools/voyage-music/render/rewear_v2.py"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "from the music working notes (project-films, branch voyage-making-of-music: tools/voyage-music/README.md, SOURCES-AIR.md, LICENCE.md, 29 Oct 2026); Handel, Water Music, Air, HWV 348 no. 6, score video"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Our wear code, tools/voyage-music/render/wear2.py [code_read] — “Musical wear only … softening, wow/flutter, pitch sag, reverb smear (+ linear stereo narrowing) … No noise layer, no bit-depth or sample-rate reduction, no stutters, no gaps.” The only random numbers set the phase and slow wander of the pitch wobble."
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Our wear code, tools/voyage-music/render/rewear_v2.py [code_read] — takes “an existing clean room mix”, applies wear2, fades 3 s, normalises to -20 LUFS"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Read in the code on 22 Nov 2026. The audio files were not analysed to confirm that nothing else is in them."
+          }
+        ],
+        "where": [],
+        "whole": true
+      },
+      {
+        "id": "cl-handel-air-012",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-handel-air-012",
+        "assertion": "Medium wear means: nothing above about 3.2 kHz or below 45 Hz, a slow pitch wobble of up to 15 cents with a faster flutter of 3 cents, a pitch sag that deepens from 4 to 28 cents flat across the track, a 6-second reverb tail mixed in at 32 per cent, and the stereo narrowed to 0.7.",
+        "kind": "mechanism",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Our wear code, tools/voyage-music/render/wear.py"
+          },
+          {
+            "citation": "Our wear code, tools/voyage-music/render/wear2.py"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "from the music working notes (project-films, branch voyage-making-of-music: tools/voyage-music/README.md, SOURCES-AIR.md, LICENCE.md, 29 Oct 2026); Handel, Water Music, Air, HWV 348 no. 6, score video"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Our wear code, tools/voyage-music/render/wear.py [code_read] — LEVELS['medium'] = lp 3200 (order 2), hp 45, wow 15, flutter 3.0, sag (-4, -28), smear 0.32, smear_s 6.0, width 0.7; wow about 0.45 Hz, flutter 6.3 Hz"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Our wear code, tools/voyage-music/render/wear2.py [code_read] — version 2 uses the same LEVELS, drops the saturation stage and plays flutter at 35 per cent above 1.2 kHz"
+          },
+          {
+            "at": "2026-11-22",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Settings read in the code on 22 Nov 2026. They are settings, not measurements of the finished file."
+          }
+        ],
+        "where": [],
+        "whole": true
+      }
+    ]
+  }
+}
