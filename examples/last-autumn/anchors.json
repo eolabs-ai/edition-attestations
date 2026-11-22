@@ -1,0 +1,1952 @@
+{
+ "_note": "Where the published file makes each claim. Made on 22 Nov 2026 by an AI model matching each claim against the narration lines and on-screen overlays of the final cut; not yet checked by a person against the video. Times are line-level (typically 5-20 s wide). Claims listed under notLocated were not found in the narration or overlays: they are probably research the film does not state, and a person must decide whether they belong in the record of this file.",
+ "method": "Timeline public/lastautumn/timeline-v7.json at origin/last-autumn-rough commit f9a2d50 (\"Cut v7 + 1080p master\", 4 Nov 2026) was matched to the published file by duration: 100519 frames at 24 fps = 4188.2917 s versus the published 4188.292 s (mismatch under 1 ms; the unversioned timeline.json has identical timings and differs only in some on-screen English wording). Each claim was matched by reading all 254 narration lines plus the quotation/chip/claim-card/device overlays and the cold-open module (coldopen/spec-A.json, narration clips c1-c4) against the claim's assertion and cited passages; overlay 'claim' keys were used where present. A range runs from the start of the first matching line (or its overlay, if that appears slightly earlier) to the end of the last matching line or overlay; separate ranges are given where the film returns to the point. Times are timeline times (line t and t+dur, overlay t0/t1), not measured from the published audio; cold-open ranges are the picture segments in spec-A.json because cold-open word times are not in the repository. 'none' means no line or overlay in the v7 cut states the claim (background research in the ledger).",
+ "timeline": {
+  "file": "public/lastautumn/timeline-v7.json",
+  "commit": "f9a2d507bd01f0111f325027d0f15f8819c4f90e",
+  "totalSeconds": 4188.2917,
+  "mismatchSeconds": 0.0003
+ },
+ "videoDurationMs": 4188292,
+ "claims": {
+  "cl-lastautumn-acharnians-comic-cause": [
+   {
+    "startMs": 2848600,
+    "endMs": 2920500
+   },
+   {
+    "startMs": 4055787,
+    "endMs": 4066312
+   }
+  ],
+  "cl-lastautumn-aegina-complaint": [
+   {
+    "startMs": 1798554,
+    "endMs": 1817500
+   },
+   {
+    "startMs": 2383200,
+    "endMs": 2397820
+   }
+  ],
+  "cl-lastautumn-aegina-expelled-431": [
+   {
+    "startMs": 2399820,
+    "endMs": 2414200
+   }
+  ],
+  "cl-lastautumn-aegina-subjected-457": [
+   {
+    "startMs": 2371675,
+    "endMs": 2382471
+   }
+  ],
+  "cl-lastautumn-aldine-1502-dedication-date": [
+   {
+    "startMs": 2747559,
+    "endMs": 2764700
+   }
+  ],
+  "cl-lastautumn-allison-atlantic-2015": [
+   {
+    "startMs": 3517643,
+    "endMs": 3529400
+   },
+   {
+    "startMs": 3753675,
+    "endMs": 3772100
+   }
+  ],
+  "cl-lastautumn-allison-four-cases-choices": [
+   {
+    "startMs": 3502959,
+    "endMs": 3529400
+   }
+  ],
+  "cl-lastautumn-allison-not-inevitable-in-his-words": [
+   {
+    "startMs": 3633473,
+    "endMs": 3644600
+   }
+  ],
+  "cl-lastautumn-allison-sasc-2015-not-fatalism": [
+   {
+    "startMs": 3772123,
+    "endMs": 3794638
+   }
+  ],
+  "cl-lastautumn-allison-usawc-2017-hyperbole": [
+   {
+    "startMs": 3358232,
+    "endMs": 3378980
+   }
+  ],
+  "cl-lastautumn-archidamus-urges-delay": [
+   {
+    "startMs": 1937904,
+    "endMs": 2043780
+   }
+  ],
+  "cl-lastautumn-athenaeus-love-of-aspasia": [
+   {
+    "startMs": 2948249,
+    "endMs": 2969900
+   }
+  ],
+  "cl-lastautumn-athenian-reserves-432": [
+   {
+    "startMs": 963774,
+    "endMs": 1007200
+   }
+  ],
+  "cl-lastautumn-athens-answer-arbitration": [
+   {
+    "startMs": 2523644,
+    "endMs": 2536185
+   }
+  ],
+  "cl-lastautumn-belfer-method-16-12": [
+   {
+    "startMs": 3486160,
+    "endMs": 3503000
+   }
+  ],
+  "cl-lastautumn-bronze-athena-spear-from-sea": [
+   {
+    "startMs": 1020229,
+    "endMs": 1080162
+   }
+  ],
+  "cl-lastautumn-corcyra-alliance": [
+   {
+    "startMs": 1473094,
+    "endMs": 1503700
+   },
+   {
+    "startMs": 3659498,
+    "endMs": 3679700
+   }
+  ],
+  "cl-lastautumn-corcyra-debate-alliance-logic": [
+   {
+    "startMs": 1383900,
+    "endMs": 1443200
+   },
+   {
+    "startMs": 1456700,
+    "endMs": 1471094
+   },
+   {
+    "startMs": 3659498,
+    "endMs": 3677979
+   }
+  ],
+  "cl-lastautumn-corcyra-sequence-decisions": [
+   {
+    "startMs": 1473094,
+    "endMs": 1592954
+   },
+   {
+    "startMs": 1635346,
+    "endMs": 1651513
+   }
+  ],
+  "cl-lastautumn-corcyra-two-assemblies": [
+   {
+    "startMs": 1371140,
+    "endMs": 1384200
+   },
+   {
+    "startMs": 1473094,
+    "endMs": 1489300
+   }
+  ],
+  "cl-lastautumn-corinthians-portrait-of-athenians": [
+   {
+    "startMs": 1843800,
+    "endMs": 1899800
+   }
+  ],
+  "cl-lastautumn-diodorus-ephorus-pericles-accounts": [
+   {
+    "startMs": 2986331,
+    "endMs": 3007600
+   }
+  ],
+  "cl-lastautumn-diodorus-phidias-anaxagoras": [
+   {
+    "startMs": 2986331,
+    "endMs": 3007600
+   }
+  ],
+  "cl-lastautumn-dockyard-war-scene": [
+   {
+    "startMs": 1221717,
+    "endMs": 1241600
+   }
+  ],
+  "cl-lastautumn-embassies-pretext": [
+   {
+    "startMs": 2293155,
+    "endMs": 2315849
+   },
+   {
+    "startMs": 2617556,
+    "endMs": 2634979
+   }
+  ],
+  "cl-lastautumn-fear-voiced-in-speeches": [
+   {
+    "startMs": 1383900,
+    "endMs": 1404300
+   },
+   {
+    "startMs": 1899819,
+    "endMs": 1923900
+   }
+  ],
+  "cl-lastautumn-first-printings-valla-aldus": [
+   {
+    "startMs": 2747559,
+    "endMs": 2764700
+   }
+  ],
+  "cl-lastautumn-fleet-300-triremes": [
+   {
+    "startMs": 972758,
+    "endMs": 986600
+   }
+  ],
+  "cl-lastautumn-hobbes-1629-and-verse-life": [
+   {
+    "startMs": 3103581,
+    "endMs": 3110840
+   }
+  ],
+  "cl-lastautumn-kantharos-name-meanings": [
+   {
+    "startMs": 111030,
+    "endMs": 126729
+   }
+  ],
+  "cl-lastautumn-kantharos-named": [
+   {
+    "startMs": 111030,
+    "endMs": 126729
+   }
+  ],
+  "cl-lastautumn-kolias-wrecks": [
+   {
+    "startMs": 1683090,
+    "endMs": 1700900
+   }
+  ],
+  "cl-lastautumn-laurion-ravaged-430": [
+   {
+    "startMs": 3085955,
+    "endMs": 3103600
+   }
+  ],
+  "cl-lastautumn-laurion-silver-fleet-athpol": [
+   {
+    "startMs": 1274939,
+    "endMs": 1283800
+   }
+  ],
+  "cl-lastautumn-laurion-silver-fleet-hdt": [
+   {
+    "startMs": 1253046,
+    "endMs": 1302193
+   }
+  ],
+  "cl-lastautumn-lebow-tompkins-claptrap": [
+   {
+    "startMs": 3555944,
+    "endMs": 3615372
+   }
+  ],
+  "cl-lastautumn-long-walls": [
+   {
+    "startMs": 815300,
+    "endMs": 826400
+   }
+  ],
+  "cl-lastautumn-manuscripts-and-first-edition": [
+   {
+    "startMs": 2732965,
+    "endMs": 2764700
+   }
+  ],
+  "cl-lastautumn-megara-earlier-suspicion": [
+   {
+    "startMs": 1443242,
+    "endMs": 1454700
+   }
+  ],
+  "cl-lastautumn-megarian-complaint": [
+   {
+    "startMs": 1817525,
+    "endMs": 1833900
+   },
+   {
+    "startMs": 2414200,
+    "endMs": 2428898
+   }
+  ],
+  "cl-lastautumn-megarian-decree-ultimatum": [
+   {
+    "startMs": 2414200,
+    "endMs": 2443300
+   }
+  ],
+  "cl-lastautumn-meton-cycle-not-civic-reform": [
+   {
+    "startMs": 534334,
+    "endMs": 577071
+   }
+  ],
+  "cl-lastautumn-no-heralds-yet": [
+   {
+    "startMs": 2538185,
+    "endMs": 2558262
+   }
+  ],
+  "cl-lastautumn-parthenos-gold-removable": [
+   {
+    "startMs": 986630,
+    "endMs": 1007200
+   }
+  ],
+  "cl-lastautumn-peace-phidias-cause": [
+   {
+    "startMs": 2969879,
+    "endMs": 2986300
+   }
+  ],
+  "cl-lastautumn-pericles-no-trifle": [
+   {
+    "startMs": 2443796,
+    "endMs": 2461300
+   }
+  ],
+  "cl-lastautumn-pericles-war-is-necessary-1-144-3": [
+   {
+    "startMs": 2461342,
+    "endMs": 2491760
+   }
+  ],
+  "cl-lastautumn-phaleron-old-harbour": [
+   {
+    "startMs": 1322593,
+    "endMs": 1326844
+   }
+  ],
+  "cl-lastautumn-piraeus-themistocles-walls": [
+   {
+    "startMs": 753787,
+    "endMs": 780200
+   }
+  ],
+  "cl-lastautumn-piraeus-walls-today-kononian": [
+   {
+    "startMs": 826395,
+    "endMs": 849382
+   }
+  ],
+  "cl-lastautumn-plutarch-phidias-worst-cause": [
+   {
+    "startMs": 3007870,
+    "endMs": 3046500
+   }
+  ],
+  "cl-lastautumn-plutarch-reports-acharnians-as-megarian-defence": [
+   {
+    "startMs": 2921718,
+    "endMs": 2946249
+   }
+  ],
+  "cl-lastautumn-potidaea-siege": [
+   {
+    "startMs": 1596954,
+    "endMs": 1635300
+   }
+  ],
+  "cl-lastautumn-promachos-name-not-in-sources": [
+   {
+    "startMs": 1104800,
+    "endMs": 1129500
+   }
+  ],
+  "cl-lastautumn-rood-bmcr-2007-feetham": [
+   {
+    "startMs": 3221391,
+    "endMs": 3257000
+   }
+  ],
+  "cl-lastautumn-rood-guardian-2026": [
+   {
+    "startMs": 3233840,
+    "endMs": 3257000
+   },
+   {
+    "startMs": 3274972,
+    "endMs": 3286420
+   }
+  ],
+  "cl-lastautumn-self-fulfilling-nye": [
+   {
+    "startMs": 3679700,
+    "endMs": 3718680
+   }
+  ],
+  "cl-lastautumn-self-fulfilling-others": [
+   {
+    "startMs": 3736300,
+    "endMs": 3753700
+   },
+   {
+    "startMs": 3825568,
+    "endMs": 3841654
+   }
+  ],
+  "cl-lastautumn-sounion-fortified-413": [
+   {
+    "startMs": 3943421,
+    "endMs": 3956488
+   }
+  ],
+  "cl-lastautumn-sounion-homer": [
+   {
+    "startMs": 3885759,
+    "endMs": 3897100
+   }
+  ],
+  "cl-lastautumn-sounion-in-432-no-fort-attested": [
+   {
+    "startMs": 3943421,
+    "endMs": 3956488
+   }
+  ],
+  "cl-lastautumn-sounion-pausanias-explanations-barletta": [
+   {
+    "startMs": 3912474,
+    "endMs": 3943400
+   }
+  ],
+  "cl-lastautumn-sounion-temple-identity": [
+   {
+    "startMs": 3897051,
+    "endMs": 3943400
+   }
+  ],
+  "cl-lastautumn-sparta-objected-to-walls": [
+   {
+    "startMs": 780230,
+    "endMs": 811579
+   }
+  ],
+  "cl-lastautumn-spartan-vote-14th-year": [
+   {
+    "startMs": 1537591,
+    "endMs": 1546294
+   },
+   {
+    "startMs": 2108000,
+    "endMs": 2122300
+   }
+  ],
+  "cl-lastautumn-spartans-feared-power": [
+   {
+    "startMs": 2139288,
+    "endMs": 2167995
+   }
+  ],
+  "cl-lastautumn-spartans-slow-unless-compelled": [
+   {
+    "startMs": 2170700,
+    "endMs": 2220267
+   },
+   {
+    "startMs": 2675848,
+    "endMs": 2689365
+   }
+  ],
+  "cl-lastautumn-speeches-method-1-22": [
+   {
+    "startMs": 292600,
+    "endMs": 325030
+   },
+   {
+    "startMs": 340036,
+    "endMs": 366400
+   },
+   {
+    "startMs": 1833600,
+    "endMs": 1843800
+   },
+   {
+    "startMs": 2473149,
+    "endMs": 2491760
+   }
+  ],
+  "cl-lastautumn-stated-grievances-written-first": [
+   {
+    "startMs": 389533,
+    "endMs": 398992
+   },
+   {
+    "startMs": 2343249,
+    "endMs": 2365600
+   }
+  ],
+  "cl-lastautumn-sthenelaidas-vote-for-war": [
+   {
+    "startMs": 2063392,
+    "endMs": 2122300
+   }
+  ],
+  "cl-lastautumn-sutton-2025-ambiguous-trap": [
+   {
+    "startMs": 2636979,
+    "endMs": 2660900
+   },
+   {
+    "startMs": 3721680,
+    "endMs": 3736600
+   }
+  ],
+  "cl-lastautumn-text-of-1-23-6-stable": [
+   {
+    "startMs": 2764729,
+    "endMs": 2810690
+   }
+  ],
+  "cl-lastautumn-themistocles-bones-hedge": [
+   {
+    "startMs": 852382,
+    "endMs": 915300
+   }
+  ],
+  "cl-lastautumn-thucydides-amphipolis-exile": [
+   {
+    "startMs": 234225,
+    "endMs": 278700
+   }
+  ],
+  "cl-lastautumn-thucydides-began-at-outbreak": [
+   {
+    "startMs": 197791,
+    "endMs": 209500
+   }
+  ],
+  "cl-lastautumn-thucydides-plague": [
+   {
+    "startMs": 209525,
+    "endMs": 232225
+   }
+  ],
+  "cl-lastautumn-thucydides-silent-on-personal-motives": [
+   {
+    "startMs": 3046500,
+    "endMs": 3055700
+   }
+  ],
+  "cl-lastautumn-trap-definition-allison": [
+   {
+    "startMs": 35100,
+    "endMs": 46080
+   },
+   {
+    "startMs": 3467617,
+    "endMs": 3486200
+   }
+  ],
+  "cl-lastautumn-trap-phrase-before-2012": [
+   {
+    "startMs": 1129503,
+    "endMs": 1147041
+   },
+   {
+    "startMs": 3338725,
+    "endMs": 3344716
+   }
+  ],
+  "cl-lastautumn-truest-cause": [
+   {
+    "startMs": 0,
+    "endMs": 6500
+   },
+   {
+    "startMs": 389533,
+    "endMs": 443744
+   },
+   {
+    "startMs": 2593000,
+    "endMs": 2714595
+   },
+   {
+    "startMs": 3112840,
+    "endMs": 3219391
+   },
+   {
+    "startMs": 3966488,
+    "endMs": 4002747
+   },
+   {
+    "startMs": 4016760,
+    "endMs": 4025766
+   }
+  ],
+  "cl-lastautumn-where-late-october-432-falls": [
+   {
+    "startMs": 1763100,
+    "endMs": 1786800
+   }
+  ],
+  "cl-lastautumn-xi-2026-beijing-question": [
+   {
+    "startMs": 6500,
+    "endMs": 18000
+   },
+   {
+    "startMs": 25500,
+    "endMs": 35100
+   }
+  ],
+  "cl-lastautumn-xi-2026-washington": [
+   {
+    "startMs": 18000,
+    "endMs": 35100
+   },
+   {
+    "startMs": 3807667,
+    "endMs": 3825600
+   }
+  ],
+  "cl-lastautumn-xi-earlier-uses": [
+   {
+    "startMs": 3736300,
+    "endMs": 3753700
+   },
+   {
+    "startMs": 3807667,
+    "endMs": 3825600
+   }
+  ],
+  "cl-lastautumn-xi-seattle-2015": [
+   {
+    "startMs": 3736300,
+    "endMs": 3753700
+   },
+   {
+    "startMs": 3807667,
+    "endMs": 3825600
+   }
+  ],
+  "cl-lastautumn-zoster-persian-panic": [
+   {
+    "startMs": 1733904,
+    "endMs": 1749876
+   }
+  ]
+ },
+ "notLocated": [
+  "cl-lastautumn-acharnians-not-our-city",
+  "cl-lastautumn-acharnians-resembles-herodotus-abductions",
+  "cl-lastautumn-aegina-eyesore",
+  "cl-lastautumn-aegina-medized-pretext",
+  "cl-lastautumn-aegina-old-enmity",
+  "cl-lastautumn-allison-sfrc-2017-wrong-on-evidence",
+  "cl-lastautumn-anaphlystos-forts",
+  "cl-lastautumn-anaxagoras-trial-accounts-differ",
+  "cl-lastautumn-aphaia",
+  "cl-lastautumn-athens-navy-before-themistocles",
+  "cl-lastautumn-baucus-sfrc-2017",
+  "cl-lastautumn-coast-demes-strabo",
+  "cl-lastautumn-delphi-oracle-hedged",
+  "cl-lastautumn-diodorus-quotes-peace-variant",
+  "cl-lastautumn-halimous-thesmophorion",
+  "cl-lastautumn-harris-hasc-2018",
+  "cl-lastautumn-hks-story-2026",
+  "cl-lastautumn-king-locklear-2015",
+  "cl-lastautumn-laurion-earliest",
+  "cl-lastautumn-league-vote-less-than-a-year",
+  "cl-lastautumn-marathon-round-sounion",
+  "cl-lastautumn-marshall-princeton-1947",
+  "cl-lastautumn-marshall-swearing-in-1947",
+  "cl-lastautumn-plataea-dark-night",
+  "cl-lastautumn-plutarch-aspasia-anaxagoras-trials",
+  "cl-lastautumn-plutarch-origin-unknowable",
+  "cl-lastautumn-plutarch-paraphrases-thucydides-grievances",
+  "cl-lastautumn-plutarch-pericles-private-grudge",
+  "cl-lastautumn-sounion-persian-trireme",
+  "cl-lastautumn-sounion-poseidon-cult",
+  "cl-lastautumn-thornberry-reads-allison-2018",
+  "cl-lastautumn-war-start-plataea",
+  "cl-lastautumn-xi-rose-garden-2015-not-trap"
+ ],
+ "detail": {
+  "cl-lastautumn-acharnians-comic-cause": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n10.02",
+     "excerpt": "The first is a joke. In four twenty-five, six years into the war, Aristophanes put"
+    },
+    {
+     "beat": "n10.03",
+     "excerpt": "Then some drunken young Athenians went to Megara and stole a prostitute called Simaitha. In"
+    },
+    {
+     "beat": "n10.04",
+     "excerpt": "\"And from there\", he says, \"the beginning of the war broke out over all the"
+    },
+    {
+     "beat": "n10.05",
+     "excerpt": "Pericles the Olympian, he goes on, thundered and lightened, and made laws written like drinking"
+    },
+    {
+     "beat": "n10.06",
+     "excerpt": "It is a comedy, a parody, played to a theater full of Athenians at war."
+    },
+    {
+     "beat": "nC.11",
+     "excerpt": "And the personal stories: a stolen woman, a sculptor's disgrace, unpaid accounts. Jokes first, history"
+    }
+   ]
+  },
+  "cl-lastautumn-aegina-complaint": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n7.07",
+     "excerpt": "Out there in the haze is Aegina. Its people did not dare send envoys openly,"
+    },
+    {
+     "beat": "n8.05",
+     "excerpt": "In four thirty-two, the Aeginetans complained, in secret, that they were not independent, as the"
+    }
+   ]
+  },
+  "cl-lastautumn-aegina-expelled-431": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n8.06",
+     "excerpt": "The next summer, after our day, Athens would remove the Aeginetans from their island, men,"
+    }
+   ]
+  },
+  "cl-lastautumn-aegina-subjected-457": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n8.04",
+     "excerpt": "Aegina, the island in the haze. In about four fifty-seven, Athens had forced it to"
+    }
+   ]
+  },
+  "cl-lastautumn-aldine-1502-dedication-date": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n9.10",
+     "excerpt": "Thucydides was printed first in Latin, in Lorenzo Valla's translation, at Treviso around fourteen eighty-three."
+    }
+   ]
+  },
+  "cl-lastautumn-allison-atlantic-2015": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n11b.06",
+     "excerpt": "And in twenty fifteen: \"War, however, is not inevitable. Four of the sixteen cases in"
+    },
+    {
+     "beat": "n11b.21",
+     "excerpt": "Now Allison's side, in his own words. In twenty fifteen he wrote that, judging by"
+    }
+   ]
+  },
+  "cl-lastautumn-allison-four-cases-choices": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n11b.05",
+     "excerpt": "And Allison is clear that this is not fate. \"To recognise powerful structural factors\", he"
+    },
+    {
+     "beat": "n11b.06",
+     "excerpt": "And in twenty fifteen: \"War, however, is not inevitable. Four of the sixteen cases in"
+    }
+   ]
+  },
+  "cl-lastautumn-allison-not-inevitable-in-his-words": {
+   "confidence": "medium",
+   "evidence": [
+    {
+     "beat": "n11b.13",
+     "excerpt": "Allison's project answered its critics in twenty seventeen. Its first point: the Trap does not"
+    }
+   ]
+  },
+  "cl-lastautumn-allison-sasc-2015-not-fatalism": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n11b.22",
+     "excerpt": "Testifying to the Senate in twenty fifteen, he put it this way."
+    }
+   ]
+  },
+  "cl-lastautumn-allison-usawc-2017-hyperbole": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n11a.19",
+     "excerpt": "In twenty seventeen, at the U.S. Army War College, Allison spoke about that word himself."
+    }
+   ]
+  },
+  "cl-lastautumn-archidamus-urges-delay": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n7.17",
+     "excerpt": "Then a Spartan king came forward: Archidamus. Thucydides introduces him as a man reputed to"
+    },
+    {
+     "beat": "n7.18",
+     "excerpt": "He began with experience. I have been through many wars already, Spartans, and so have"
+    },
+    {
+     "beat": "n7.19",
+     "excerpt": "Then he described the enemy. Athens was rich. It had a navy. It had allies."
+    },
+    {
+     "beat": "n7.20",
+     "excerpt": "The obvious plan was to march into Attica and lay waste the farms: fields like"
+    },
+    {
+     "beat": "n7.21",
+     "excerpt": "His advice was not to give in. It was to wait. Don't take up arms"
+    },
+    {
+     "beat": "n7.22",
+     "excerpt": "And use the treaty. The Athenians, he said, are ready to submit to arbitration, and"
+    },
+    {
+     "beat": "n7.23",
+     "excerpt": "This, he said, would be the best decision, and the most frightening to their enemies."
+    }
+   ]
+  },
+  "cl-lastautumn-athenaeus-love-of-aspasia": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n10.09",
+     "excerpt": "Then Athenaeus, around AD two hundred, quotes the lines again. Now it is Aristophanes \"saying\""
+    }
+   ]
+  },
+  "cl-lastautumn-athenian-reserves-432": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n4.02",
+     "excerpt": "Months after our voyage, as the war began, Thucydides reports Pericles reminding the Athenians what"
+    },
+    {
+     "beat": "n4.03",
+     "excerpt": "Six thousand talents of coined silver, still on the Acropolis. Six hundred talents a year"
+    },
+    {
+     "beat": "n4.04",
+     "excerpt": "And in the last resort, there was the goddess herself. The gold on the great"
+    }
+   ]
+  },
+  "cl-lastautumn-athens-answer-arbitration": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n8.14",
+     "excerpt": "Athens answered that it would do nothing on command, but was ready to settle every"
+    }
+   ]
+  },
+  "cl-lastautumn-belfer-method-16-12": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n11b.04",
+     "excerpt": "His project counts sixteen cases since fifteen hundred, and twelve that ended in war. That"
+    }
+   ]
+  },
+  "cl-lastautumn-bronze-athena-spear-from-sea": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n4.06",
+     "excerpt": "Out on the rock stood another Athena, a great bronze one, made by Phidias from"
+    },
+    {
+     "beat": "n4.07",
+     "excerpt": "On our first voyage cards, we wrote that her spear-point glinted from the sea, and"
+    },
+    {
+     "beat": "n4.08",
+     "excerpt": "Then we read the Greek again. Pausanias says the point of her spear, and the"
+    },
+    {
+     "beat": "n4.09",
+     "excerpt": "Sailing in: on the way to Athens, not seen from the cape. And our ship"
+    },
+    {
+     "beat": "n4.10",
+     "excerpt": "One small change of wording. \"To those sailing in from Sounion\" became \"from Sounion\". It"
+    }
+   ]
+  },
+  "cl-lastautumn-corcyra-alliance": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n6.12",
+     "excerpt": "What did Athens do? Not the boldest thing, and not nothing. It made a defensive"
+    },
+    {
+     "beat": "n6.13",
+     "excerpt": "Thucydides gives the Athenians' reasons. The war with the Peloponnesians seemed bound to come anyway."
+    },
+    {
+     "beat": "n11b.15",
+     "excerpt": "Thucydides reports a belief. In four thirty-three, the Athenians made their alliance with Corcyra because"
+    }
+   ]
+  },
+  "cl-lastautumn-corcyra-debate-alliance-logic": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n6.06",
+     "excerpt": "The Corcyraeans spoke first. Their argument was simple: the war is coming, whatever you do."
+    },
+    {
+     "beat": "n6.07",
+     "excerpt": "There are three navies worth counting among the Greeks: yours, ours, and the Corinthians'."
+    },
+    {
+     "beat": "n6.08",
+     "excerpt": "Notice what they are doing. They are using fear of the future to win an"
+    },
+    {
+     "beat": "n6.09",
+     "excerpt": "Then the Corinthians answered. The war they are frightening you with, they said, still lies"
+    },
+    {
+     "beat": "n6.11",
+     "excerpt": "So one side says: war is certain. The other says: war is not yet decided."
+    },
+    {
+     "beat": "n11b.15",
+     "excerpt": "Thucydides reports a belief. In four thirty-three, the Athenians made their alliance with Corcyra because"
+    }
+   ]
+  },
+  "cl-lastautumn-corcyra-sequence-decisions": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n6.12",
+     "excerpt": "What did Athens do? Not the boldest thing, and not nothing. It made a defensive"
+    },
+    {
+     "beat": "n6.13",
+     "excerpt": "Thucydides gives the Athenians' reasons. The war with the Peloponnesians seemed bound to come anyway."
+    },
+    {
+     "beat": "n6.14",
+     "excerpt": "Notice that. The Athenians themselves expected war. And that expectation shaped their choice. Did their"
+    },
+    {
+     "beat": "n6.15",
+     "excerpt": "They sent ten ships, with careful orders. Do not fight the Corinthians unless they sail"
+    },
+    {
+     "beat": "n6.16",
+     "excerpt": "Which treaty? A peace between Athens and Sparta, made fourteen years before the war began,"
+    },
+    {
+     "beat": "n6.17",
+     "excerpt": "Athens later sent twenty more ships. Then, in a battle at sea off the islands"
+    },
+    {
+     "beat": "n6.18",
+     "excerpt": "When the rout became plain, and the Corinthians pressed on, everyone set to work. No"
+    },
+    {
+     "beat": "n6.19",
+     "excerpt": "This point of necessity. The same family of words as in the famous sentence. Here"
+    },
+    {
+     "beat": "n6.23",
+     "excerpt": "So here is the first decision under pressure. Athens chose a middle way: an alliance"
+    }
+   ]
+  },
+  "cl-lastautumn-corcyra-two-assemblies": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n6.05",
+     "excerpt": "The Athenian assembly heard both sides, and met twice. At the first meeting it leaned"
+    },
+    {
+     "beat": "n6.12",
+     "excerpt": "What did Athens do? Not the boldest thing, and not nothing. It made a defensive"
+    }
+   ]
+  },
+  "cl-lastautumn-corinthians-portrait-of-athenians": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n7.10",
+     "excerpt": "The Corinthians described the Athenians to the Spartans. They are innovators, they said. Quick to"
+    },
+    {
+     "beat": "n7.11",
+     "excerpt": "They are daring beyond their strength. They take risks beyond their judgment. And in danger,"
+    },
+    {
+     "beat": "n7.12",
+     "excerpt": "Then the line that sums it up. If anyone said the Athenians were born neither"
+    },
+    {
+     "beat": "n7.13",
+     "excerpt": "And to the Spartans: with such a city ranged against you, you keep delaying."
+    }
+   ]
+  },
+  "cl-lastautumn-diodorus-ephorus-pericles-accounts": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n10.11",
+     "excerpt": "Nearly four centuries later, Diodorus, following the older historian Ephorus, tells a story like it"
+    }
+   ]
+  },
+  "cl-lastautumn-diodorus-phidias-anaxagoras": {
+   "confidence": "medium",
+   "evidence": [
+    {
+     "beat": "n10.11",
+     "excerpt": "Nearly four centuries later, Diodorus, following the older historian Ephorus, tells a story like it"
+    }
+   ]
+  },
+  "cl-lastautumn-dockyard-war-scene": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n5.05",
+     "excerpt": "A comedy of four twenty-five imagines this dockyard getting ready for war: three hundred ships"
+    }
+   ]
+  },
+  "cl-lastautumn-embassies-pretext": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n7.41",
+     "excerpt": "And in the meantime they sent envoys to Athens with complaints. Thucydides gives the purpose."
+    },
+    {
+     "beat": "n7.42",
+     "excerpt": "Pretext. In Greek it is the same word he used for the truest cause. We"
+    },
+    {
+     "beat": "n9.03",
+     "excerpt": "The second is the phrase \"the truest cause\". The Greek word for cause here can"
+    }
+   ]
+  },
+  "cl-lastautumn-fear-voiced-in-speeches": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n6.06",
+     "excerpt": "The Corcyraeans spoke first. Their argument was simple: the war is coming, whatever you do."
+    },
+    {
+     "beat": "n7.14",
+     "excerpt": "They warned that Sparta was letting Athenian power grow until it had doubled."
+    },
+    {
+     "beat": "n7.15",
+     "excerpt": "And Athenians spoke at Sparta too. Their own empire, they said, had been compelled: chiefly"
+    }
+   ]
+  },
+  "cl-lastautumn-first-printings-valla-aldus": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n9.10",
+     "excerpt": "Thucydides was printed first in Latin, in Lorenzo Valla's translation, at Treviso around fourteen eighty-three."
+    }
+   ]
+  },
+  "cl-lastautumn-fleet-300-triremes": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n4.03",
+     "excerpt": "Six thousand talents of coined silver, still on the Acropolis. Six hundred talents a year"
+    }
+   ]
+  },
+  "cl-lastautumn-hobbes-1629-and-verse-life": {
+   "confidence": "medium",
+   "evidence": [
+    {
+     "beat": "n11a.02",
+     "excerpt": "In sixteen twenty-nine, Thomas Hobbes published a translation of Thucydides, made straight from the Greek."
+    }
+   ]
+  },
+  "cl-lastautumn-kantharos-name-meanings": {
+   "confidence": "medium",
+   "evidence": [
+    {
+     "beat": "n1.01",
+     "excerpt": "It is still dark. A merchant ship lies moored in the main harbor of the"
+    }
+   ]
+  },
+  "cl-lastautumn-kantharos-named": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n1.01",
+     "excerpt": "It is still dark. A merchant ship lies moored in the main harbor of the"
+    }
+   ]
+  },
+  "cl-lastautumn-kolias-wrecks": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n6.26",
+     "excerpt": "Cape Kolias. After the battle of Salamis, Herodotus says, the west wind carried Persian wrecks"
+    }
+   ]
+  },
+  "cl-lastautumn-laurion-ravaged-430": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n11a.01",
+     "excerpt": "Behind these hills lies Laurion, where the silver came from. In two summers, a Spartan"
+    }
+   ]
+  },
+  "cl-lastautumn-laurion-silver-fleet-athpol": {
+   "confidence": "medium",
+   "evidence": [
+    {
+     "beat": "n5.08",
+     "excerpt": "A later Athenian account says a hundred ships, not two hundred. The sources disagree, so"
+    }
+   ]
+  },
+  "cl-lastautumn-laurion-silver-fleet-hdt": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n5.07",
+     "excerpt": "Herodotus tells how, years before the battle of Salamis, money from the mines at Laurion"
+    },
+    {
+     "beat": "n5.08",
+     "excerpt": "A later Athenian account says a hundred ships, not two hundred. The sources disagree, so"
+    },
+    {
+     "beat": "n5.09",
+     "excerpt": "Herodotus adds a judgment. That war against Aegina, he says, saved Greece, by forcing the"
+    },
+    {
+     "beat": "n5.10",
+     "excerpt": "Forcing. Herodotus uses the same verb Thucydides will use for the Spartans."
+    }
+   ]
+  },
+  "cl-lastautumn-lebow-tompkins-claptrap": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n11b.10",
+     "excerpt": "In twenty sixteen, Richard Ned Lebow and Daniel Tompkins called it a dubious nineteenth-century translation."
+    },
+    {
+     "beat": "n11b.11",
+     "excerpt": "Their philological objection is serious: they read the verb as pressure on a willed choice,"
+    }
+   ]
+  },
+  "cl-lastautumn-long-walls": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n3.07",
+     "excerpt": "Later, in the four-fifties, Athens joined the city to the sea with Long Walls: one"
+    }
+   ]
+  },
+  "cl-lastautumn-manuscripts-and-first-edition": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n9.09",
+     "excerpt": "Most of his text survives in manuscripts copied by hand from about the tenth century"
+    },
+    {
+     "beat": "n9.10",
+     "excerpt": "Thucydides was printed first in Latin, in Lorenzo Valla's translation, at Treviso around fourteen eighty-three."
+    }
+   ]
+  },
+  "cl-lastautumn-megara-earlier-suspicion": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n6.10",
+     "excerpt": "They also asked the Athenians to set aside a suspicion that already existed, over the"
+    }
+   ]
+  },
+  "cl-lastautumn-megarian-complaint": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n7.08",
+     "excerpt": "And the Megarians complained that they were shut out of the harbors of the Athenian"
+    },
+    {
+     "beat": "n8.07",
+     "excerpt": "Megara. Shut out of the harbors of the Athenian empire, and the market of Attica."
+    }
+   ]
+  },
+  "cl-lastautumn-megarian-decree-ultimatum": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n8.07",
+     "excerpt": "Megara. Shut out of the harbors of the Athenian empire, and the market of Attica."
+    },
+    {
+     "beat": "n8.08",
+     "excerpt": "Athens refused. It accused the Megarians of farming sacred land, and unmarked land on the"
+    }
+   ]
+  },
+  "cl-lastautumn-meton-cycle-not-civic-reform": {
+   "confidence": "medium",
+   "evidence": [
+    {
+     "beat": "n2.07",
+     "excerpt": "Second, a possibility from the city's own calendar. Two ancient writers give us a fixed"
+    },
+    {
+     "beat": "n2.08",
+     "excerpt": "Suppose that the date given for Meton's astronomical cycle also reflects the city's official calendar,"
+    }
+   ]
+  },
+  "cl-lastautumn-no-heralds-yet": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n8.15",
+     "excerpt": "And through all of this, Thucydides notes, people still went back and forth between the"
+    }
+   ]
+  },
+  "cl-lastautumn-parthenos-gold-removable": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n4.04",
+     "excerpt": "And in the last resort, there was the goddess herself. The gold on the great"
+    }
+   ]
+  },
+  "cl-lastautumn-peace-phidias-cause": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n10.10",
+     "excerpt": "In another comedy, of four twenty-one, a god blames the war on the sculptor Phidias'"
+    }
+   ]
+  },
+  "cl-lastautumn-pericles-no-trifle": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n8.09",
+     "excerpt": "And Pericles told the Athenians not to think they would be going to war over"
+    }
+   ]
+  },
+  "cl-lastautumn-pericles-war-is-necessary-1-144-3": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n8.10",
+     "excerpt": "And near the end of that speech, in Thucydides' version, Pericles says it outright: \"You"
+    },
+    {
+     "beat": "n8.11",
+     "excerpt": "Pericles calls war a necessity. But in the very next words, he speaks of accepting"
+    }
+   ]
+  },
+  "cl-lastautumn-phaleron-old-harbour": {
+   "confidence": "medium",
+   "evidence": [
+    {
+     "beat": "n6.01",
+     "excerpt": "We are crossing the bay of Phaleron, Athens' old harbor."
+    }
+   ]
+  },
+  "cl-lastautumn-piraeus-themistocles-walls": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n3.03",
+     "excerpt": "It was Themistocles who persuaded the Athenians to build their harbor here. He thought this"
+    },
+    {
+     "beat": "n3.04",
+     "excerpt": "He had the Piraeus walled, so thick that two wagons, passing each other, brought up"
+    }
+   ]
+  },
+  "cl-lastautumn-piraeus-walls-today-kononian": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n3.08",
+     "excerpt": "What is left today? Along the shore of the Piraeus peninsula, stretches of ancient wall"
+    }
+   ]
+  },
+  "cl-lastautumn-plutarch-phidias-worst-cause": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n10.12",
+     "excerpt": "Plutarch tells the same kind of story, but he puts the doubt back. He calls"
+    },
+    {
+     "beat": "n10.13",
+     "excerpt": "Plutarch did what we had to do with our date. Where Diodorus had told the"
+    }
+   ]
+  },
+  "cl-lastautumn-plutarch-reports-acharnians-as-megarian-defence": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n10.07",
+     "excerpt": "Five centuries later, Plutarch quotes the same lines. But look at how he frames them."
+    },
+    {
+     "beat": "n10.08",
+     "excerpt": "An excuse, quoted as an excuse."
+    }
+   ]
+  },
+  "cl-lastautumn-potidaea-siege": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n6.20",
+     "excerpt": "Then came Potidaea, a town in the north. It was a colony of Corinth, but"
+    },
+    {
+     "beat": "n6.21",
+     "excerpt": "Athens, suspecting Corinth, ordered Potidaea to pull down a wall and hand over hostages. Potidaea"
+    },
+    {
+     "beat": "n6.22",
+     "excerpt": "Even so, Thucydides says, war had not yet broken out. There was still a truce,"
+    }
+   ]
+  },
+  "cl-lastautumn-promachos-name-not-in-sources": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n4.12",
+     "excerpt": "We had also called her Athena Promachos, the name she usually goes by. Neither classical"
+    },
+    {
+     "beat": "n4.13",
+     "excerpt": "Demosthenes calls her simply \"the great bronze Athena\", a prize of valor from the war"
+    }
+   ]
+  },
+  "cl-lastautumn-rood-bmcr-2007-feetham": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n11a.10",
+     "excerpt": "That edition credits a revision of Crawley's translation, made in nineteen-oh-three by Richard Feetham, a"
+    },
+    {
+     "beat": "n11a.11",
+     "excerpt": "The Oxford classicist Tim Rood pointed this out in two thousand and seven, in a"
+    }
+   ]
+  },
+  "cl-lastautumn-rood-guardian-2026": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n11a.11",
+     "excerpt": "The Oxford classicist Tim Rood pointed this out in two thousand and seven, in a"
+    },
+    {
+     "beat": "n11a.13",
+     "excerpt": "Rood also points to the times, and the fear of war with Germany. That is"
+    }
+   ]
+  },
+  "cl-lastautumn-self-fulfilling-nye": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n11b.16",
+     "excerpt": "Joseph Nye has used that very passage as a warning. In nineteen ninety-eight he wrote:"
+    },
+    {
+     "beat": "n11b.17",
+     "excerpt": "Twenty years later he put it this way: \"Succumbing to the fear that Thucydides described"
+    },
+    {
+     "beat": "n11b.18",
+     "excerpt": "That the Athenians' belief helped to cause the war is Nye's reading. Thucydides reports the"
+    }
+   ]
+  },
+  "cl-lastautumn-self-fulfilling-others": {
+   "confidence": "medium",
+   "evidence": [
+    {
+     "beat": "n11b.20",
+     "excerpt": "And in the official English of Xi Jinping's Seattle speech, in twenty fifteen: if major"
+    },
+    {
+     "beat": "n11b.25",
+     "excerpt": "So, side by side. Some scholars warn that believing a war inevitable can help bring"
+    }
+   ]
+  },
+  "cl-lastautumn-sounion-fortified-413": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "nC.04",
+     "excerpt": "The Athenian fortification of Sounion that Thucydides describes came later, in the winter of four"
+    }
+   ]
+  },
+  "cl-lastautumn-sounion-homer": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "nC.01",
+     "excerpt": "Ahead, the cape of Sounion. Homer already knew it: \"holy Sounion, the cape of Athens\"."
+    }
+   ]
+  },
+  "cl-lastautumn-sounion-in-432-no-fort-attested": {
+   "confidence": "medium",
+   "evidence": [
+    {
+     "beat": "nC.04",
+     "excerpt": "The Athenian fortification of Sounion that Thucydides describes came later, in the winter of four"
+    }
+   ]
+  },
+  "cl-lastautumn-sounion-pausanias-explanations-barletta": {
+   "confidence": "medium",
+   "evidence": [
+    {
+     "beat": "nC.03",
+     "excerpt": "Athena's smaller sanctuary stood on a low hill nearby. Pausanias, rounding the cape, names only"
+    }
+   ]
+  },
+  "cl-lastautumn-sounion-temple-identity": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "nC.02",
+     "excerpt": "The temple on the cape was Poseidon's, rebuilt in the mid-fifth century BC: in our"
+    },
+    {
+     "beat": "nC.03",
+     "excerpt": "Athena's smaller sanctuary stood on a low hill nearby. Pausanias, rounding the cape, names only"
+    }
+   ]
+  },
+  "cl-lastautumn-sparta-objected-to-walls": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n3.05",
+     "excerpt": "Others were watching. After the Persian wars, the Spartans sent envoys to ask Athens not"
+    },
+    {
+     "beat": "n3.06",
+     "excerpt": "Growing power, and fear. Nearly fifty years before our voyage, the two halves of the"
+    }
+   ]
+  },
+  "cl-lastautumn-spartan-vote-14th-year": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n6.16",
+     "excerpt": "Which treaty? A peace between Athens and Sparta, made fourteen years before the war began,"
+    },
+    {
+     "beat": "n7.29",
+     "excerpt": "A large majority stood with those who held that the treaty had been broken."
+    }
+   ]
+  },
+  "cl-lastautumn-spartans-feared-power": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n7.30",
+     "excerpt": "And then Thucydides steps in, in his own voice, to tell us why they voted"
+    },
+    {
+     "beat": "n7.31",
+     "excerpt": "Not so much because the allies' speeches had persuaded them, he says, but because they"
+    },
+    {
+     "beat": "n7.32",
+     "excerpt": "It is the famous sentence again, almost word for word. Growth. Fear."
+    }
+   ]
+  },
+  "cl-lastautumn-spartans-slow-unless-compelled": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n7.33",
+     "excerpt": "A few pages later he says something more. For fifty years, the Spartans had watched"
+    },
+    {
+     "beat": "n7.34",
+     "excerpt": "Compelled. The same verb he uses in the famous sentence."
+    },
+    {
+     "beat": "n7.35",
+     "excerpt": "Until, he goes on, the power of Athens was clearly rising, and reaching into Sparta's"
+    },
+    {
+     "beat": "n7.36",
+     "excerpt": "If they could. Even their objective was conditional."
+    },
+    {
+     "beat": "n9.06",
+     "excerpt": "It is the same verb Herodotus used for the war that forced Athens to become"
+    }
+   ]
+  },
+  "cl-lastautumn-speeches-method-1-22": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n1.14",
+     "excerpt": "He also admits something about the speeches in his book. He could not remember the"
+    },
+    {
+     "beat": "n1.15",
+     "excerpt": "Remember that. Later in this film we will listen to speeches. They are his reconstructions,"
+    },
+    {
+     "beat": "n1.16",
+     "excerpt": "And he said what he hoped his book would be for. For anyone who wants"
+    },
+    {
+     "beat": "n1.17",
+     "excerpt": "\"It is composed,\" he wrote, \"as a possession for always, rather than a competition piece,"
+    },
+    {
+     "beat": "n7.09",
+     "excerpt": "Then came the speeches. Remember, these are Thucydides' versions: his sense of what each speaker"
+    },
+    {
+     "beat": "n8.11",
+     "excerpt": "Pericles calls war a necessity. But in the very next words, he speaks of accepting"
+    }
+   ]
+  },
+  "cl-lastautumn-stated-grievances-written-first": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n1.19",
+     "excerpt": "Now the sentence. Thucydides has just told us he will list the open quarrels between"
+    },
+    {
+     "beat": "n8.01",
+     "excerpt": "Thucydides keeps two things apart. The truest cause, least spoken of. And the grievances, spoken"
+    },
+    {
+     "beat": "n8.02",
+     "excerpt": "He wrote the grievances out first, he says, so that no one would ever have"
+    }
+   ]
+  },
+  "cl-lastautumn-sthenelaidas-vote-for-war": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n7.25",
+     "excerpt": "Then an ephor answered him, one of the city's officials. His name was Sthenelaidas, and"
+    },
+    {
+     "beat": "n7.26",
+     "excerpt": "Vote then, Spartans, for war, as befits Sparta. Do not let the Athenians become greater,"
+    },
+    {
+     "beat": "n7.27",
+     "excerpt": "Do not let the Athenians become greater. One argument. The growth of Athens."
+    },
+    {
+     "beat": "n7.28",
+     "excerpt": "The Spartans voted by shouting, not by ballot. Sthenelaidas said he could not tell which"
+    },
+    {
+     "beat": "n7.29",
+     "excerpt": "A large majority stood with those who held that the treaty had been broken."
+    }
+   ]
+  },
+  "cl-lastautumn-sutton-2025-ambiguous-trap": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n9.04",
+     "excerpt": "So \"the truest cause\" is a pointed phrase. Among all the reasons people gave, and"
+    },
+    {
+     "beat": "n11b.19",
+     "excerpt": "The classicist Daniel Sutton argues that Thucydides deliberately leaves this open: whether all the talk"
+    }
+   ]
+  },
+  "cl-lastautumn-text-of-1-23-6-stable": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n9.11",
+     "excerpt": "Editors record every place where the manuscripts disagree, in small notes at the foot of"
+    },
+    {
+     "beat": "n9.12",
+     "excerpt": "One records a single slip: one scribe misspelled the verb \"compelled\". The other records nothing"
+    },
+    {
+     "beat": "n9.13",
+     "excerpt": "So, in the two critical editions we checked, this sentence has no substantive variant. The"
+    }
+   ]
+  },
+  "cl-lastautumn-themistocles-bones-hedge": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n3.09",
+     "excerpt": "At the harbor mouth, a rock-cut spot is pointed out today as Themistocles' tomb. Thucydides"
+    },
+    {
+     "beat": "n3.10",
+     "excerpt": "Centuries later, a writer on tombs placed the grave here, at the harbor, by his"
+    },
+    {
+     "beat": "n3.11",
+     "excerpt": "By the time of the travel writer Pausanias, the tomb by the largest harbor was"
+    },
+    {
+     "beat": "n3.12",
+     "excerpt": "Our own first card said simply: Themistocles' tomb, at the harbor mouth. We had repeated"
+    }
+   ]
+  },
+  "cl-lastautumn-thucydides-amphipolis-exile": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n1.09",
+     "excerpt": "Later he served as an Athenian general in the north, in Thrace, where he held"
+    },
+    {
+     "beat": "n1.10",
+     "excerpt": "In four twenty-four, the city of Amphipolis surrendered to the Spartan general Brasidas. Thucydides and"
+    },
+    {
+     "beat": "n1.11",
+     "excerpt": "After that he spent twenty years in exile. He does not tell us the reason."
+    },
+    {
+     "beat": "n1.12",
+     "excerpt": "He tells us what exile gave him. He could be present with both sides, not"
+    }
+   ]
+  },
+  "cl-lastautumn-thucydides-began-at-outbreak": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n1.07",
+     "excerpt": "He tells us he began to write as soon as this war broke out, because"
+    }
+   ]
+  },
+  "cl-lastautumn-thucydides-plague": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n1.08",
+     "excerpt": "In four thirty BC, a plague struck Athens. Thucydides caught it, and lived. He described"
+    }
+   ]
+  },
+  "cl-lastautumn-thucydides-silent-on-personal-motives": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n10.14",
+     "excerpt": "And Thucydides? In his whole history, the names Aspasia and Phidias never appear."
+    }
+   ]
+  },
+  "cl-lastautumn-trap-definition-allison": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "co.trapdef",
+     "excerpt": "narration c2 + text card: when a rising power threatens to displace a ruling one, the most likely outcome is war."
+    },
+    {
+     "beat": "n11b.03",
+     "excerpt": "Here is Allison's argument, at its strongest. When a rising power threatens to displace a"
+    }
+   ]
+  },
+  "cl-lastautumn-trap-phrase-before-2012": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n4.14",
+     "excerpt": "A later name, so familiar that it feels ancient. \"The Thucydides Trap\" was already being"
+    },
+    {
+     "beat": "n11a.17",
+     "excerpt": "on-screen page (path device): The New York Times · 23 Jan 2011 · \"what Graham Allison of Harvard University has labeled “the Thucydides Trap”\""
+    }
+   ]
+  },
+  "cl-lastautumn-truest-cause": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "co.page",
+     "excerpt": "on screen: Hude p. 35, Thuc. 1.23.6 with ἀναγκάσαι boxed, card \"compelled\""
+    },
+    {
+     "beat": "n1.19",
+     "excerpt": "Now the sentence. Thucydides has just told us he will list the open quarrels between"
+    },
+    {
+     "beat": "n1.20",
+     "excerpt": "He calls the Spartans by their formal name, Lacedaemonians. In our plain translation we will"
+    },
+    {
+     "beat": "n1.21",
+     "excerpt": "\"The truest cause, though the least apparent in what was said, I consider to have"
+    },
+    {
+     "beat": "n1.22",
+     "excerpt": "Forced. The English most people quote says \"made it inevitable\". Keep both in mind. Are"
+    },
+    {
+     "beat": "n9.01",
+     "excerpt": "Now we can read the sentence closely. Three things carry it."
+    },
+    {
+     "beat": "n9.02",
+     "excerpt": "The first is a verb: \"I consider\". Thucydides does not write \"the cause was\". He"
+    },
+    {
+     "beat": "n9.03",
+     "excerpt": "The second is the phrase \"the truest cause\". The Greek word for cause here can"
+    },
+    {
+     "beat": "n9.04",
+     "excerpt": "So \"the truest cause\" is a pointed phrase. Among all the reasons people gave, and"
+    },
+    {
+     "beat": "n9.05",
+     "excerpt": "The third is the verb at the end. It means compelled, or forced. The Athenians,"
+    },
+    {
+     "beat": "n9.06",
+     "excerpt": "It is the same verb Herodotus used for the war that forced Athens to become"
+    },
+    {
+     "beat": "n9.07",
+     "excerpt": "This is strong language: necessity, compulsion. So \"made war inevitable\" is not simply a mistake."
+    },
+    {
+     "beat": "n11a.03",
+     "excerpt": "His version of our sentence: the growth of the Athenian power, putting the Spartans into"
+    },
+    {
+     "beat": "n11a.04",
+     "excerpt": "In eighteen seventy-four, Richard Crawley published the translation that many people still read. His version:"
+    },
+    {
+     "beat": "n11a.05",
+     "excerpt": "A necessity. A strong word. But not the word \"inevitable\". We read it on photographs"
+    },
+    {
+     "beat": "n11a.06",
+     "excerpt": "We had expected \"inevitable\" there; the online text we started from, and our own first"
+    },
+    {
+     "beat": "n11a.07",
+     "excerpt": "In our own notes, that was an error: one word, attached to the wrong page,"
+    },
+    {
+     "beat": "n11a.08",
+     "excerpt": "In eighteen eighty-one, Benjamin Jowett: \"forced them into war\"."
+    },
+    {
+     "beat": "n11a.09",
+     "excerpt": "So where does \"inevitable\" come from? The earliest copy we found is the Everyman's Library"
+    },
+    {
+     "beat": "nC.05",
+     "excerpt": "So, did Thucydides really say the war was inevitable? He wrote \"compelled\". Whether that means"
+    },
+    {
+     "beat": "nC.06",
+     "excerpt": "What we can say is narrower. He did not write the English word \"inevitable\"; on"
+    },
+    {
+     "beat": "nC.08",
+     "excerpt": "The structure: a city growing in power, and the fear it caused. Thucydides' truest cause."
+    }
+   ]
+  },
+  "cl-lastautumn-where-late-october-432-falls": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n7.04",
+     "excerpt": "When we first planned this film, we wrote that our voyage came after the Spartan"
+    },
+    {
+     "beat": "n7.05",
+     "excerpt": "So we say only this: the debate took place in the months between the siege"
+    }
+   ]
+  },
+  "cl-lastautumn-xi-2026-beijing-question": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "co.beijing",
+     "excerpt": "on screen: Xi, Beijing 14 May 2026: \"Can China and the United States cross over the Thucydides Trap and open a new paradigm of major-country relations?\""
+    },
+    {
+     "beat": "co.c1",
+     "excerpt": "narration c1: Twice this year, in Beijing and in Washington, the President of China spoke of the Thucydides Trap."
+    }
+   ]
+  },
+  "cl-lastautumn-xi-2026-washington": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "co.washington",
+     "excerpt": "clip + subtitle: Xi, Washington 24 Sep 2026: \"The Thucydides Trap can be overcome.\""
+    },
+    {
+     "beat": "co.c1",
+     "excerpt": "narration c1: Twice this year, in Beijing and in Washington, the President of China spoke of the Thucydides Trap."
+    },
+    {
+     "beat": "n11b.24",
+     "excerpt": "Xi Jinping's official texts use the phrase to deny that the trap is inevitable: \"no"
+    }
+   ]
+  },
+  "cl-lastautumn-xi-earlier-uses": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n11b.20",
+     "excerpt": "And in the official English of Xi Jinping's Seattle speech, in twenty fifteen: if major"
+    },
+    {
+     "beat": "n11b.24",
+     "excerpt": "Xi Jinping's official texts use the phrase to deny that the trap is inevitable: \"no"
+    }
+   ]
+  },
+  "cl-lastautumn-xi-seattle-2015": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n11b.20",
+     "excerpt": "And in the official English of Xi Jinping's Seattle speech, in twenty fifteen: if major"
+    },
+    {
+     "beat": "n11b.24",
+     "excerpt": "Xi Jinping's official texts use the phrase to deny that the trap is inevitable: \"no"
+    }
+   ]
+  },
+  "cl-lastautumn-zoster-persian-panic": {
+   "confidence": "high",
+   "evidence": [
+    {
+     "beat": "n7.01",
+     "excerpt": "Cape Zoster. Herodotus says that after Salamis the fleeing Persian fleet took these thin headlands"
+    },
+    {
+     "beat": "n7.02",
+     "excerpt": "Fear changes what people see."
+    }
+   ]
+  }
+ }
+}

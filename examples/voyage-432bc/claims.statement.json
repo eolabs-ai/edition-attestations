@@ -1,0 +1,2719 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "C57CcyWSBh3-edition-2.mp4",
+      "digest": {
+        "sha256": "2a8560fcad334cde1d0dd7298f8c1bdb55ec7f7d2534aa76014cd05e7e5211aa"
+      }
+    }
+  ],
+  "predicateType": "https://eokyma.com/attestations/claims/v0.2",
+  "predicate": {
+    "edition": {
+      "publisher": "Eostrata",
+      "title": "Sail Through One Real Day in 432 BC — Ancient Greece Music & Ambience, 11 Hours in Real Time",
+      "url": "https://eokyma.com/watch/C57CcyWSBh3/versions/2",
+      "editionNumber": 2,
+      "releaseHash": "3db3a507d5b9157469af2f87fd94c6d5550374fa976f7ceed73f366b7fb102a3",
+      "publishedAt": "2026-10-11T02:37:50.121Z",
+      "durationMs": 41152667
+    },
+    "method": {
+      "uri": "https://eostrata.com/bench",
+      "summary": "Every claim is checked against its cited source. A claim that fails is withdrawn and stays on the record with the reason and its replacement."
+    },
+    "issuedAt": "2026-10-11T02:37:50.121Z",
+    "summary": {
+      "asserted": 17,
+      "disputed": 4,
+      "qualified": 2,
+      "withdrawn": 11
+    },
+    "claims": [
+      {
+        "id": "cl-voyage-001",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-001",
+        "assertion": "The earliest literary witness in our source corpus that names Kantharos is Aristophanes, Peace 137.",
+        "kind": "text",
+        "position": "withdrawn",
+        "sources": [
+          {
+            "citation": "Aristophanes, Peace 137",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0019.tlg005.perseus-grc2:137/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 1 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "refused",
+            "note": "Peace 137 is 'ἀλλʼ ὦ μέλʼ ἄν μοι σιτίων διπλῶν ἔδει' (food for the beetle); the harbour is named at 145."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "refused",
+            "note": "replaced by cl-voyage-001r; DB record corrected (ingest voyage-errata-20261007)"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579966",
+        "caveat": "REFUSED: Wrong line: Peace 137 does not name Kantharos; line 145 does. Replaced by cl-voyage-001r. Published in the errata on eostrata.com/voyage; the film cannot be re-rendered.",
+        "revision": "5dc7a94e-7c6c-461b-b0ab-f0d256255a41",
+        "where": [
+          {
+            "startMs": 556500,
+            "endMs": 1087000
+          },
+          {
+            "startMs": 1425500,
+            "endMs": 1434000
+          },
+          {
+            "startMs": 1503000,
+            "endMs": 1795000
+          }
+        ],
+        "replacedBy": "cl-voyage-001r"
+      },
+      {
+        "id": "cl-voyage-007",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-007",
+        "assertion": "The earliest literary witness in our source corpus that names Psyttaleia is Herodotus, Histories 8.76.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Herodotus, Histories 8.76",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0016.tlg001.perseus-grc2:8.76/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 7 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "8.76.1 'ἐς τὴν νησῖδα τὴν Ψυττάλειαν, μεταξὺ Σαλαμῖνός τε κειμένην καὶ τῆς ἠπείρου'. (Aeschylus, Persians 447ff., describes the island but never names it.)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-580094",
+        "revision": "41e48dcf-0757-42f6-875c-03f9f5df0d78",
+        "where": [
+          {
+            "startMs": 34000,
+            "endMs": 322500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-008",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-008",
+        "assertion": "The earliest literary witness in our source corpus that names Salamis is Homer, Iliad 2.555.",
+        "kind": "text",
+        "position": "withdrawn",
+        "sources": [
+          {
+            "citation": "Homer, Iliad 2.555",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:2.555/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 8 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "flagged by the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "refused",
+            "note": "Il. 2.555 is 'Νέστωρ οἶος ἔριζεν'; Salamis is at 2.557: 'Αἴας δʼ ἐκ Σαλαμῖνος ἄγεν δυοκαίδεκα νῆας'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "refused",
+            "note": "replaced by cl-voyage-008r; DB record corrected (ingest voyage-errata-20261007)"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-580100",
+        "caveat": "REFUSED: Wrong line: 2.557, not 2.555. Replaced by cl-voyage-008r. Published in the errata on eostrata.com/voyage; the film cannot be re-rendered.",
+        "revision": "a5367817-e37b-4325-b049-ca6f0db0a36f",
+        "where": [
+          {
+            "startMs": 39000,
+            "endMs": 335000
+          }
+        ],
+        "replacedBy": "cl-voyage-008r"
+      },
+      {
+        "id": "cl-voyage-011",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-011",
+        "assertion": "The earliest literary witness in our source corpus that names Piraeus is Herodotus 8.85.1.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Herodotus 8.85.1",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0016.tlg001.perseus-grc2:8.85.1/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 11 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "8.85.1 'οὗτοι δʼ εἶχον τὸ πρὸς τὴν ἠῶ τε καὶ τὸν Πειραιέα'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pelop-66416",
+        "revision": "fc51247e-c0ee-4198-8492-953dbd118674",
+        "where": [
+          {
+            "startMs": 503000,
+            "endMs": 2663500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-012",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-012",
+        "assertion": "The earliest literary witness in our source corpus that names Zea is Demosthenes, Against Androtion 76.",
+        "kind": "text",
+        "position": "withdrawn",
+        "sources": [
+          {
+            "citation": "Demosthenes, Against Androtion 76",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0014.tlg022.perseus-grc2:76/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 12 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "refused",
+            "note": "Dem. 22.76 lists 'προπύλαια ταῦτα, ὁ παρθενών, στοαί, νεώσοικοι' — the ship-sheds, not Zea by name. A search of the Perseus Greek of Demosthenes, Lysias, Isaeus, Aeschines, Andocides, Aristophanes, Thucydides, Herodotus, Xenophon, Strabo and Pausanias finds no 'Ζέα'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "refused",
+            "note": "replaced by cl-voyage-012r; DB record corrected (ingest voyage-errata-20261007)"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-580136",
+        "caveat": "REFUSED: The cited passage does not name Zea; nothing in our literary corpus does. Replaced by cl-voyage-012r. Published in the errata on eostrata.com/voyage; the film cannot be re-rendered.",
+        "revision": "69fda831-838b-4459-a27e-1813fb5e1aba",
+        "where": [
+          {
+            "startMs": 504500,
+            "endMs": 2720500
+          }
+        ],
+        "replacedBy": "cl-voyage-012r"
+      },
+      {
+        "id": "cl-voyage-014",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-014",
+        "assertion": "The earliest literary witness in our source corpus that names Serangeion is Isaeus, On the Estate of Philoctemones 33.",
+        "kind": "text",
+        "position": "qualified",
+        "sources": [
+          {
+            "citation": "Isaeus, On the Estate of Philoctemones 33",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0017.tlg006.perseus-grc2:33/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 14 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "queried by the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "sourced",
+            "note": "Isae. 6.33 'τὸ δʼ ἐν Σηραγγίῳ βαλανεῖον τρισχιλίων Ἀριστολόχῳ'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "sourced",
+            "note": "Isaeus is the earliest surviving text. Harpocration (s.v. Σηράγγιον) says Aristophanes mentioned it in the lost Farmers (Georgoi, 420s BC); our corpus notes lost works and does not count them."
+          }
+        ],
+        "place": "https://eostrata.com/place/tt-379237BSer",
+        "caveat": "Sourced, with a caveat: Isaeus is the earliest surviving text. Harpocration (s.v. Σηράγγιον) says Aristophanes mentioned it in the lost Farmers (Georgoi, 420s BC); our corpus notes lost works and does not count them.",
+        "revision": "601e546f-f8af-45c5-ba68-ea28e38939d7",
+        "where": [
+          {
+            "startMs": 2719500,
+            "endMs": 2922500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-015",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-015",
+        "assertion": "The earliest literary witness in our source corpus that names Mounychia is Herodotus 8.76.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Herodotus 8.76",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0016.tlg001.perseus-grc2:8.76/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 15 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "8.76.1 'κατεῖχόν τε μέχρι Μουνυχίης πάντα τὸν πορθμὸν τῇσι νηυσί'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-116035285",
+        "revision": "551fff4b-362c-4252-bb54-394fa78a3a64",
+        "where": [
+          {
+            "startMs": 500500,
+            "endMs": 3024000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-016",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-016",
+        "assertion": "The earliest literary witness in our source corpus that names Artemis Mounychia is Lysias, Against Agoratus 24.",
+        "kind": "text",
+        "position": "disputed",
+        "sources": [
+          {
+            "citation": "Lysias, Against Agoratus 24",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0540.tlg013.perseus-grc2:24/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 16 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "queried by the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "contested",
+            "note": "Lys. 13.24 'καθίζουσιν ἐπὶ τὸν βωμὸν Μουνιχίασιν' — 'the altar at Mounychia'; no god is named."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "contested",
+            "note": "Lysias names an altar at Mounychia, not Artemis. The first text in our corpus to name the sanctuary of Artemis Mounychia is Xenophon, Hellenica 2.4.11 ('τὸ ἱερὸν τῆς Μουνιχίας Ἀρτέμιδος'), earlier than Pausanias 1.1.4."
+          }
+        ],
+        "place": "https://eostrata.com/place/tt-379237SMou",
+        "caveat": "Contested: Lysias names an altar at Mounychia, not Artemis. The first text in our corpus to name the sanctuary of Artemis Mounychia is Xenophon, Hellenica 2.4.11 ('τὸ ἱερὸν τῆς Μουνιχίας Ἀρτέμιδος'), earlier than Pausanias 1.1.4.",
+        "revision": "468f41b8-aa0a-4b3d-87fd-fbec46c8351f",
+        "where": [
+          {
+            "startMs": 490500,
+            "endMs": 502500
+          },
+          {
+            "startMs": 2662500,
+            "endMs": 3108500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-017",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-017",
+        "assertion": "The earliest literary witness in our source corpus that names Kephisos is Euripides, Ion 1250.",
+        "kind": "text",
+        "position": "withdrawn",
+        "sources": [
+          {
+            "citation": "Euripides, Ion 1250",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0006.tlg010.perseus-grc2:1250/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 17 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "flagged by the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "refused",
+            "note": "Ion 1250 is not the river; Kephisos is at Ion 1261 'ὦ ταυρόμορφον ὄμμα Κηφισοῦ πατρός'. Earlier still: Medea 835 (431 BC) 'τοῦ καλλινάου τ’ ἐπὶ Κηφισοῦ ῥοαῖς', in the ode to Athens."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "refused",
+            "note": "replaced by cl-voyage-017r; DB record corrected (ingest voyage-errata-20261007)"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579974",
+        "caveat": "REFUSED: Wrong line (1261, not 1250), and Euripides' Medea is an earlier witness than Ion. Replaced by cl-voyage-017r. Published in the errata on eostrata.com/voyage; the film cannot be re-rendered.",
+        "revision": "387452a9-0316-47d7-9d7c-a77fed875631",
+        "where": [
+          {
+            "startMs": 497500,
+            "endMs": 503000
+          },
+          {
+            "startMs": 2922000,
+            "endMs": 3455000
+          }
+        ],
+        "replacedBy": "cl-voyage-017r"
+      },
+      {
+        "id": "cl-voyage-018",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-018",
+        "assertion": "The earliest literary witness in our source corpus that names Ilissos is Herodotus, Histories 7.189.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Herodotus, Histories 7.189",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0016.tlg001.perseus-grc2:7.189/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 18 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "7.189.3 'ἱρὸν ... Βορέω ἱδρύσαντο παρὰ ποταμὸν Ἰλισσόν'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579959",
+        "revision": "076b44b8-bbeb-420e-a855-b7d2bab11511",
+        "where": [
+          {
+            "startMs": 3078000,
+            "endMs": 3871500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-019",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-019",
+        "assertion": "The earliest literary witness in our source corpus that names The Long Walls is Thucydides, Peloponnesian War 1.69.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Thucydides, Peloponnesian War 1.69",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0003.tlg001.perseus-grc2:1.69/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 19 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "1.69.1 'καὶ ὕστερον τὰ μακρὰ στῆσαι τείχη'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-585128",
+        "revision": "f3e12370-7aba-4965-b6a1-d6abb3a1295e",
+        "where": [
+          {
+            "startMs": 3023500,
+            "endMs": 3078500
+          },
+          {
+            "startMs": 3108500,
+            "endMs": 3114500
+          },
+          {
+            "startMs": 3454500,
+            "endMs": 3499000
+          },
+          {
+            "startMs": 3870500,
+            "endMs": 4142000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-020",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-020",
+        "assertion": "The earliest literary witness in our source corpus that names Acropolis of Athens is Herodotus, Histories 1.59.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Herodotus, Histories 1.59",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0016.tlg001.perseus-grc2:1.59/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 20 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "1.59.6 'συνεπαναστάντες δὲ οὗτοι ἅμα Πεισιστράτῳ ἔσχον τὴν ἀκρόπολιν'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-638356144",
+        "revision": "3506820a-5ce0-487b-85ff-851dd289c8c9",
+        "where": [
+          {
+            "startMs": 3113000,
+            "endMs": 4595000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-021",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-021",
+        "assertion": "The earliest literary witness in our source corpus that names Phaleron is Herodotus, Histories 5.63.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Herodotus, Histories 5.63",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0016.tlg001.perseus-grc2:5.63/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 21 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "5.63.3 'προσσχὼν ἐς Φάληρον τὴν στρατιὴν ἀπέβησε'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-580072",
+        "revision": "8e8d2e49-29f7-4c2e-89b8-0e6de6dbd7bc",
+        "where": [
+          {
+            "startMs": 3498000,
+            "endMs": 4671000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-022",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-022",
+        "assertion": "The earliest literary witness in our source corpus that names Lykabettos is Aristophanes, Frogs 1051.",
+        "kind": "text",
+        "position": "withdrawn",
+        "sources": [
+          {
+            "citation": "Aristophanes, Frogs 1051",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0019.tlg009.perseus-grc2:1051/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 22 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "refused",
+            "note": "Frogs 1051 is about Bellerophon and hemlock; the name is at 1056 'ἢν οὖν σὺ λέγῃς Λυκαβηττοὺς'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "refused",
+            "note": "replaced by cl-voyage-022r; DB record corrected (ingest voyage-errata-20261007)"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-582871",
+        "caveat": "REFUSED: Wrong line: 1056, not 1051. Replaced by cl-voyage-022r. Published in the errata on eostrata.com/voyage; the film cannot be re-rendered.",
+        "revision": "458a71e2-0f26-44e1-9760-b121911829a7",
+        "where": [
+          {
+            "startMs": 4140500,
+            "endMs": 4639500
+          }
+        ],
+        "replacedBy": "cl-voyage-022r"
+      },
+      {
+        "id": "cl-voyage-023",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-023",
+        "assertion": "The earliest literary witness in our source corpus that names Athena Skiras (Phaleron) is Strabo, Geography 9.1.9.",
+        "kind": "text",
+        "position": "withdrawn",
+        "sources": [
+          {
+            "citation": "Strabo, Geography 9.1.9",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0099.tlg001.perseus-grc2:9.1.9/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 23 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "flagged by the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "refused",
+            "note": "Strabo 9.1.9 'ἀφʼ οὗ μὲν Ἀθηνᾶ τε λέγεται Σκιρὰς καὶ τόπος Σκίρα ἐν τῇ Ἀττικῇ' explains the epithet; he names no temple at Phaleron. Pausanias 1.1.4: 'ἐνταῦθα καὶ Σκιράδος Ἀθηνᾶς ναός ἐστι'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "refused",
+            "note": "replaced by cl-voyage-023r; DB record corrected (ingest voyage-errata-20261007)"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-397011004",
+        "caveat": "REFUSED: Strabo attests the cult title, not the Phaleron sanctuary; the first witness to the temple at Phaleron is Pausanias 1.1.4. Replaced by cl-voyage-023r. Published in the errata on eostrata.com/voyage; the film cannot be re-rendered.",
+        "revision": "7606c1ec-a839-43b8-9ca9-1707885f0ecc",
+        "where": [
+          {
+            "startMs": 4595500,
+            "endMs": 4657500
+          }
+        ],
+        "replacedBy": "cl-voyage-023r"
+      },
+      {
+        "id": "cl-voyage-026",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-026",
+        "assertion": "The earliest literary witness in our source corpus that names Halimous is Aristophanes, Birds 486.",
+        "kind": "text",
+        "position": "withdrawn",
+        "sources": [
+          {
+            "citation": "Aristophanes, Birds 486",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0019.tlg006.perseus-grc2:486/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 26 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "refused",
+            "note": "Birds 486 is the cock as Great King; the deme is at 496 'ἐχώρουν Ἀλιμουντάδε'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "refused",
+            "note": "replaced by cl-voyage-026r; DB record corrected (ingest voyage-errata-20261007)"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579941",
+        "caveat": "REFUSED: Wrong line: 496, not 486. Replaced by cl-voyage-026r. Published in the errata on eostrata.com/voyage; the film cannot be re-rendered.",
+        "revision": "08c3636c-7d0e-4428-a986-f84aa7b4dfdd",
+        "where": [
+          {
+            "startMs": 4778500,
+            "endMs": 4964000
+          }
+        ],
+        "replacedBy": "cl-voyage-026r"
+      },
+      {
+        "id": "cl-voyage-027",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-027",
+        "assertion": "The earliest literary witness in our source corpus that names Kolias is Herodotus, Histories 8.96.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Herodotus, Histories 8.96",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0016.tlg001.perseus-grc2:8.96/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 27 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "8.96.2 'ἐπὶ τὴν ἠιόνα τὴν καλεομένην Κωλιάδα' (a beach called Kolias)."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579981",
+        "revision": "d0b342d3-e976-4668-873a-4c61bc2ac833",
+        "where": [
+          {
+            "startMs": 460500,
+            "endMs": 500500
+          },
+          {
+            "startMs": 4838500,
+            "endMs": 6815500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-028",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-028",
+        "assertion": "The earliest literary witness in our source corpus that names Aixone is Aristophanes, Wasps 858.",
+        "kind": "text",
+        "position": "withdrawn",
+        "sources": [
+          {
+            "citation": "Aristophanes, Wasps 858",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0019.tlg004.perseus-grc2:858/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 28 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "refused",
+            "note": "Wasps 858 is 'οὐχὶ κλεψύδρα;'; the deme is at 895 'κύων Κυδαθηναιεὺς Λάβητʼ Αἰξωνέα'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "refused",
+            "note": "replaced by cl-voyage-028r; DB record corrected (ingest voyage-errata-20261007)"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579855",
+        "caveat": "REFUSED: Wrong line: 895, not 858. Replaced by cl-voyage-028r. Published in the errata on eostrata.com/voyage; the film cannot be re-rendered.",
+        "revision": "cade7b81-6d91-4627-8247-19f01185125a",
+        "where": [
+          {
+            "startMs": 4836500,
+            "endMs": 6391500
+          },
+          {
+            "startMs": 7360500,
+            "endMs": 7738000
+          }
+        ],
+        "replacedBy": "cl-voyage-028r"
+      },
+      {
+        "id": "cl-voyage-029",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-029",
+        "assertion": "The earliest literary witness in our source corpus that names Halai Aixonides is Demosthenes, Against Olympiodorus 5.",
+        "kind": "text",
+        "position": "disputed",
+        "sources": [
+          {
+            "citation": "Demosthenes, Against Olympiodorus 5",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0014.tlg048.perseus-grc2:5/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 29 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "queried by the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "contested",
+            "note": "Dem. 48.5 'Κόμων Ἁλαιεύς' — the demotic does not say which Halai (Aixonides or Araphenides). Strabo 9.1.21 'Ἁλαιεῖς οἱ Αἰξωνικοί' is the first explicit."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "contested",
+            "note": "The demotic Ἁλαιεύς fits two demes; the first text in our corpus that names Halai Aixonides explicitly is Strabo 9.1.21."
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579939",
+        "caveat": "Contested: The demotic Ἁλαιεύς fits two demes; the first text in our corpus that names Halai Aixonides explicitly is Strabo 9.1.21.",
+        "revision": "4a56b8a8-0e0f-485c-9b66-5c4223ae1aac",
+        "where": [
+          {
+            "startMs": 6176000,
+            "endMs": 6323000
+          },
+          {
+            "startMs": 7431000,
+            "endMs": 8012000
+          },
+          {
+            "startMs": 8103500,
+            "endMs": 8342500
+          },
+          {
+            "startMs": 8385500,
+            "endMs": 9475500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-030",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-030",
+        "assertion": "The earliest literary witness in our source corpus that names Hydroussa is Strabo, Geography 9.1.21.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Strabo, Geography 9.1.21",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0099.tlg001.perseus-grc2:9.1.21/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 30 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "9.1.21 'καὶ κατὰ τοὺς Αἰξωνέας δʼ ἔστιν Ὑδροῦσσα'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579953",
+        "revision": "ad379bd5-91ed-4a6f-95d4-85a13e806da9",
+        "where": [
+          {
+            "startMs": 7737500,
+            "endMs": 8825500
+          },
+          {
+            "startMs": 8885000,
+            "endMs": 8953000
+          },
+          {
+            "startMs": 9460000,
+            "endMs": 9787000
+          },
+          {
+            "startMs": 9972500,
+            "endMs": 10033500
+          },
+          {
+            "startMs": 10210500,
+            "endMs": 10378000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-031",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-031",
+        "assertion": "The earliest literary witness in our source corpus that names Anagyrous is Herodotus, Histories 8.93.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Herodotus, Histories 8.93",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0016.tlg001.perseus-grc2:8.93/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 31 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "8.93.1 'Εὐμένης τε ὁ Ἀναγυράσιος'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579863",
+        "revision": "383b6cf8-bae8-4325-be2c-ce1683a7bb18",
+        "where": [
+          {
+            "startMs": 9257500,
+            "endMs": 9460500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-032",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-032",
+        "assertion": "The earliest literary witness in our source corpus that names Apollo Zoster is Pausanias, Description of Greece 1.31.1.",
+        "kind": "text",
+        "position": "qualified",
+        "sources": [
+          {
+            "citation": "Pausanias, Description of Greece 1.31.1",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0525.tlg001.perseus-grc2:1.31.1/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 32 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "queried by the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "sourced",
+            "note": "1.31.1 'ἐν Ζωστῆρι δὲ ἐπὶ θαλάσσης καὶ βωμὸς Ἀθηνᾶς καὶ Ἀπόλλωνος καὶ Ἀρτέμιδος καὶ Λητοῦς'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "sourced",
+            "note": "Pausanias attests an altar (βωμός) of Athena, Apollo, Artemis and Leto at Zoster, not a temple; the temple is known from excavation."
+          }
+        ],
+        "place": "https://eostrata.com/place/pelop-29368",
+        "caveat": "Sourced, with a caveat: Pausanias attests an altar (βωμός) of Athena, Apollo, Artemis and Leto at Zoster, not a temple; the temple is known from excavation.",
+        "revision": "f65d86f0-aa4e-4619-840e-526b8c458d9e",
+        "where": [
+          {
+            "startMs": 8819500,
+            "endMs": 9004500
+          },
+          {
+            "startMs": 9441000,
+            "endMs": 9768000
+          },
+          {
+            "startMs": 9929000,
+            "endMs": 11164000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-033",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-033",
+        "assertion": "The earliest literary witness in our source corpus that names Cape Zoster is Herodotus, Histories 8.107.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Herodotus, Histories 8.107",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0016.tlg001.perseus-grc2:8.107/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 33 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "8.107.2 'ἐπεὶ δὲ ἀγχοῦ ἦσαν Ζωστῆρος πλέοντες οἱ βάρβαροι'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-580140",
+        "revision": "758f7883-502a-47a3-9451-fd803d320eed",
+        "where": [
+          {
+            "startMs": 4963500,
+            "endMs": 5786500
+          },
+          {
+            "startMs": 7655000,
+            "endMs": 8811000
+          },
+          {
+            "startMs": 9469000,
+            "endMs": 11251500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-034",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-034",
+        "assertion": "The earliest literary witness in our source corpus that names Aegina is Herodotus 3.59.",
+        "kind": "text",
+        "position": "withdrawn",
+        "sources": [
+          {
+            "citation": "Herodotus 3.59",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0016.tlg001.perseus-grc2:3.59/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 34 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "flagged by the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "refused",
+            "note": "Hdt. 3.59.3 does name Aegina, but Homer is earlier: Il. 2.562 'οἵ τʼ ἔχον Αἴγιναν Μάσητά τε κοῦροι Ἀχαιῶν'. Our own notebook quoted that line (p. 13) while the table (p. 12) called Herodotus oldest."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "refused",
+            "note": "replaced by cl-voyage-034r; DB record corrected (ingest voyage-errata-20261007)"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579844",
+        "caveat": "REFUSED: Homer, Iliad 2.562 names Aegina; Herodotus is not the earliest. Replaced by cl-voyage-034r. Published in the errata on eostrata.com/voyage; the film cannot be re-rendered.",
+        "revision": "1c1ebd52-70f0-4dc7-83dc-2dbcb8cc8f07",
+        "where": [
+          {
+            "startMs": 373500,
+            "endMs": 424500
+          }
+        ],
+        "replacedBy": "cl-voyage-034r"
+      },
+      {
+        "id": "cl-voyage-035",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-035",
+        "assertion": "The earliest literary witness in our source corpus that names Phabra is Strabo, Geography 9.1.21.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Strabo, Geography 9.1.21",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0099.tlg001.perseus-grc2:9.1.21/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 35 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "9.1.21 'ὧν τῆς μὲν πρόκειται νῆσος Φάβρα'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-580069",
+        "revision": "9b45b8ce-97d2-43fd-8802-b6a02be15bfb",
+        "where": [
+          {
+            "startMs": 11954000,
+            "endMs": 13047500
+          },
+          {
+            "startMs": 15529000,
+            "endMs": 15703500
+          },
+          {
+            "startMs": 15878500,
+            "endMs": 16016000
+          },
+          {
+            "startMs": 16180500,
+            "endMs": 16280500
+          },
+          {
+            "startMs": 16469000,
+            "endMs": 17206000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-039",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-039",
+        "assertion": "The earliest literary witness in our source corpus that names Anaphlystos is Herodotus, Histories 4.99.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Herodotus, Histories 4.99",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0016.tlg001.perseus-grc2:4.99/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 39 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "4.99.4 'τὸν ἀπὸ Θορικοῦ μέχρι Ἀναφλύστου δήμου'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pelop-59848",
+        "revision": "4e7335af-cd10-422e-ac9f-defb0796c602",
+        "where": [
+          {
+            "startMs": 22682000,
+            "endMs": 25606500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-040",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-040",
+        "assertion": "The earliest literary witness in our source corpus that names Elaiousa is Hyginus, Astronomica 2.40.3.",
+        "kind": "text",
+        "position": "withdrawn",
+        "sources": [
+          {
+            "citation": "Hyginus, Astronomica 2.40.3"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 40 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "flagged by the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "refused",
+            "note": "Hyginus 2.40.3 'In Chersoneso quae confinis est Troiae ... urbs Elaeusa nomine' — a city by Troy, not the Attic island. Strabo 9.1.21 'τῆς δʼ Ἐλαιοῦσσα'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "refused",
+            "note": "replaced by cl-voyage-040r; DB record corrected (ingest voyage-errata-20261007)"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579918",
+        "caveat": "REFUSED: Misattributed: Hyginus' Elaeusa is in the Thracian Chersonese. The source has been removed from the record. Replaced by cl-voyage-040r. Published in the errata on eostrata.com/voyage; the film cannot be re-rendered.",
+        "revision": "d097768c-42d4-416e-b265-68caed588efc",
+        "where": [
+          {
+            "startMs": 23524000,
+            "endMs": 23931000
+          },
+          {
+            "startMs": 23996000,
+            "endMs": 24474500
+          },
+          {
+            "startMs": 26067000,
+            "endMs": 26332500
+          },
+          {
+            "startMs": 26363000,
+            "endMs": 26543000
+          }
+        ],
+        "replacedBy": "cl-voyage-040r"
+      },
+      {
+        "id": "cl-voyage-041",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-041",
+        "assertion": "The earliest literary witness in our source corpus that names Astypalaia is Strabo, Geography 9.1.21.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Strabo, Geography 9.1.21",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0099.tlg001.perseus-grc2:9.1.21/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 41 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "9.1.21 'εἶτʼ ἄλλη μετὰ Θοραιέας Ἀστυπάλαια'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579882",
+        "revision": "4036a011-9cad-491a-ace9-c7c0d15c183f",
+        "where": [
+          {
+            "startMs": 24291500,
+            "endMs": 26171000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-042",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-042",
+        "assertion": "The earliest literary witness in our source corpus that names Laureion is Herodotus, Histories 7.144.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Herodotus, Histories 7.144",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0016.tlg001.perseus-grc2:7.144/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 42 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "7.144.1 'τὰ ἐκ τῶν μετάλλων σφι προσῆλθε τῶν ἀπὸ Λαυρείου'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-580010",
+        "revision": "066153b4-f63c-4fda-9740-ae8a4893d32e",
+        "where": [
+          {
+            "startMs": 18131000,
+            "endMs": 18820500
+          },
+          {
+            "startMs": 21601000,
+            "endMs": 22331500
+          },
+          {
+            "startMs": 22419000,
+            "endMs": 22429500
+          },
+          {
+            "startMs": 25171500,
+            "endMs": 25560500
+          },
+          {
+            "startMs": 27804000,
+            "endMs": 27872500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-043",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-043",
+        "assertion": "The earliest literary witness in our source corpus that names Patroklou Charax is Strabo, Geography 9.1.21.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Strabo, Geography 9.1.21",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0099.tlg001.perseus-grc2:9.1.21/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 43 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "9.1.21 'καὶ ὁ Πατρόκλου χάραξ'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-580060",
+        "revision": "8c4630bb-5332-490c-bbd6-46312c5fca03",
+        "where": [
+          {
+            "startMs": 24685000,
+            "endMs": 24707000
+          },
+          {
+            "startMs": 24943500,
+            "endMs": 25062000
+          },
+          {
+            "startMs": 25564500,
+            "endMs": 27633000
+          },
+          {
+            "startMs": 28168000,
+            "endMs": 28727500
+          },
+          {
+            "startMs": 31994000,
+            "endMs": 33577000
+          },
+          {
+            "startMs": 38319500,
+            "endMs": 38578500
+          },
+          {
+            "startMs": 38909500,
+            "endMs": 40103500
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-044",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-044",
+        "assertion": "The earliest literary witness in our source corpus that names Atene is Strabo, Geography 9.1.21.",
+        "kind": "text",
+        "position": "disputed",
+        "sources": [
+          {
+            "citation": "Strabo, Geography 9.1.21",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0099.tlg001.perseus-grc2:9.1.21/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 44 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "contested",
+            "note": "Meineke's Greek (Perseus) reads 'Ἀναφλύστιοι Ἀζηνιεῖς' — Azenia, not Atene; Hamilton translates 'Azenieis', Jones 'Ateneis'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "contested",
+            "note": "Whether Strabo names Atene depends on the edition: the Greek we hold reads Ἀζηνιεῖς (Azenia). The only other literary witness is Stephanus (6th c. AD); inscriptions are older."
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579883",
+        "caveat": "Contested: Whether Strabo names Atene depends on the edition: the Greek we hold reads Ἀζηνιεῖς (Azenia). The only other literary witness is Stephanus (6th c. AD); inscriptions are older.",
+        "revision": "83c6adf8-f147-4976-8811-172c5cbd16b4",
+        "where": [
+          {
+            "startMs": 34456000,
+            "endMs": 34745000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-045",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-045",
+        "assertion": "The earliest literary witness in our source corpus that names Sounion is Homer, Odyssey 3.275.",
+        "kind": "text",
+        "position": "withdrawn",
+        "sources": [
+          {
+            "citation": "Homer, Odyssey 3.275",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0012.tlg002.perseus-grc2:3.275/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 45 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "flagged by the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "refused",
+            "note": "Od. 3.275 is 'ἐκτελέσας μέγα ἔργον'; Sounion is at 3.278 'ἀλλʼ ὅτε Σούνιον ἱρὸν ἀφικόμεθʼ, ἄκρον Ἀθηνέων'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "refused",
+            "note": "replaced by cl-voyage-045r; DB record corrected (ingest voyage-errata-20261007)"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-580108",
+        "caveat": "REFUSED: Wrong line: 3.278, not 3.275 (the notebook's p. 4 already had 3.278). Replaced by cl-voyage-045r. Published in the errata on eostrata.com/voyage; the film cannot be re-rendered.",
+        "revision": "0b468de6-ef56-46c6-96ca-4e095187b262",
+        "where": [
+          {
+            "startMs": 15322500,
+            "endMs": 16494500
+          },
+          {
+            "startMs": 18065000,
+            "endMs": 18455500
+          },
+          {
+            "startMs": 32718500,
+            "endMs": 33051500
+          },
+          {
+            "startMs": 33923000,
+            "endMs": 34045500
+          },
+          {
+            "startMs": 34992000,
+            "endMs": 40173000
+          }
+        ],
+        "replacedBy": "cl-voyage-045r"
+      },
+      {
+        "id": "cl-voyage-046",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-046",
+        "assertion": "The earliest literary witness in our source corpus that names Sounion fortress is Thucydides, Peloponnesian War 8.4.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Thucydides, Peloponnesian War 8.4",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0003.tlg001.perseus-grc2:8.4/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 46 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "passed the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "verified",
+            "note": "8.4.1 'καὶ Σούνιον τειχίσαντες'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "locked"
+          }
+        ],
+        "place": "https://eostrata.com/place/tt-377240FSou",
+        "revision": "c986c515-976d-4deb-9db5-350ff93afa4d",
+        "where": [
+          {
+            "startMs": 34988500,
+            "endMs": 38137500
+          },
+          {
+            "startMs": 38150000,
+            "endMs": 40152000
+          }
+        ]
+      },
+      {
+        "id": "cl-voyage-047",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-047",
+        "assertion": "The earliest literary witness in our source corpus that names Helena (Makronisos) is Euripides, Helen 1670.",
+        "kind": "identification",
+        "position": "disputed",
+        "sources": [
+          {
+            "citation": "Euripides, Helen 1670",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0006.tlg014.perseus-grc2:1670/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "decomposed from placard 47 of 47 (film:voyage-432bc, YouTube Vb6empDAXGc)"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "external review (a second AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "queried by the external review"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "verdict": "contested",
+            "note": "Helen 1670–1674 '— φρουρὸν παρʼ Ἀκτὴν τεταμένην νῆσον λέγω — / Ἑλένη τὸ λοιπὸν ἐν βροτοῖς κεκλήσεται'."
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "contested",
+            "note": "Euripides names the island Helene. Two caveats: Stephanus s.v. Ἑλένη cites Hecataeus' Europe (c. 500 BC) for it, an earlier lost work; and Helene = Makronisos is a geographical identification (Stephanus: 'ἐκαλεῖτο δὲ Μάκρις διὰ τὸ μῆκος'; Pausanias 1.35.1), not something Euripides says."
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579945",
+        "caveat": "Contested: Euripides names the island Helene. Two caveats: Stephanus s.v. Ἑλένη cites Hecataeus' Europe (c. 500 BC) for it, an earlier lost work; and Helene = Makronisos is a geographical identification (Stephanus: 'ἐκαλεῖτο δὲ Μάκρις διὰ τὸ μῆκος'; Pausanias 1.35.1), not something Euripides says.",
+        "revision": "81a0e49a-eb12-4904-a30d-287d4fca6e4a",
+        "where": [
+          {
+            "startMs": 37715500,
+            "endMs": 37783500
+          }
+        ]
+      }
+    ],
+    "corrections": [
+      {
+        "id": "cl-voyage-001r",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-001r",
+        "assertion": "The earliest literary witness in our source corpus that names Kantharos is Aristophanes, Peace 145.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Aristophanes, Peace 145",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0019.tlg005.perseus-grc2:145/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "replacement for cl-voyage-001"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Peace 145: 'ἐν Πειραιεῖ δήπου ʼστὶ Κανθάρου λιμήν.'"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579966",
+        "replaces": "cl-voyage-001",
+        "publishedAt": [
+          "https://eostrata.com/claim/cl-voyage-001r"
+        ]
+      },
+      {
+        "id": "cl-voyage-008r",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-008r",
+        "assertion": "The earliest literary witness in our source corpus that names Salamis is Homer, Iliad 2.557.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Homer, Iliad 2.557",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:2.557/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "replacement for cl-voyage-008"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Il. 2.557: 'Αἴας δʼ ἐκ Σαλαμῖνος ἄγεν δυοκαίδεκα νῆας'. (Strabo 9.1.10 quotes the same line as 2.557; 2.558 was suspected as an Athenian interpolation already in antiquity.)"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-580100",
+        "replaces": "cl-voyage-008",
+        "publishedAt": [
+          "https://eostrata.com/claim/cl-voyage-008r"
+        ]
+      },
+      {
+        "id": "cl-voyage-012r",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-012r",
+        "assertion": "No literary text in our source corpus names Zea.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Demosthenes 22.76 (context only)",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0014.tlg022.perseus-grc2:76/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "replacement for cl-voyage-012"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "No literary text in our corpus names Zea. The placard's passage (Dem. 22.76) is context: it names the ship-sheds the harbour held."
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-580136",
+        "replaces": "cl-voyage-012",
+        "publishedAt": [
+          "https://eostrata.com/claim/cl-voyage-012r"
+        ]
+      },
+      {
+        "id": "cl-voyage-017r",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-017r",
+        "assertion": "The earliest literary witness in our source corpus that names Kephisos is Euripides, Medea 835.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Euripides, Medea 835",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0006.tlg003.perseus-grc2:835/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "replacement for cl-voyage-017"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Medea 835 (431 BC): 'τοῦ καλλινάου τ’ ἐπὶ Κηφισοῦ ῥοαῖς' — 'the streams of fair-flowing Cephissus' (Coleridge). Ion 1261 (c. 413 BC) names it too."
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579974",
+        "replaces": "cl-voyage-017",
+        "publishedAt": [
+          "https://eostrata.com/claim/cl-voyage-017r"
+        ]
+      },
+      {
+        "id": "cl-voyage-022r",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-022r",
+        "assertion": "The earliest literary witness in our source corpus that names Lykabettos is Aristophanes, Frogs 1056.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Aristophanes, Frogs 1056",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0019.tlg009.perseus-grc2:1056/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "replacement for cl-voyage-022"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Frogs 1056 'ἢν οὖν σὺ λέγῃς Λυκαβηττοὺς / καὶ Παρνασσῶν ἡμῖν μεγέθη'. (Our Greek reads Parnassos in 1057, where the old stored translation said Parnes; the record now quotes Rogers.)"
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-582871",
+        "replaces": "cl-voyage-022",
+        "publishedAt": [
+          "https://eostrata.com/claim/cl-voyage-022r"
+        ]
+      },
+      {
+        "id": "cl-voyage-023r",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-023r",
+        "assertion": "The earliest literary witness in our source corpus that names Athena Skiras (Phaleron) is Pausanias, Description of Greece 1.1.4.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Pausanias, Description of Greece 1.1.4",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0525.tlg001.perseus-grc2:1.1.4/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "replacement for cl-voyage-023"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Pausanias 1.1.4: at Phaleron 'there is also a temple of Athena Sciras' ('Σκιράδος Ἀθηνᾶς ναός'). Strabo 9.1.9 is an earlier witness to the cult title only."
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-397011004",
+        "replaces": "cl-voyage-023",
+        "publishedAt": [
+          "https://eostrata.com/claim/cl-voyage-023r"
+        ]
+      },
+      {
+        "id": "cl-voyage-026r",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-026r",
+        "assertion": "The earliest literary witness in our source corpus that names Halimous is Aristophanes, Birds 496.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Aristophanes, Birds 496",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0019.tlg006.perseus-grc2:496/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "replacement for cl-voyage-026"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Birds 496 'κἀγὼ νομίσας ὄρθρον ἐχώρουν Ἀλιμουντάδε' ('set out for Alimos')."
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579941",
+        "replaces": "cl-voyage-026",
+        "publishedAt": [
+          "https://eostrata.com/claim/cl-voyage-026r"
+        ]
+      },
+      {
+        "id": "cl-voyage-028r",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-028r",
+        "assertion": "The earliest literary witness in our source corpus that names Aixone is Aristophanes, Wasps 895.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Aristophanes, Wasps 895",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0019.tlg004.perseus-grc2:895/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "replacement for cl-voyage-028"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Wasps 895 'Λάβητʼ Αἰξωνέα' — 'Labes of Aexonia', the dog on trial."
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579855",
+        "replaces": "cl-voyage-028",
+        "publishedAt": [
+          "https://eostrata.com/claim/cl-voyage-028r"
+        ]
+      },
+      {
+        "id": "cl-voyage-034r",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-034r",
+        "assertion": "The earliest literary witness in our source corpus that names Aegina is Homer, Iliad 2.562.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Homer, Iliad 2.562",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0012.tlg001.perseus-grc2:2.562/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "replacement for cl-voyage-034"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Il. 2.562: 'the youths of the Achaeans that held Aegina and Mases' (Murray)."
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579844",
+        "replaces": "cl-voyage-034",
+        "publishedAt": [
+          "https://eostrata.com/claim/cl-voyage-034r"
+        ]
+      },
+      {
+        "id": "cl-voyage-040r",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-040r",
+        "assertion": "The earliest literary witness in our source corpus that names Elaiousa is Strabo, Geography 9.1.21.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Strabo, Geography 9.1.21",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0099.tlg001.perseus-grc2:9.1.21/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "replacement for cl-voyage-040"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Strabo 9.1.21: off Astypalaia 'lies the island Eleussa' (Ἐλαιοῦσσα)."
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-579918",
+        "replaces": "cl-voyage-040",
+        "publishedAt": [
+          "https://eostrata.com/claim/cl-voyage-040r"
+        ]
+      },
+      {
+        "id": "cl-voyage-045r",
+        "idNamespace": "eostrata-bench",
+        "uri": "https://eostrata.com/claim/cl-voyage-045r",
+        "assertion": "The earliest literary witness in our source corpus that names Sounion is Homer, Odyssey 3.278.",
+        "kind": "text",
+        "position": "asserted",
+        "sources": [
+          {
+            "citation": "Homer, Odyssey 3.278",
+            "uri": "https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0012.tlg002.perseus-grc2:3.278/"
+          }
+        ],
+        "trail": [
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "proposed",
+            "note": "replacement for cl-voyage-045"
+          },
+          {
+            "at": "2026-10-07",
+            "actor": {
+              "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "verified",
+            "note": "Od. 3.278: 'when we came to holy Sunium, the cape of Athens' (Murray)."
+          }
+        ],
+        "place": "https://eostrata.com/place/pl-580108",
+        "replaces": "cl-voyage-045",
+        "publishedAt": [
+          "https://eostrata.com/claim/cl-voyage-045r"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "_note": "Who or what each actor name in the Eostrata Claims Bench is. Every entry so far is an AI system run by the publisher: no accountable human reviewer is recorded for these claims.",
+  "claude": { "name": "Claude (AI model, run by the publisher)", "type": "ai-model" },
+  "external review": { "name": "external review (a second AI model, run by the publisher)", "type": "ai-model" },
+  "primary-text check (Perseus TEI)": { "name": "primary-text check against the Perseus TEI (AI model, run by the publisher)", "type": "ai-model" },
+  "film research (Last Autumn ledger)": { "name": "film research ledger (AI model, run by the publisher)", "type": "ai-model" }
+}

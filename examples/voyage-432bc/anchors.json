@@ -1,0 +1,631 @@
+{
+ "_note": "When each of the film's 47 placards is on screen. Computed on 22 Nov 2026 by an AI model running the film's own placard code every 0.5 s; not checked against the rendered pixels, and not yet checked by a person. A placard counts as on screen at drawn opacity 0.5 or more. Claims under notLocated belong to placards that this computation never draws legibly: the file probably does not make them, and a person must decide whether they belong in the record of this file.",
+ "method": "Target file = the ORIGINAL 7 Oct 2026 master (composition voyage-master, props plan autumn-432bc, hours 11.4313, no ed2/rmk): round(11.4313*3600*24)=987,664 frames at 24 fps = 41,152.667 s, exactly the published duration; the 26 Oct remake is 43,020 s and the publisher's 'edition 2' file was built 2026-10-11, before the remake existed. Video time = voyage time (frame/24, departure at t=0, no prelude, no offset). Ranges: the film's own per-frame functions (overlay.ts computePlacards + the pre-edition-2 layoutPlacards/titleAlpha from backup-ed2-mock-20261011/Voyage.tsx, data places.json + hgrid.bin from git 531d4ac, the earliest commit, 18 Oct; no commit of the 7 Oct code exists) were evaluated every 12 frames (0.5 s) over all 987,664 frames (82306 samples); a placard counts as on screen when its drawn opacity is >= 0.5 (at most ~3 placards show at once, by design); gaps < 10 s merged; times before 34.0 s excluded because the title card and the full-screen opening map cover the placards. Shown citation = 'oldest witness · ' + places.json witness with any '(ed. …)' removed, which is what the original Placard component draws. Placard N -> claim id: NOT places.json order; each bench row cl-voyage-NNN carries place_id, and all 47 place_ids match the 47 places.json ids one-to-one, with the place name in the assertion, 'decomposed from placard N of 47' in the trail, and the row's cite equal to the places.json witness (47/47). N follows the numbering of the 7 Oct verification report.",
+ "videoDurationMs": 41152667,
+ "claims": {
+  "cl-voyage-001": [
+   {
+    "startMs": 556500,
+    "endMs": 1087000
+   },
+   {
+    "startMs": 1425500,
+    "endMs": 1434000
+   },
+   {
+    "startMs": 1503000,
+    "endMs": 1795000
+   }
+  ],
+  "cl-voyage-007": [
+   {
+    "startMs": 34000,
+    "endMs": 322500
+   }
+  ],
+  "cl-voyage-008": [
+   {
+    "startMs": 39000,
+    "endMs": 335000
+   }
+  ],
+  "cl-voyage-011": [
+   {
+    "startMs": 503000,
+    "endMs": 2663500
+   }
+  ],
+  "cl-voyage-012": [
+   {
+    "startMs": 504500,
+    "endMs": 2720500
+   }
+  ],
+  "cl-voyage-014": [
+   {
+    "startMs": 2719500,
+    "endMs": 2922500
+   }
+  ],
+  "cl-voyage-015": [
+   {
+    "startMs": 500500,
+    "endMs": 3024000
+   }
+  ],
+  "cl-voyage-016": [
+   {
+    "startMs": 490500,
+    "endMs": 502500
+   },
+   {
+    "startMs": 2662500,
+    "endMs": 3108500
+   }
+  ],
+  "cl-voyage-017": [
+   {
+    "startMs": 497500,
+    "endMs": 503000
+   },
+   {
+    "startMs": 2922000,
+    "endMs": 3455000
+   }
+  ],
+  "cl-voyage-018": [
+   {
+    "startMs": 3078000,
+    "endMs": 3871500
+   }
+  ],
+  "cl-voyage-019": [
+   {
+    "startMs": 3023500,
+    "endMs": 3078500
+   },
+   {
+    "startMs": 3108500,
+    "endMs": 3114500
+   },
+   {
+    "startMs": 3454500,
+    "endMs": 3499000
+   },
+   {
+    "startMs": 3870500,
+    "endMs": 4142000
+   }
+  ],
+  "cl-voyage-020": [
+   {
+    "startMs": 3113000,
+    "endMs": 4595000
+   }
+  ],
+  "cl-voyage-021": [
+   {
+    "startMs": 3498000,
+    "endMs": 4671000
+   }
+  ],
+  "cl-voyage-022": [
+   {
+    "startMs": 4140500,
+    "endMs": 4639500
+   }
+  ],
+  "cl-voyage-023": [
+   {
+    "startMs": 4595500,
+    "endMs": 4657500
+   }
+  ],
+  "cl-voyage-026": [
+   {
+    "startMs": 4778500,
+    "endMs": 4964000
+   }
+  ],
+  "cl-voyage-027": [
+   {
+    "startMs": 460500,
+    "endMs": 500500
+   },
+   {
+    "startMs": 4838500,
+    "endMs": 6815500
+   }
+  ],
+  "cl-voyage-028": [
+   {
+    "startMs": 4836500,
+    "endMs": 6391500
+   },
+   {
+    "startMs": 7360500,
+    "endMs": 7738000
+   }
+  ],
+  "cl-voyage-029": [
+   {
+    "startMs": 6176000,
+    "endMs": 6323000
+   },
+   {
+    "startMs": 7431000,
+    "endMs": 8012000
+   },
+   {
+    "startMs": 8103500,
+    "endMs": 8342500
+   },
+   {
+    "startMs": 8385500,
+    "endMs": 9475500
+   }
+  ],
+  "cl-voyage-030": [
+   {
+    "startMs": 7737500,
+    "endMs": 8825500
+   },
+   {
+    "startMs": 8885000,
+    "endMs": 8953000
+   },
+   {
+    "startMs": 9460000,
+    "endMs": 9787000
+   },
+   {
+    "startMs": 9972500,
+    "endMs": 10033500
+   },
+   {
+    "startMs": 10210500,
+    "endMs": 10378000
+   }
+  ],
+  "cl-voyage-031": [
+   {
+    "startMs": 9257500,
+    "endMs": 9460500
+   }
+  ],
+  "cl-voyage-032": [
+   {
+    "startMs": 8819500,
+    "endMs": 9004500
+   },
+   {
+    "startMs": 9441000,
+    "endMs": 9768000
+   },
+   {
+    "startMs": 9929000,
+    "endMs": 11164000
+   }
+  ],
+  "cl-voyage-033": [
+   {
+    "startMs": 4963500,
+    "endMs": 5786500
+   },
+   {
+    "startMs": 7655000,
+    "endMs": 8811000
+   },
+   {
+    "startMs": 9469000,
+    "endMs": 11251500
+   }
+  ],
+  "cl-voyage-034": [
+   {
+    "startMs": 373500,
+    "endMs": 424500
+   }
+  ],
+  "cl-voyage-035": [
+   {
+    "startMs": 11954000,
+    "endMs": 13047500
+   },
+   {
+    "startMs": 15529000,
+    "endMs": 15703500
+   },
+   {
+    "startMs": 15878500,
+    "endMs": 16016000
+   },
+   {
+    "startMs": 16180500,
+    "endMs": 16280500
+   },
+   {
+    "startMs": 16469000,
+    "endMs": 17206000
+   }
+  ],
+  "cl-voyage-039": [
+   {
+    "startMs": 22682000,
+    "endMs": 25606500
+   }
+  ],
+  "cl-voyage-040": [
+   {
+    "startMs": 23524000,
+    "endMs": 23931000
+   },
+   {
+    "startMs": 23996000,
+    "endMs": 24474500
+   },
+   {
+    "startMs": 26067000,
+    "endMs": 26332500
+   },
+   {
+    "startMs": 26363000,
+    "endMs": 26543000
+   }
+  ],
+  "cl-voyage-041": [
+   {
+    "startMs": 24291500,
+    "endMs": 26171000
+   }
+  ],
+  "cl-voyage-042": [
+   {
+    "startMs": 18131000,
+    "endMs": 18820500
+   },
+   {
+    "startMs": 21601000,
+    "endMs": 22331500
+   },
+   {
+    "startMs": 22419000,
+    "endMs": 22429500
+   },
+   {
+    "startMs": 25171500,
+    "endMs": 25560500
+   },
+   {
+    "startMs": 27804000,
+    "endMs": 27872500
+   }
+  ],
+  "cl-voyage-043": [
+   {
+    "startMs": 24685000,
+    "endMs": 24707000
+   },
+   {
+    "startMs": 24943500,
+    "endMs": 25062000
+   },
+   {
+    "startMs": 25564500,
+    "endMs": 27633000
+   },
+   {
+    "startMs": 28168000,
+    "endMs": 28727500
+   },
+   {
+    "startMs": 31994000,
+    "endMs": 33577000
+   },
+   {
+    "startMs": 38319500,
+    "endMs": 38578500
+   },
+   {
+    "startMs": 38909500,
+    "endMs": 40103500
+   }
+  ],
+  "cl-voyage-044": [
+   {
+    "startMs": 34456000,
+    "endMs": 34745000
+   }
+  ],
+  "cl-voyage-045": [
+   {
+    "startMs": 15322500,
+    "endMs": 16494500
+   },
+   {
+    "startMs": 18065000,
+    "endMs": 18455500
+   },
+   {
+    "startMs": 32718500,
+    "endMs": 33051500
+   },
+   {
+    "startMs": 33923000,
+    "endMs": 34045500
+   },
+   {
+    "startMs": 34992000,
+    "endMs": 40173000
+   }
+  ],
+  "cl-voyage-046": [
+   {
+    "startMs": 34988500,
+    "endMs": 38137500
+   },
+   {
+    "startMs": 38150000,
+    "endMs": 40152000
+   }
+  ],
+  "cl-voyage-047": [
+   {
+    "startMs": 37715500,
+    "endMs": 37783500
+   }
+  ]
+ },
+ "notLocated": [
+  {
+   "claimId": "cl-voyage-002",
+   "placard": 2,
+   "place": "Eetioneia",
+   "note": "never reaches opacity 0.5 in the scan (peak opacity 0.000); never drawn; placard is never drawn in this render by the computation, so no citation is shown; the render data holds the original citation (citationInRenderData)"
+  },
+  {
+   "claimId": "cl-voyage-003",
+   "placard": 3,
+   "place": "Xerxes' throne",
+   "note": "original claim refused; file shows the refused citation (corrected: Aeschylus, Persians 466–467, cl-voyage-003r); never reaches opacity 0.5 in the scan (peak opacity 0.000); never drawn; placard is never drawn in this render by the computation, so no citation is shown; the render data holds the original citation (citationInRenderData)"
+  },
+  {
+   "claimId": "cl-voyage-004",
+   "placard": 4,
+   "place": "Athena Skiras (Salamis)",
+   "note": "never reaches opacity 0.5 in the scan (peak opacity 0.000); never drawn; placard is never drawn in this render by the computation, so no citation is shown; the render data holds the original citation (citationInRenderData)"
+  },
+  {
+   "claimId": "cl-voyage-005",
+   "placard": 5,
+   "place": "Aigaleos",
+   "note": "never reaches opacity 0.5 in the scan (peak opacity 0.000); never drawn; placard is never drawn in this render by the computation, so no citation is shown; the render data holds the original citation (citationInRenderData)"
+  },
+  {
+   "claimId": "cl-voyage-006",
+   "placard": 6,
+   "place": "Parnes",
+   "note": "original claim refused; file shows the refused citation (corrected: Aristophanes, Acharnians 348, cl-voyage-006r); never reaches opacity 0.5 in the scan (peak opacity 0.000); never drawn; placard is never drawn in this render by the computation, so no citation is shown; the render data holds the original citation (citationInRenderData)"
+  },
+  {
+   "claimId": "cl-voyage-009",
+   "placard": 9,
+   "place": "Sileniai",
+   "note": "never reaches opacity 0.5 in the scan (peak opacity 0.000); never drawn; placard is never drawn in this render by the computation, so no citation is shown; the render data holds the original citation (citationInRenderData)"
+  },
+  {
+   "claimId": "cl-voyage-010",
+   "placard": 10,
+   "place": "Kophos Limen",
+   "note": "never reaches opacity 0.5 in the scan (peak opacity 0.000); never drawn; placard is never drawn in this render by the computation, so no citation is shown; the render data holds the original citation (citationInRenderData)"
+  },
+  {
+   "claimId": "cl-voyage-013",
+   "placard": 13,
+   "place": "Hippodameian agora",
+   "note": "never reaches opacity 0.5 in the scan (peak opacity 0.415); faint ranges (opacity>=0.05) given in faintRanges"
+  },
+  {
+   "claimId": "cl-voyage-024",
+   "placard": 24,
+   "place": "Pentelikon",
+   "note": "original claim refused; file shows the refused citation (corrected: Thucydides, Peloponnesian War 2.23.1 (as Brilessos), cl-voyage-024r); never reaches opacity 0.5 in the scan (peak opacity 0.000); never drawn; placard is never drawn in this render by the computation, so no citation is shown; the render data holds the original citation (citationInRenderData)"
+  },
+  {
+   "claimId": "cl-voyage-025",
+   "placard": 25,
+   "place": "Hymettos",
+   "note": "original claim refused; file shows the refused citation (corrected: Herodotus, Histories 6.137.2, cl-voyage-025r); never reaches opacity 0.5 in the scan (peak opacity 0.000); never drawn; placard is never drawn in this render by the computation, so no citation is shown; the render data holds the original citation (citationInRenderData)"
+  },
+  {
+   "claimId": "cl-voyage-036",
+   "placard": 36,
+   "place": "Lamptrai",
+   "note": "never reaches opacity 0.5 in the scan (peak opacity 0.000); never drawn; placard is never drawn in this render by the computation, so no citation is shown; the render data holds the original citation (citationInRenderData)"
+  },
+  {
+   "claimId": "cl-voyage-037",
+   "placard": 37,
+   "place": "Paneion",
+   "note": "original claim refused; file shows the refused citation (corrected: Strabo, Geography 9.1.21, cl-voyage-037r); never reaches opacity 0.5 in the scan (peak opacity 0.000); never drawn; placard is never drawn in this render by the computation, so no citation is shown; the render data holds the original citation (citationInRenderData)"
+  },
+  {
+   "claimId": "cl-voyage-038",
+   "placard": 38,
+   "place": "Phrearrhioi",
+   "note": "never reaches opacity 0.5 in the scan (peak opacity 0.000); never drawn; placard is never drawn in this render by the computation, so no citation is shown; the render data holds the original citation (citationInRenderData)"
+  }
+ ],
+ "detail": {
+  "cl-voyage-001": {
+   "placard": 1,
+   "place": "Kantharos",
+   "shownCitation": "Aristophanes, Peace 137"
+  },
+  "cl-voyage-007": {
+   "placard": 7,
+   "place": "Psyttaleia",
+   "shownCitation": "Herodotus, Histories 8.76"
+  },
+  "cl-voyage-008": {
+   "placard": 8,
+   "place": "Salamis",
+   "shownCitation": "Homer, Iliad 2.555"
+  },
+  "cl-voyage-011": {
+   "placard": 11,
+   "place": "Piraeus",
+   "shownCitation": "Herodotus 8.85.1"
+  },
+  "cl-voyage-012": {
+   "placard": 12,
+   "place": "Zea",
+   "shownCitation": "Demosthenes, Against Androtion 76"
+  },
+  "cl-voyage-014": {
+   "placard": 14,
+   "place": "Serangeion",
+   "shownCitation": "Isaeus, On the Estate of Philoctemones 33"
+  },
+  "cl-voyage-015": {
+   "placard": 15,
+   "place": "Mounychia",
+   "shownCitation": "Herodotus 8.76"
+  },
+  "cl-voyage-016": {
+   "placard": 16,
+   "place": "Artemis Mounychia",
+   "shownCitation": "Lysias, Against Agoratus 24"
+  },
+  "cl-voyage-017": {
+   "placard": 17,
+   "place": "Kephisos",
+   "shownCitation": "Euripides, Ion 1250"
+  },
+  "cl-voyage-018": {
+   "placard": 18,
+   "place": "Ilissos",
+   "shownCitation": "Herodotus, Histories 7.189"
+  },
+  "cl-voyage-019": {
+   "placard": 19,
+   "place": "The Long Walls",
+   "shownCitation": "Thucydides, Peloponnesian War 1.69"
+  },
+  "cl-voyage-020": {
+   "placard": 20,
+   "place": "Acropolis of Athens",
+   "shownCitation": "Herodotus, Histories 1.59"
+  },
+  "cl-voyage-021": {
+   "placard": 21,
+   "place": "Phaleron",
+   "shownCitation": "Herodotus, Histories 5.63"
+  },
+  "cl-voyage-022": {
+   "placard": 22,
+   "place": "Lykabettos",
+   "shownCitation": "Aristophanes, Frogs 1051"
+  },
+  "cl-voyage-023": {
+   "placard": 23,
+   "place": "Athena Skiras (Phaleron)",
+   "shownCitation": "Strabo, Geography 9.1.9"
+  },
+  "cl-voyage-026": {
+   "placard": 26,
+   "place": "Halimous",
+   "shownCitation": "Aristophanes, Birds 486"
+  },
+  "cl-voyage-027": {
+   "placard": 27,
+   "place": "Kolias",
+   "shownCitation": "Herodotus, Histories 8.96"
+  },
+  "cl-voyage-028": {
+   "placard": 28,
+   "place": "Aixone",
+   "shownCitation": "Aristophanes, Wasps 858"
+  },
+  "cl-voyage-029": {
+   "placard": 29,
+   "place": "Halai Aixonides",
+   "shownCitation": "Demosthenes, Against Olympiodorus 5"
+  },
+  "cl-voyage-030": {
+   "placard": 30,
+   "place": "Hydroussa",
+   "shownCitation": "Strabo, Geography 9.1.21"
+  },
+  "cl-voyage-031": {
+   "placard": 31,
+   "place": "Anagyrous",
+   "shownCitation": "Herodotus, Histories 8.93"
+  },
+  "cl-voyage-032": {
+   "placard": 32,
+   "place": "Apollo Zoster",
+   "shownCitation": "Pausanias, Description of Greece 1.31.1"
+  },
+  "cl-voyage-033": {
+   "placard": 33,
+   "place": "Cape Zoster",
+   "shownCitation": "Herodotus, Histories 8.107"
+  },
+  "cl-voyage-034": {
+   "placard": 34,
+   "place": "Aegina",
+   "shownCitation": "Herodotus 3.59"
+  },
+  "cl-voyage-035": {
+   "placard": 35,
+   "place": "Phabra",
+   "shownCitation": "Strabo, Geography 9.1.21"
+  },
+  "cl-voyage-039": {
+   "placard": 39,
+   "place": "Anaphlystos",
+   "shownCitation": "Herodotus, Histories 4.99"
+  },
+  "cl-voyage-040": {
+   "placard": 40,
+   "place": "Elaiousa",
+   "shownCitation": "Hyginus, Astronomica 2.40.3"
+  },
+  "cl-voyage-041": {
+   "placard": 41,
+   "place": "Astypalaia",
+   "shownCitation": "Strabo, Geography 9.1.21"
+  },
+  "cl-voyage-042": {
+   "placard": 42,
+   "place": "Laureion",
+   "shownCitation": "Herodotus, Histories 7.144"
+  },
+  "cl-voyage-043": {
+   "placard": 43,
+   "place": "Patroklou Charax",
+   "shownCitation": "Strabo, Geography 9.1.21"
+  },
+  "cl-voyage-044": {
+   "placard": 44,
+   "place": "Atene",
+   "shownCitation": "Strabo, Geography 9.1.21"
+  },
+  "cl-voyage-045": {
+   "placard": 45,
+   "place": "Sounion",
+   "shownCitation": "Homer, Odyssey 3.275"
+  },
+  "cl-voyage-046": {
+   "placard": 46,
+   "place": "Sounion fortress",
+   "shownCitation": "Thucydides, Peloponnesian War 8.4"
+  },
+  "cl-voyage-047": {
+   "placard": 47,
+   "place": "Helena (Makronisos)",
+   "shownCitation": "Euripides, Helen 1670"
+  }
+ }
+}

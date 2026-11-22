@@ -1,18 +1,110 @@
 # edition-attestations
 
-Draft. Not yet public, nothing here is signed.
+Draft. Not yet public. **Nothing here is signed.**
 
-A format for stating, in a signed record bound to one exact published file, which factual claims a published work makes,
-on which sources, and how they were checked. Built on in-toto statements so that standard supply-chain tools can sign
-and verify it.
+A published film or essay makes factual claims. Some turn out to be wrong after publication, and later works repeat or
+correct them. This repository is a format, and two worked examples, for one question:
 
-- `SPEC.md` — the format (v0.1 draft).
-- `tools/from_bench.py` — builds a statement from Eostrata Claims Bench rows.
-- `examples/voyage-432bc/` — a published 11-hour film. `eokyma-export/` holds the two statements exactly as the
-  publisher's software exports them for the live edition (47 claims, 16 withdrawn); `claims.statement.UNSIGNED.json`
-  is the richer record built from the claims bench, with the reason and replacement for every withdrawal.
-- `examples/last-autumn/` — the 70-minute film *The Last Autumn Before the War* (119 claims), published as edition 1.
-  `eokyma-export/` holds the publisher's two statements; `claims.statement.UNSIGNED.json` is the bench record, with
-  the passage read for every claim and three claims that point back at withdrawals and a dispute in the voyage film.
+> How can a publication stay accountable for its claims after it is published, when those claims are challenged,
+> corrected, or reused in later works?
+
+The format is a record, bound to one exact published file, of which claims the file makes and where, which sources
+each rests on, how each was checked and by what, the publisher's position on each at a stated date, and what the
+publisher says in place of a claim it has withdrawn. It is an in-toto statement, so standard supply-chain tools
+(`cosign`, Sigstore) can sign and verify it.
+
+## One correction, followed end to end
+
+An 11-hour film shows a placard citing Aristophanes, *Peace* 137, as the earliest text to name the harbour Kantharos.
+A check against the Greek found that line 137 is about feeding a beetle; the harbour is named at line 145. The film
+cannot be re-rendered, so the file still shows 137. The record keeps the claim, marks it withdrawn, gives the reason,
+and gives the correction. A later film touches the same fact, cites 145, and points back at the withdrawal.
+
+```
+$ python3 tools/trace.py cl-voyage-001 examples/*/claims.statement.json
+Sail Through One Real Day in 432 BC … (edition 2)
+  in file   0:09:16–0:18:07, 0:23:45–0:23:54, 0:25:03–0:29:55
+  claim     The earliest literary witness in our source corpus that names Kantharos is Aristophanes, Peace 137.
+  position  withdrawn as of 2026-10-11
+  reason    Wrong line: Peace 137 does not name Kantharos; line 145 does. …
+  instead   … Aristophanes, Peace 145.  (cl-voyage-001r; not in the file)
+            source: Aristophanes, Peace 145  https://scaife.perseus.org/reader/urn:cts:greekLit:tlg0019.tlg005.perseus-grc2:145/
+
+later: The Last Autumn Before the War: Did Thucydides Say War Was Inevitable? (edition 1)
+  follows-withdrawal  cl-lastautumn-kantharos-named  at 0:01:51–0:02:06
+```
+
+## What this is not
+
+- **Not proof that a claim is true.** A signature will show who said what about which file, and when.
+- **Not independent review.** Every check recorded in the two examples was made by an AI system run by the publisher.
+  No accountable human reviewer is recorded for any claim, and the record says so (`actor.type`). The validator
+  prints the count.
+- **Not automatic.** The links between a withdrawal in one work and a claim in a later one were written by hand.
+  Nothing here works out which later claims depend on a withdrawn one.
+- **Not new machinery.** Hashes, in-toto and Sigstore are existing tools. See `RELATED.md` for the neighbouring work
+  and how this differs.
+
+## Contents
+
+- `SPEC.md` — the format (v0.2 draft). Start with "Two facts that must not be confused".
+- `RELATED.md` — related work.
+- `tools/build.py` — joins the publisher's export with the claims bench, by claim id, and refuses on any disagreement.
+- `tools/validate.py` — checks a statement; standard library only.
+- `tools/trace.py` — follows one claim across statements.
+- `tests/` — `python3 -m unittest discover -s tests -v`
+- `examples/voyage-432bc/` — an 11-hour film whose file shows 11 claims the publisher has withdrawn.
+- `examples/last-autumn/` — a 70-minute film, *The Last Autumn Before the War*, edition 2; two of its claims point
+  back at withdrawals in the voyage film.
+
+Each example folder holds the inputs and the built statement:
+
+| File | What it is |
+|---|---|
+| `eokyma-export/claims.statement.json` | What the publisher's site exports for the live edition: file digest, edition, pinned claims, positions. |
+| `eokyma-export/provenance.statement.json` | How the file was produced (SLSA provenance v1). |
+| `bench-rows.raw.json` | The claims bench rows: how each claim was checked. |
+| `anchors.json` | Where in the file each claim is made, with the method and its limits. |
+| `replacements.json`, `links.json`, `source-uris.json` | Explicit links: withdrawn claim → correction; claim → earlier work; citation → stable address. |
+| `not-in-file.json` | Bench claims for this work that the file does not make, each with the reason. Left out of the statement. |
+| `claims.statement.json` | The statement built from the above. This is the file that would be signed. |
+
+## Check it yourself
+
+```
+python3 tools/validate.py examples/voyage-432bc/claims.statement.json
+python3 tools/validate.py examples/last-autumn/claims.statement.json --related examples/voyage-432bc/claims.statement.json
+python3 tools/validate.py <statement> --file <the published video file>     # also checks the file's SHA-256
+```
+
+The validator prints what a reader should know before relying on a statement, then any errors:
+
+| | Voyage film (original file) | Last Autumn (edition 2) |
+|---|---|---|
+| Claims the file makes | 34 | 86 |
+| Located in the file | 34 | 86 |
+| Withdrawn, and still shown by the file | 11, each with a correction | 0 |
+| Entries checked by a named person | 0 of 45 | 0 of 86 |
+| Sources with a stable address | 44 of 45 | 197 of 198 |
+| Links to an earlier work, checked against its statement | 0 | 2 of 2 |
+
+## Known limits of the examples
+
+- **Time ranges were computed, not watched.** For the voyage film they come from running the film's own placard
+  code every half second; for *Last Autumn* from matching each claim against the narration lines and overlays of the
+  final cut. Both were done by an AI model and neither has been checked by a person against the video. Each
+  `anchors.json` states its method.
+- **Claims the files do not make were taken out.** 13 voyage placards are never drawn legibly by that computation
+  (5 of them among the 16 withdrawn on the bench), and 33 *Last Autumn* claims are research the narration never
+  states. Each is listed with its reason in `not-in-file.json` and left out of the statement. The decision rests on
+  the same unwatched computation, so a claim could have been removed wrongly.
+- **The voyage film's sealed edition still pins all 47 claims to the whole film.** A sealed edition cannot be edited,
+  so for that file the statement is built from the edition plus `anchors.json` and `not-in-file.json`. *Last Autumn*
+  edition 2 carries its time ranges itself; `anchors.json` there records how they were found.
+- **The date of a position is the edition's publication date** on the publisher's site, not the day each check was
+  made. The trail carries the dates of the checks.
+- **One voyage source has no address** (Stephanus of Byzantium): no open edition with a stable citation
+  address was found.
+- **The media files are not in this repository.** `--file` needs the published file from the edition's page.
 
 Licence: Apache-2.0.

@@ -1,11 +1,20 @@
 {
   "cl-lastautumn-kantharos-named": [
-    { "relation": "follows-withdrawal", "id": "cl-voyage-001", "uri": "https://eostrata.com/claim/cl-voyage-001", "note": "An earlier film cited Peace 137 for the name Kantharos; that claim was withdrawn (the line is 145). This film cites 145." }
+    {
+      "relation": "follows-withdrawal",
+      "id": "cl-voyage-001",
+      "uri": "https://eostrata.com/claim/cl-voyage-001",
+      "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2",
+      "note": "An earlier film cited Peace 137 for the name Kantharos; that claim was withdrawn (the line is 145). This film cites 145."
+    }
   ],
   "cl-lastautumn-sounion-homer": [
-    { "relation": "follows-withdrawal", "id": "cl-voyage-045", "uri": "https://eostrata.com/claim/cl-voyage-045", "note": "An earlier film cited Odyssey 3.275 for Sounion; that claim was withdrawn (the line is 3.278). This film cites 3.278–280." }
-  ],
-  "cl-lastautumn-coast-demes-strabo": [
-    { "relation": "follows-dispute", "id": "cl-voyage-044", "uri": "https://eostrata.com/claim/cl-voyage-044", "note": "Whether Strabo 9.1.21 names Atene depends on the edition of the Greek; the earlier film's claim is disputed, and this film follows the reading Azenia." }
+    {
+      "relation": "follows-withdrawal",
+      "id": "cl-voyage-045",
+      "uri": "https://eostrata.com/claim/cl-voyage-045",
+      "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2",
+      "note": "An earlier film cited Odyssey 3.275 for Sounion; that claim was withdrawn (the line is 3.278). This film cites 3.278–280."
+    }
   ]
 }

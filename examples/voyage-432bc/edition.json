@@ -1,14 +1,5 @@
 {
-  "subject": [
-    { "name": "C57CcyWSBh3-edition-2.mp4", "digest": { "sha256": "2a8560fcad334cde1d0dd7298f8c1bdb55ec7f7d2534aa76014cd05e7e5211aa" } }
-  ],
-  "edition": {
-    "publisher": "Eostrata",
-    "title": "Sail Through One Real Day in 432 BC — Ancient Greece Music & Ambience, 11 Hours in Real Time",
-    "url": "https://eokyma.com/watch/C57CcyWSBh3/versions/2",
-    "editionNumber": 2,
-    "releaseHash": "3db3a507d5b9157469af2f87fd94c6d5550374fa976f7ceed73f366b7fb102a3"
-  },
+  "durationMs": 41152667,
   "method": {
     "uri": "https://eostrata.com/bench",
     "summary": "Every claim is checked against its cited source. A claim that fails is withdrawn and stays on the record with the reason and its replacement."
