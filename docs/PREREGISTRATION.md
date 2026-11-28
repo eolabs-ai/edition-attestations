@@ -7,11 +7,26 @@ at the end with their dates and reasons, and the analysis says which results the
 This is a feasibility pilot. With 30 to 50 items it cannot establish accuracy in general, and it will not be
 reported as doing so.
 
-**Not to be frozen before** Addepalli, Subin and Schneider (2022), "Testing the Keystone Framework by Analyzing
-Positive Citations to Wakefield's 1998 Paper", has been read in full. From its abstract, two annotators agreed on
-92.9% of 85 scientific papers when judging dependence with a flowchart, and non-experts could settle about half the
-cases. This pilot extends that question to another kind of publication; it should reuse that instrument if it
-fits, and take that figure as its point of comparison. See `LITERATURE-ANALYSIS.md`.
+**The 2022 keystone test has been read** (Addepalli, Subin and Schneider; notes in
+`sources/keystone-2022-addepalli.md`), which was the condition for freezing. It is still not frozen: the changes
+below are proposed by an AI model on 28 November 2026 and none has been accepted by a person or written into
+the sections that follow.
+
+1. **Add a third disposition for annotators, `NEEDS_EXPERT`,** distinct from `CANNOT_DECIDE`: "a qualified
+   person could settle this; I cannot". The 2022 study's every disagreement lay on that boundary.
+2. **Report agreement so that a lopsided set cannot flatter it.** Alongside raw agreement and kappa, give
+   agreement separately on the items either annotator marked `AFFECTED` and on those either marked
+   `NOT_AFFECTED`. The 2022 figure of 92.9% sits beside a kappa this project estimates at roughly 0.55 to 0.71.
+3. **Do not use 92.9% as the point of comparison.** It was raw agreement on a different task, between
+   annotators who revised the guide together. Cite it as context.
+4. **Keep the guide frozen and say so.** That is the difference between this pilot and the 2022 study, and the
+   main thing this one can add.
+5. **Borrow two tests for the annotation guide:** is the earlier claim the only support offered or one of
+   several that say the same; does the later work mention the earlier claim or use it.
+6. **Expect the stop rule to bite.** Dependence was 2 of 85 there. The search effort for the eight documented
+   cases should be set with that in mind, and the corpus-failure outcome is a likely one.
+7. **Keep dependence and correctness apart in the packet and the labels.** The 2022 instrument calls a later
+   work independent when what it took was accurate; here that is `EVIDENTIALLY_DEPENDS_ON` with `NOT_AFFECTED`.
 
 ## Question
 

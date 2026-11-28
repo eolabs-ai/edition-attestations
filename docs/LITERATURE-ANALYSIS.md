@@ -20,7 +20,7 @@ primary texts, and no person has checked either layer.
 | de Kleer 1986 | In full, through OCR; one page unreadable |
 | Fu and Schneider 2020, keystone framework | In full |
 | Fu, Schneider and Blake 2021 | In full |
-| **Addepalli, Subin and Schneider 2022** | **Abstract only. Paywalled. See "The gap that matters most".** |
+| Addepalli, Subin and Schneider 2022 | In full, with its annotation manual and data (28 November 2026) |
 | Hsiao and Schneider 2021; Schneider et al. 2020; RISRS 2022 | In part |
 | OpenVEX 0.2.0; CISA minimum requirements for VEX | In full |
 | CSAF 2.0; C2PA 2.5; PROV-DM; Web Annotation Data Model | Relevant sections only |
@@ -85,22 +85,35 @@ micropublications), anchoring (Web Annotation). The sentence above describes an 
 different kind of publication, plus an empirical question. If the pilot fails, or if the 2022 keystone test
 already answers the question well enough, there is no contribution beyond a worked example.
 
-## The gap that matters most
+## The 2022 keystone test, now read
 
-Addepalli, Subin and Schneider (2022), "Testing the Keystone Framework by Analyzing Positive Citations to
-Wakefield's 1998 Paper", was not obtained. From its abstract alone: non-experts using a flowchart could resolve
-the question of dependence "in about half the cases", and two annotators agreed on 92.9% of 85 papers. That is
-the nearest existing answer to the question the pilot asks. It must be read in full before the protocol is frozen,
-for three reasons: its flowchart may be a better annotation guide than one written here; its unresolved half
-bears directly on the failure conditions; and the pilot should be framed as an extension of it to another kind of
-publication, not as a first test.
+Added 28 November 2026. Addepalli, Subin and Schneider (2022) was obtained from its corresponding author and
+read in full, with its annotation manual and data. Notes: `sources/keystone-2022-addepalli.md`. What it changes:
+
+- **It is not a like-for-like benchmark.** The 92.9% is raw agreement between two high-school annotators on a
+  three-way triage (independent, dependent, up to a professional), with the flowchart revised between them as
+  they went, and 89% of items in one category. No chance-corrected figure is reported; this project's rough
+  reconstructions put kappa between about 0.55 and 0.71. No expert checked the labels.
+- **Dependence was rare:** 2 of 85, in a set selected for affirmative citation. A pilot that needs eight
+  documented cases of dependence will have to look hard for them.
+- **Its "independent" merges two questions** that `MODEL.md` separates: whether the later work leans on the
+  earlier one, and whether what it took is wrong.
+- **Its flowchart cannot be reused as it stands** (title match, citation counts, methods sections), but its
+  shape can: triage with an explicit "needs someone qualified" outcome, and two of its tests (sole support
+  against one of several; mentions against uses).
+- **It leaves open what the pilot asks.** Agreement under a frozen guide, agreement with experts, and any
+  material other than citations to one retracted paper are all named by the authors as future work. So point 3
+  of "What is not in the texts read" stands, and is now based on the nearest paper having been read.
+
+The table row above for the keystone framework still describes the 2022 follow-up as "not read"; read it with
+this section.
 
 ## Consequences
 
 - `MODEL.md`: cite the keystone definition for dependence and VEX for dispositions; describe "obligations, not
   truth" as a restatement, not a finding.
-- `PREREGISTRATION.md`: do not freeze until the 2022 paper is read; reuse its instrument if suitable; add its
-  agreement figure as the comparison point.
+- `PREREGISTRATION.md`: the 2022 paper has been read (28 November); see the changes proposed at the head of
+  that file. Its agreement figure is context, not a comparison point.
 - An observation for the record: the first review (`LITERATURE.md`) described 21 references from memory and
   looked complete. Reading the primary texts found things it did not contain (that micropublications already
   entail a challenge along a chain of support; that the keystone paper rests on one analyst and reports no

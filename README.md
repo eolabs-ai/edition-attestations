@@ -146,8 +146,8 @@ Without `--related`, the validator still passes a statement and says how many li
   address was found.
 - **Nobody has watched the remade file.** Its time ranges come from the same kind of computation, and its placards
   show place, author, work, passage and date without the words "earliest witness", so each is recorded under a bench
-  claim worded more strongly than the screen. If the file was rendered with an older departure time, every range is
-  18.1 seconds early. See its `anchors.json`.
+  claim worded more strongly than the screen. A check of the published file's
+  frames by an AI model found that it was rendered with the departure time the ranges assume. See its `anchors.json`.
 - **The media files are not in this repository.** `--file` needs the published file from the edition's page.
 
 Licence: Apache-2.0.
