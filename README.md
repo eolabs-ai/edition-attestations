@@ -129,10 +129,12 @@ Without `--related`, the validator still passes a statement and says how many li
   code every half second; for *Last Autumn* from matching each claim against the narration lines and overlays of the
   final cut. Both were done by an AI model and neither has been checked by a person against the video. Each
   `anchors.json` states its method.
-- **A first comparison with the files found two faults in ten.** One voyage placard is readable at least 10 seconds
-  before its stated range begins (the computation counts a placard only from half strength), and one *Last Autumn*
-  claim is worded more broadly than what was found at its place in the film. Neither has been corrected in the
-  statements yet. See `examples/spot-check-2026-11-22.json`.
+- **A placard's range is the time it is drawn at half strength or more.** That is the definition the voyage ranges
+  use, in both files. A placard fades in and out and can be read outside its range: a first comparison with the
+  original file found one readable at least 10 seconds before its range begins. The ranges were not widened.
+- **That comparison also found one claim worded more broadly than the film.** *Last Autumn* says "holy Sounion, the
+  cape of Athens" and shows Odyssey 3.278; the recorded claim adds what Apollo did there to Menelaus' helmsman, which
+  the film neither says nor shows. Not yet corrected in the statement. See `examples/spot-check-2026-11-22.json`.
 - **Claims the files do not make were taken out.** 13 voyage placards are never drawn legibly by that computation
   (5 of them among the 16 withdrawn on the bench), and 33 *Last Autumn* claims are research the narration never
   states. Each is listed with its reason in `not-in-file.json` and left out of the statement. The decision rests on
