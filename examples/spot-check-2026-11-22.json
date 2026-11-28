@@ -1,28 +1,120 @@
 {
-  "_note": "Ten claim locations compared with the published files on 22 Nov 2026 by an AI model. Method: single frames pulled with ffmpeg from the file each edition page serves (looked at by the model), and for narration a local machine transcript (whisper large-v3-turbo) of a 26 to 40 second clip; transcript times are good to about two seconds. This is a pre-check for a person, not a review by one: 'person' stays null until someone accountable has watched each moment and filled it in.",
-  "by": { "name": "Claude (AI model, run by the publisher)", "type": "ai-model" },
+  "_note": "Ten claim locations compared with the published files on 22 Nov 2026 by an AI model. Method: single frames pulled with ffmpeg from the file each edition page serves (looked at by the model), and for narration a local machine transcript (whisper large-v3-turbo) of a 26 to 40 second clip; transcript times are good to about two seconds. This is a pre-check for a person, not a review by one: 'person' stays null until someone accountable has watched each moment and filled it in. Since then: check 9's claim was narrowed and published as Last Autumn edition 3 on 28 Nov 2026 (same file, same ranges); the Last Autumn checks below are listed under edition 3 so that the reader page can show them, and were made against edition 2.",
+  "by": {
+    "name": "Claude (AI model, run by the publisher)",
+    "type": "ai-model"
+  },
   "checks": [
-    { "n": 1, "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2", "claim": "cl-voyage-001", "kind": "withdrawn claim, inside its range", "atSeconds": 720,
-      "expect": "A placard 'Kantharos' reading 'oldest witness · Aristophanes, Peace 137'.", "found": "Placard shown at full strength with exactly that citation.", "result": "agrees", "person": null },
-    { "n": 2, "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2", "claim": "cl-voyage-001", "kind": "withdrawn claim, in a gap between two of its ranges", "atSeconds": 1250,
-      "expect": "No Kantharos placard (the ranges are 0:09:16–0:18:07 and 0:25:03–0:29:55).", "found": "No Kantharos placard. At 1500 s, three seconds before the next range begins, it is visible but faint.", "result": "agrees", "person": null },
-    { "n": 3, "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2", "claim": "cl-voyage-026", "kind": "withdrawn claim, inside its range", "atSeconds": 4871,
-      "expect": "A placard 'Halimous' reading 'Aristophanes, Birds 486'. At 4700 s, before the range, none.", "found": "Placard shown with that citation at 4871 s; no placard at all at 4700 s.", "result": "agrees", "person": null },
-    { "n": 4, "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2", "claim": "cl-voyage-011", "kind": "asserted claim, inside its range", "atSeconds": 1500,
-      "expect": "A placard 'Piraeus' reading 'Herodotus 8.85.1'.", "found": "Shown, with that citation (also at 720 s and 1250 s).", "result": "agrees", "person": null },
-    { "n": 5, "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2", "claim": "cl-voyage-041", "kind": "asserted claim, inside its range, late in the film", "atSeconds": 25000,
-      "expect": "A placard 'Astypalaia' reading 'Strabo, Geography 9.1.21'.", "found": "Shown, with that citation.", "result": "agrees", "person": null },
-    { "n": 6, "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2", "claim": "cl-voyage-047", "kind": "disputed claim, edges of a short range", "atSeconds": 37705,
+    {
+      "n": 1,
+      "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2",
+      "claim": "cl-voyage-001",
+      "kind": "withdrawn claim, inside its range",
+      "atSeconds": 720,
+      "expect": "A placard 'Kantharos' reading 'oldest witness · Aristophanes, Peace 137'.",
+      "found": "Placard shown at full strength with exactly that citation.",
+      "result": "agrees",
+      "person": null
+    },
+    {
+      "n": 2,
+      "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2",
+      "claim": "cl-voyage-001",
+      "kind": "withdrawn claim, in a gap between two of its ranges",
+      "atSeconds": 1250,
+      "expect": "No Kantharos placard (the ranges are 0:09:16–0:18:07 and 0:25:03–0:29:55).",
+      "found": "No Kantharos placard. At 1500 s, three seconds before the next range begins, it is visible but faint.",
+      "result": "agrees",
+      "person": null
+    },
+    {
+      "n": 3,
+      "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2",
+      "claim": "cl-voyage-026",
+      "kind": "withdrawn claim, inside its range",
+      "atSeconds": 4871,
+      "expect": "A placard 'Halimous' reading 'Aristophanes, Birds 486'. At 4700 s, before the range, none.",
+      "found": "Placard shown with that citation at 4871 s; no placard at all at 4700 s.",
+      "result": "agrees",
+      "person": null
+    },
+    {
+      "n": 4,
+      "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2",
+      "claim": "cl-voyage-011",
+      "kind": "asserted claim, inside its range",
+      "atSeconds": 1500,
+      "expect": "A placard 'Piraeus' reading 'Herodotus 8.85.1'.",
+      "found": "Shown, with that citation (also at 720 s and 1250 s).",
+      "result": "agrees",
+      "person": null
+    },
+    {
+      "n": 5,
+      "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2",
+      "claim": "cl-voyage-041",
+      "kind": "asserted claim, inside its range, late in the film",
+      "atSeconds": 25000,
+      "expect": "A placard 'Astypalaia' reading 'Strabo, Geography 9.1.21'.",
+      "found": "Shown, with that citation.",
+      "result": "agrees",
+      "person": null
+    },
+    {
+      "n": 6,
+      "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2",
+      "claim": "cl-voyage-047",
+      "kind": "disputed claim, edges of a short range",
+      "atSeconds": 37705,
       "expect": "Range 10:28:35–10:29:43. Ten seconds before it (37705 s): no placard. Inside (37749 s): 'Helena (Makronisos) · Euripides, Helen 1670'. After (37800 s): none.",
-      "found": "Inside and after agree. But at 37705 s, ten seconds BEFORE the stated start, the placard is already readable, at reduced strength. The range was computed with a cut-off at half strength, and a placard can be read below that.", "result": "range too narrow at its start, by at least 10 s", "person": null },
-    { "n": 7, "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2", "claim": "cl-voyage-002", "kind": "claim left out of the statement as never shown", "atSeconds": 720,
-      "expect": "No 'Eetioneia' placard while the neighbouring harbour placards are up.", "found": "None at 720, 1250 or 1500 s. Three moments do not show it is never drawn anywhere in eleven hours.", "result": "consistent, not established", "person": null },
-    { "n": 8, "edition": "https://eokyma.com/watch/fbEaVeqkaWg/versions/2", "claim": "cl-lastautumn-kantharos-named", "kind": "claim that follows the Kantharos withdrawal", "atSeconds": 118,
-      "expect": "Range 1:51–2:07. Narration naming the harbour Kantharos; a citation of Aristophanes, Peace 145 (not 137).", "found": "On screen at 118 s and 124 s: 'Kantharos harbor · Aristophanes, Peace 145', the Greek line, 'comedy, 421 BC'; gone at 128 s. Narration: 'The Athenians called this harbour Kantharos, also the word for a beetle, a drinking cup and a kind of boat', transcribed at about 1:59–2:09, so the spoken sentence may run about two seconds past the stated end.", "result": "agrees; end may be about 2 s early", "person": null },
-    { "n": 9, "edition": "https://eokyma.com/watch/fbEaVeqkaWg/versions/2", "claim": "cl-lastautumn-sounion-homer", "kind": "claim that follows the Sounion withdrawal (Odyssey 3.275, corrected to 3.278)", "atSeconds": 3890,
-      "expect": "Range 1:04:46–1:04:57. 'Holy Sounion, the cape of Athens', from the Odyssey, and Apollo striking down Menelaus' helmsman.", "found": "Narration 'Homer already knew it. Holy Sounion, the cape of Athens' at about 1:04:49–1:04:57; on screen 'Homer, Odyssey 3.278' and the Greek line. The helmsman is neither spoken nor shown in the moments checked: the claim as worded says more than the film was found to say here.", "result": "partly: the second half of the claim was not found in the file", "person": null },
-    { "n": 10, "edition": "https://eokyma.com/watch/fbEaVeqkaWg/versions/2", "claim": "cl-lastautumn-fleet-300-triremes", "kind": "asserted claim, narration", "atSeconds": 981,
-      "expect": "Range 0:16:13–0:16:27. Pericles' count of 300 seaworthy triremes.", "found": "Narration 'and 300 warships fit to sail' at about 0:16:21–0:16:26, inside the range.", "result": "agrees", "person": null }
+      "found": "Inside and after agree. But at 37705 s, ten seconds BEFORE the stated start, the placard is already readable, at reduced strength. The range was computed with a cut-off at half strength, and a placard can be read below that.",
+      "result": "range too narrow at its start, by at least 10 s",
+      "person": null
+    },
+    {
+      "n": 7,
+      "edition": "https://eokyma.com/watch/C57CcyWSBh3/versions/2",
+      "claim": "cl-voyage-002",
+      "kind": "claim left out of the statement as never shown",
+      "atSeconds": 720,
+      "expect": "No 'Eetioneia' placard while the neighbouring harbour placards are up.",
+      "found": "None at 720, 1250 or 1500 s. Three moments do not show it is never drawn anywhere in eleven hours.",
+      "result": "consistent, not established",
+      "person": null
+    },
+    {
+      "n": 8,
+      "edition": "https://eokyma.com/watch/fbEaVeqkaWg/versions/3",
+      "claim": "cl-lastautumn-kantharos-named",
+      "kind": "claim that follows the Kantharos withdrawal",
+      "atSeconds": 118,
+      "expect": "Range 1:51–2:07. Narration naming the harbour Kantharos; a citation of Aristophanes, Peace 145 (not 137).",
+      "found": "On screen at 118 s and 124 s: 'Kantharos harbor · Aristophanes, Peace 145', the Greek line, 'comedy, 421 BC'; gone at 128 s. Narration: 'The Athenians called this harbour Kantharos, also the word for a beetle, a drinking cup and a kind of boat', transcribed at about 1:59–2:09, so the spoken sentence may run about two seconds past the stated end.",
+      "result": "agrees; end may be about 2 s early",
+      "person": null
+    },
+    {
+      "n": 9,
+      "edition": "https://eokyma.com/watch/fbEaVeqkaWg/versions/3",
+      "claim": "cl-lastautumn-sounion-homer",
+      "kind": "claim that follows the Sounion withdrawal (Odyssey 3.275, corrected to 3.278)",
+      "atSeconds": 3890,
+      "expect": "Range 1:04:46–1:04:57. 'Holy Sounion, the cape of Athens', from the Odyssey, and Apollo striking down Menelaus' helmsman.",
+      "found": "Narration 'Homer already knew it. Holy Sounion, the cape of Athens' at about 1:04:49–1:04:57; on screen 'Homer, Odyssey 3.278' and the Greek line. The helmsman is neither spoken nor shown in the moments checked: the claim as worded says more than the film was found to say here.",
+      "result": "partly: the second half of the claim was not found in the file; corrected in edition 3 (the claim now states only the first half)",
+      "person": null
+    },
+    {
+      "n": 10,
+      "edition": "https://eokyma.com/watch/fbEaVeqkaWg/versions/3",
+      "claim": "cl-lastautumn-fleet-300-triremes",
+      "kind": "asserted claim, narration",
+      "atSeconds": 981,
+      "expect": "Range 0:16:13–0:16:27. Pericles' count of 300 seaworthy triremes.",
+      "found": "Narration 'and 300 warships fit to sail' at about 0:16:21–0:16:26, inside the range.",
+      "result": "agrees",
+      "person": null
+    }
   ],
   "summary": "7 agree, 1 agrees with an end about 2 s early, 1 range starts at least 10 s late, 1 claim is worded more broadly than what was found in the file. One exclusion is consistent with the file at three moments and is not established."
 }

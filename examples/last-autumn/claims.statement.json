@@ -2,7 +2,7 @@
   "_type": "https://in-toto.io/Statement/v1",
   "subject": [
     {
-      "name": "fbEaVeqkaWg-edition-2.mp4",
+      "name": "fbEaVeqkaWg-edition-3.mp4",
       "digest": {
         "sha256": "50e98b79a7e85afe3e66f012524b6ad3fb397a633cb2af815f1f09503a42245a"
       }
@@ -13,10 +13,10 @@
     "edition": {
       "publisher": "Eostrata",
       "title": "The Last Autumn Before the War: Did Thucydides Say War Was Inevitable?",
-      "url": "https://eokyma.com/watch/fbEaVeqkaWg/versions/2",
-      "editionNumber": 2,
-      "releaseHash": "e5dc2f0219cbc6c2b2959705652d5a400075c943474caaf4124bdfcaf04dab58",
-      "publishedAt": "2026-11-22T09:22:59.986Z",
+      "url": "https://eokyma.com/watch/fbEaVeqkaWg/versions/3",
+      "editionNumber": 3,
+      "releaseHash": "0ffd68e1c16d7d2f426ac339bf2290865add6fe4fe9ef3a89e9df2190aed4b5b",
+      "publishedAt": "2026-11-28T14:30:12.857Z",
       "durationMs": 4188458,
       "alsoPublishedAt": [
         "https://www.youtube.com/watch?v=VmH6jnZBF9A"
@@ -26,7 +26,7 @@
       "uri": "https://eostrata.com/bench",
       "summary": "Every claim is checked against its cited source before publication. A claim that fails is refused and recorded, not dropped silently."
     },
-    "issuedAt": "2026-11-22T09:22:59.986Z",
+    "issuedAt": "2026-11-28T14:30:12.857Z",
     "locating": {
       "method": "Each claim was matched against the narration lines and on-screen overlays of the final cut's timeline, and the timeline's times were taken as the file's. Not compared with the rendered video. See anchors.json.",
       "by": {
@@ -4006,7 +4006,7 @@
         "id": "cl-lastautumn-sounion-homer",
         "idNamespace": "eostrata-bench",
         "uri": "https://eostrata.com/claim/cl-lastautumn-sounion-homer",
-        "assertion": "Sounion is in the Odyssey: 'holy Sounion, the cape of Athens', where Apollo struck down Menelaus' helmsman.",
+        "assertion": "Sounion is in the Odyssey: 'holy Sounion, the cape of Athens'.",
         "kind": "text",
         "position": "asserted",
         "sources": [
@@ -4042,10 +4042,19 @@
             },
             "action": "verified",
             "note": "support: direct. Direct; earliest literary witness (voyage errata: Od. 3.278)."
+          },
+          {
+            "at": "2026-11-28",
+            "actor": {
+              "name": "Claude (AI model, run by the publisher)",
+              "type": "ai-model"
+            },
+            "action": "checked",
+            "note": "Wording narrowed to what the film says. The claim read: \"Sounion is in the Odyssey: 'holy Sounion, the cape of Athens', where Apollo struck down Menelaus' helmsman.\" A comparison with the published file (22 Nov 2026) and with the film's final timeline (28 Nov 2026) found that the narration says only 'holy Sounion, the cape of Athens' and the screen shows only Odyssey 3.278; the helmsman is neither spoken nor shown. That half is kept as cl-lastautumn-sounion-helmsman."
           }
         ],
         "place": "https://eostrata.com/place/pl-580108",
-        "revision": "b056893c-0b92-4f5c-a9c8-9f7b05d166a8",
+        "revision": "440783d9-127b-40f9-921a-a14c3bbcc1ae",
         "where": [
           {
             "startMs": 3885759,

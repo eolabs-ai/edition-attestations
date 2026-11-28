@@ -2,7 +2,7 @@
   "_type": "https://in-toto.io/Statement/v1",
   "subject": [
     {
-      "name": "fbEaVeqkaWg-edition-2.mp4",
+      "name": "fbEaVeqkaWg-edition-3.mp4",
       "digest": {
         "sha256": "50e98b79a7e85afe3e66f012524b6ad3fb397a633cb2af815f1f09503a42245a"
       }
@@ -13,16 +13,16 @@
     "edition": {
       "publisher": "Eostrata",
       "title": "The Last Autumn Before the War: Did Thucydides Say War Was Inevitable?",
-      "url": "https://eokyma.com/watch/fbEaVeqkaWg/versions/2",
-      "editionNumber": 2,
-      "releaseHash": "e5dc2f0219cbc6c2b2959705652d5a400075c943474caaf4124bdfcaf04dab58",
-      "publishedAt": "2026-11-22T09:22:59.986Z"
+      "url": "https://eokyma.com/watch/fbEaVeqkaWg/versions/3",
+      "editionNumber": 3,
+      "releaseHash": "0ffd68e1c16d7d2f426ac339bf2290865add6fe4fe9ef3a89e9df2190aed4b5b",
+      "publishedAt": "2026-11-28T14:30:12.857Z"
     },
     "method": {
       "uri": "https://eokyma.com/evidence",
       "summary": "Each edition pins the exact claim and source revisions it presents; the creator's stance on each claim is recorded per edition."
     },
-    "issuedAt": "2026-11-22T09:22:59.986Z",
+    "issuedAt": "2026-11-28T14:30:12.857Z",
     "summary": {
       "asserted": 85,
       "qualified": 1
@@ -1381,14 +1381,14 @@
       {
         "id": "cl-lastautumn-sounion-homer",
         "idNamespace": "eostrata-bench",
-        "revision": "b056893c-0b92-4f5c-a9c8-9f7b05d166a8",
-        "assertion": "Sounion is in the Odyssey: 'holy Sounion, the cape of Athens', where Apollo struck down Menelaus' helmsman.",
+        "revision": "440783d9-127b-40f9-921a-a14c3bbcc1ae",
+        "assertion": "Sounion is in the Odyssey: 'holy Sounion, the cape of Athens'.",
         "position": "asserted",
         "sources": [
           {
-            "id": "64592d59-f41a-4401-9e64-b7d9945f31a1",
-            "citation": "Hom. Od. 3.278–280",
-            "title": "Hom. Od. 3.278–280",
+            "id": "f9fa04bd-5f27-4cc5-8df9-78be15c0e886",
+            "citation": "Hom. Od. 3.278",
+            "title": "Hom. Od. 3.278",
             "relationship": "supports",
             "explanation": "Citation recorded with bench status verified."
           }

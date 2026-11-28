@@ -12,3 +12,6 @@ for real (a logged Sigstore signature under a project identity).
 On 22 November 2026 this was run against the file served from the edition's page (866,004,936 bytes): the signature
 verified, the statement was valid with both cross-work links checked, and the file's SHA-256 matched the subject.
 The run was made by an AI model on the publisher's machine, so it is not an independent verification.
+
+On 28 November 2026 the statement was rebuilt for edition 3 (one claim narrowed; the file is the same) and signed
+again with the same draft key. That signature was verified by the same script, without `--file`.

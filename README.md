@@ -34,7 +34,7 @@ Sail Through One Real Day in 432 BC … (edition 2)
 later: Sail Through One Real Day in 432 BC … (edition 3)
   follows-withdrawal  cl-voyage-001r  at 0:57:34–0:59:08, 1:01:05–1:03:16, …
 
-later: The Last Autumn Before the War: Did Thucydides Say War Was Inevitable? (edition 2)
+later: The Last Autumn Before the War: Did Thucydides Say War Was Inevitable? (edition 3)
   follows-withdrawal  cl-lastautumn-kantharos-named  at 0:01:51–0:02:06
 ```
 
@@ -79,7 +79,7 @@ no reader has used it, so whether it helps anyone is untested.
 - `examples/voyage-432bc/` — an 11-hour film whose file shows 11 claims the publisher has withdrawn.
 - `examples/voyage-432bc-remake/` — the same film remade (edition 3, a new file): it shows the corrected citations, and
   11 of its claims point back at the withdrawals in the earlier file.
-- `examples/last-autumn/` — a 70-minute film, *The Last Autumn Before the War*, edition 2; two of its claims point
+- `examples/last-autumn/` — a 70-minute film, *The Last Autumn Before the War*, edition 3; two of its claims point
   back at withdrawals in the voyage film.
 
 - `examples/handel-air/` — a music release in three tracks (Handel's Air, clean, worn and as a loop): what a claim
@@ -108,7 +108,7 @@ python3 tools/validate.py examples/handel-air/tracks/air.claims.statement.json
 
 The validator prints what a reader should know before relying on a statement, then any errors:
 
-| | Voyage film (original file) | Voyage film (remade, edition 3) | Last Autumn (edition 2) |
+| | Voyage film (original file) | Voyage film (remade, edition 3) | Last Autumn (edition 3) |
 |---|---|---|---|
 | Claims the file makes | 34 | 34 | 86 |
 | Located in the file | 34 | 34 | 86 |
@@ -132,16 +132,18 @@ Without `--related`, the validator still passes a statement and says how many li
 - **A placard's range is the time it is drawn at half strength or more.** That is the definition the voyage ranges
   use, in both files. A placard fades in and out and can be read outside its range: a first comparison with the
   original file found one readable at least 10 seconds before its range begins. The ranges were not widened.
-- **That comparison also found one claim worded more broadly than the film.** *Last Autumn* says "holy Sounion, the
-  cape of Athens" and shows Odyssey 3.278; the recorded claim adds what Apollo did there to Menelaus' helmsman, which
-  the film neither says nor shows. Not yet corrected in the statement. See `examples/spot-check-2026-11-22.json`.
+- **That comparison also found one claim worded more broadly than the film, since corrected.** *Last Autumn* says
+  "holy Sounion, the cape of Athens" and shows Odyssey 3.278; edition 2's record added what Apollo did there to
+  Menelaus' helmsman, which the film neither says nor shows. On 28 November 2026 the claim was narrowed on the bench
+  and published as edition 3 (same file); the other half is a separate bench claim, listed in `not-in-file.json`.
+  The ten checks in `examples/spot-check-2026-11-22.json` were made against edition 2.
 - **Claims the files do not make were taken out.** 13 voyage placards are never drawn legibly by that computation
   (5 of them among the 16 withdrawn on the bench), and 33 *Last Autumn* claims are research the narration never
   states. Each is listed with its reason in `not-in-file.json` and left out of the statement. The decision rests on
   the same unwatched computation, so a claim could have been removed wrongly.
 - **The voyage film's sealed edition still pins all 47 claims to the whole film.** A sealed edition cannot be edited,
   so for that file the statement is built from the edition plus `anchors.json` and `not-in-file.json`. *Last Autumn*
-  edition 2 carries its time ranges itself; `anchors.json` there records how they were found.
+  edition 3 carries its time ranges itself; `anchors.json` there records how they were found.
 - **The date of a position is the edition's publication date** on the publisher's site, not the day each check was
   made. The trail carries the dates of the checks.
 - **One voyage source has no address** (Stephanus of Byzantium): no open edition with a stable citation

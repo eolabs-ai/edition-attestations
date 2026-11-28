@@ -2,7 +2,7 @@
   "_type": "https://in-toto.io/Statement/v1",
   "subject": [
     {
-      "name": "fbEaVeqkaWg-edition-2.mp4",
+      "name": "fbEaVeqkaWg-edition-3.mp4",
       "digest": {
         "sha256": "50e98b79a7e85afe3e66f012524b6ad3fb397a633cb2af815f1f09503a42245a"
       }
@@ -13,9 +13,9 @@
     "buildDefinition": {
       "buildType": "https://eokyma.com/attestations/build/v0.1",
       "externalParameters": {
-        "edition": "https://eokyma.com/watch/fbEaVeqkaWg/versions/2",
+        "edition": "https://eokyma.com/watch/fbEaVeqkaWg/versions/3",
         "mode": "uploaded",
-        "inputHash": "e0eecec359bab515634c87d7e12e433a45274fe281b9f699cb2b7a94fc440b6b"
+        "inputHash": "263ab3d2c0a1b972b804e8bd0df1c03d0e85a48edce6baa0446b172208c527bf"
       },
       "internalParameters": {
         "tool": "ffmpeg",
@@ -48,8 +48,8 @@
         }
       },
       "metadata": {
-        "invocationId": "e5dc2f0219cbc6c2b2959705652d5a400075c943474caaf4124bdfcaf04dab58",
-        "finishedOn": "2026-11-22T09:22:30.702Z"
+        "invocationId": "0ffd68e1c16d7d2f426ac339bf2290865add6fe4fe9ef3a89e9df2190aed4b5b",
+        "finishedOn": "2026-11-28T14:29:38.491Z"
       },
       "byproducts": [
         {
