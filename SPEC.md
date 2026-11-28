@@ -1,6 +1,6 @@
 # Claims attestation for published editions — v0.2 (draft)
 
-Status: **draft, unpublished, unsigned.** Predicate type: `https://eokyma.com/attestations/claims/v0.2`
+Status: **draft, unsigned.** Predicate type: `https://eokyma.com/attestations/claims/v0.2`
 
 ## What this is
 

@@ -1,6 +1,6 @@
 # edition-attestations
 
-Draft. Not yet public. **Nothing here is signed under a published identity or logged.** One statement carries a
+Draft. **Nothing here is signed under a published identity or logged.** One statement carries a
 local draft signature, to show the mechanism (see `keys/README.md`).
 
 A published film or essay makes factual claims. Some turn out to be wrong after publication, and later works repeat or

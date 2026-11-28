@@ -6,7 +6,7 @@ format differs. Nothing here is a criticism: most of these solve a neighbouring 
 ## Signing and attestation
 
 - **in-toto attestation framework** and **Sigstore**. This format is an in-toto Statement with a new predicate type,
-  signed and logged with Sigstore. The vetted in-toto predicates all describe software (build provenance, bills of
+  meant to be signed and logged with Sigstore; nothing has been yet. The vetted in-toto predicates all describe software (build provenance, bills of
   materials, test results, vulnerability scans, verification summaries). Two come close in shape:
   - *Reference* (`in-toto.io/attestation/reference/v0.1`) points a subject at out-of-band documents, but applies to
     the subject as a whole and has no notion of a claim.
